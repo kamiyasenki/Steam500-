@@ -1,38 +1,35 @@
-// Steam ランダムゲームルーレット
+// Steam 500円ガチャ
 
 let games = [];
-let currentIndex = -1;
+let selectedCount = 1;
 let isAnimating = false;
 
 // DOM要素
-const gameCard = document.getElementById('gameCard');
-const gameImage = document.getElementById('gameImage');
-const gameTitle = document.getElementById('gameTitle');
-const storeLink = document.getElementById('storeLink');
+const countSelector = document.getElementById('countSelector');
+const summaryTotal = document.getElementById('summaryTotal');
+const summaryRem = document.getElementById('summaryRem');
+const cardArea = document.getElementById('cardArea');
 const drawButton = document.getElementById('drawButton');
+const drawButtonText = document.getElementById('drawButtonText');
 
-// 初期フォールバック用ゲームリスト (file://プロトコル等でfetchが制限される場合でも動作を保証)
+// 初期フォールバック用ゲームリスト（万が一のデータ未ロード時）
 const fallbackGames = [
-  { id: 1086940, title: "Baldur's Gate 3" },
-  { id: 1245620, title: "ELDEN RING" },
-  { id: 1145360, title: "Hades" },
-  { id: 883710, title: "Resident Evil 2" },
-  { id: 1172470, title: "エーペックスレジェンズ" },
-  { id: 413150, title: "Stardew Valley" },
-  { id: 252490, title: "Rust" },
-  { id: 730, title: "Counter-Strike 2" },
-  { id: 1091500, title: "Cyberpunk 2077" },
-  { id: 646570, title: "Slay the Spire" },
-  { id: 268910, title: "Cuphead" },
-  { id: 250900, title: "The Binding of Isaac: Rebirth" },
-  { id: 367520, title: "Hollow Knight" },
-  { id: 105600, title: "Terraria" },
-  { id: 1794680, title: "Vampire Survivors" },
-  { id: 2357570, title: "オーバーウォッチ 2" },
-  { id: 2054970, title: "Dragon's Dogma 2" },
-  { id: 1627720, title: "Lies of P" },
-  { id: 553850, title: "HELLDIVERS™ 2" },
-  { id: 1623730, title: "Palworld / パルワールド" }
+  { id: 1794680, title: "Vampire Survivors", price: 374 },
+  { id: 945360, title: "Among Us", price: 300 },
+  { id: 2835570, title: "Buckshot Roulette", price: 350 },
+  { id: 774171, title: "Muse Dash", price: 360 },
+  { id: 1599600, title: "PlateUp!", price: 230 },
+  { id: 701160, title: "Kingdom Two Crowns", price: 230 },
+  { id: 262060, title: "Darkest Dungeon®", price: 435 },
+  { id: 2567870, title: "Chained Together", price: 464 },
+  { id: 242760, title: "The Forest", price: 210 },
+  { id: 387990, title: "Scrap Mechanic", price: 198 },
+  { id: 322330, title: "Don't Starve Together", price: 148 },
+  { id: 304650, title: "YOU HAVE TO WIN ONCE", price: 120 },
+  { id: 379720, title: "DOOM", price: 220 },
+  { id: 550, title: "Left 4 Dead 2", price: 120 },
+  { id: 620, title: "Portal 2", price: 120 },
+  { id: 400, title: "Portal", price: 120 }
 ];
 
 // 初期化
@@ -48,74 +45,172 @@ async function init() {
         games = fallbackGames;
       }
     } catch (err) {
-      console.warn('games.jsonの読み込みに失敗したため、内蔵リストを使用します:', err);
+      console.warn('games.json読み込みエラー。フォールバックデータを使用します:', err);
       games = fallbackGames;
     }
   }
 
-  // 初回抽選
-  drawRandomGame();
+  // 本数選択ボタンのイベント設定
+  const countButtons = countSelector.querySelectorAll('.count-btn');
+  countButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (isAnimating) return;
+      const count = parseInt(btn.dataset.count, 10);
+      if (count === selectedCount) return;
+
+      countButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedCount = count;
+      updateButtonText();
+      drawGacha();
+    });
+  });
+
+  updateButtonText();
+  drawGacha();
 }
 
-// ランダムにゲームを抽選して表示
-function drawRandomGame() {
+// ボタンテキストの更新
+function updateButtonText() {
+  if (selectedCount === 1) {
+    drawButtonText.textContent = "別のゲームを引く";
+  } else {
+    drawButtonText.textContent = `${selectedCount}本の組み合わせを引く`;
+  }
+}
+
+// 合計500円未満の組み合わせを探索
+function findCombination(count) {
+  const maxBudget = 500; // 500円未満
+
+  if (count === 1) {
+    // 500円未満のゲームからランダムに1本
+    const eligible = games.filter(g => g.price < maxBudget);
+    const chosen = eligible[Math.floor(Math.random() * eligible.length)];
+    return [chosen];
+  }
+
+  // 複数本の場合：合計が500円未満になる組み合わせをランダム探索
+  for (let attempt = 0; attempt < 200; attempt++) {
+    const selected = [];
+    const usedIds = new Set();
+    let currentTotal = 0;
+    let failed = false;
+
+    for (let i = 0; i < count; i++) {
+      const remainingSlots = count - i;
+      const remainingBudget = maxBudget - currentTotal;
+      // 1本あたりの最大可能価格（最低でも他の残りのゲームに100円程度残す目安）
+      const maxForThis = remainingBudget - ((remainingSlots - 1) * 60);
+
+      const candidates = games.filter(g => !usedIds.has(g.id) && g.price < maxForThis);
+      if (candidates.length === 0) {
+        failed = true;
+        break;
+      }
+
+      const pick = candidates[Math.floor(Math.random() * candidates.length)];
+      selected.push(pick);
+      usedIds.add(pick.id);
+      currentTotal += pick.price;
+    }
+
+    if (!failed && currentTotal < maxBudget && selected.length === count) {
+      return selected;
+    }
+  }
+
+  // フォールバック: 低価格順にソートして先頭からシャッフル選択
+  const sorted = [...games].sort((a, b) => a.price - b.price);
+  return sorted.slice(0, count);
+}
+
+// ガチャ実行
+function drawGacha() {
   if (!games || games.length === 0 || isAnimating) return;
 
   isAnimating = true;
   drawButton.disabled = true;
   drawButton.classList.add('animating');
-  gameCard.classList.add('fade-out');
+  cardArea.classList.add('fade-out');
 
-  // 前回と異なるインデックスを選ぶ
-  let nextIndex;
-  if (games.length > 1) {
-    do {
-      nextIndex = Math.floor(Math.random() * games.length);
-    } while (nextIndex === currentIndex);
-  } else {
-    nextIndex = 0;
-  }
-  currentIndex = nextIndex;
-
-  const game = games[currentIndex];
+  const combo = findCombination(selectedCount);
 
   setTimeout(() => {
-    // コンテンツ更新
-    gameTitle.textContent = game.title;
-    storeLink.href = `https://store.steampowered.com/app/${game.id}/`;
+    renderCards(combo);
+    updateSummary(combo);
 
-    // 画像設定とロード待機
-    gameImage.classList.remove('loaded');
+    cardArea.className = `card-area count-${selectedCount}`;
     
-    // Steam公式CDNのヘッダー画像
-    const imageUrl = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${game.id}/header.jpg`;
-    
-    // 画像ロードハンドラー
-    gameImage.onload = () => {
-      gameImage.classList.add('loaded');
-      gameCard.classList.remove('fade-out');
-      cleanup();
-    };
-
-    gameImage.onerror = () => {
-      // 万が一ヘッダー画像が存在しない場合はSteamの代替カプセル画像
-      gameImage.src = `https://cdn.akamai.steamstatic.com/steam/apps/${game.id}/capsule_616x353.jpg`;
-      gameImage.classList.add('loaded');
-      gameCard.classList.remove('fade-out');
-      cleanup();
-    };
-
-    gameImage.src = imageUrl;
-
-    // 安全のためのタイムアウト（回線遅延時）
+    // 画像ロード待機
     setTimeout(() => {
-      if (isAnimating) {
-        gameCard.classList.remove('fade-out');
-        cleanup();
-      }
-    }, 600);
-
+      cardArea.classList.remove('fade-out');
+      cleanup();
+    }, 120);
   }, 180);
+}
+
+// カードの描画
+function renderCards(combo) {
+  cardArea.innerHTML = '';
+
+  combo.forEach(game => {
+    const card = document.createElement('article');
+    card.className = 'game-card';
+
+    const imageUrl = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${game.id}/header.jpg`;
+    const fallbackUrl = `https://cdn.akamai.steamstatic.com/steam/apps/${game.id}/capsule_616x353.jpg`;
+
+    card.innerHTML = `
+      <div class="image-container">
+        <img src="${imageUrl}" alt="${escapeHtml(game.title)}" class="game-image" loading="lazy">
+        <div class="image-overlay"></div>
+      </div>
+      <div class="card-content">
+        <h2 class="game-title" title="${escapeHtml(game.title)}">${escapeHtml(game.title)}</h2>
+        <div class="card-footer">
+          <span class="game-price">¥${game.price.toLocaleString()}</span>
+          <a href="https://store.steampowered.com/app/${game.id}/" target="_blank" rel="noopener noreferrer" class="btn btn-store">
+            <span>Steamで見る</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    `;
+
+    const img = card.querySelector('.game-image');
+    img.onload = () => img.classList.add('loaded');
+    img.onerror = () => {
+      img.src = fallbackUrl;
+      img.classList.add('loaded');
+    };
+
+    cardArea.appendChild(card);
+  });
+}
+
+// 合計金額サマリーの更新
+function updateSummary(combo) {
+  const total = combo.reduce((sum, g) => sum + g.price, 0);
+  const diff = 500 - total;
+
+  summaryTotal.textContent = `¥${total.toLocaleString()}`;
+  summaryRem.textContent = `500円まであと ¥${diff.toLocaleString()}`;
+}
+
+// HTMLエスケープ
+function escapeHtml(str) {
+  return str.replace(/[&<>'"]/g, tag => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    "'": '&#39;',
+    '"': '&quot;'
+  }[tag] || tag));
 }
 
 function cleanup() {
@@ -125,13 +220,13 @@ function cleanup() {
 }
 
 // イベントリスナー
-drawButton.addEventListener('click', drawRandomGame);
+drawButton.addEventListener('click', drawGacha);
 
-// スペースキーでも引けるようにする
+// スペースキーでも引ける
 document.addEventListener('keydown', (e) => {
-  if (e.code === 'Space' && e.target === document.body) {
+  if (e.code === 'Space' && (e.target === document.body || e.target === drawButton)) {
     e.preventDefault();
-    drawRandomGame();
+    drawGacha();
   }
 });
 
