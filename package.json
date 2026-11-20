@@ -1,0 +1,17 @@
+{
+  "name": "steam-500yen-gacha",
+  "version": "1.0.0",
+  "description": "500円未満のSteamゲームの組み合わせをランダム選出するガチャ",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "fetch-games": "node fetch_under500.js"
+  },
+  "keywords": [
+    "steam",
+    "gacha"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
