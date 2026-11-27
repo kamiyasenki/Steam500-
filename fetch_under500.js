@@ -1,5 +1,37 @@
 import fs from 'fs';
 
+const REQUEST_DELAY_MS = 350; // AGENTS.md規定: 300ms以上のウェイトを維持
+const REQUEST_TIMEOUT_MS = 10000;
+const MAX_RETRIES = 3;
+const MIN_EXPECTED_GAMES = 10; // 異常検知用の最小取得件数閾値
+
+async function fetchWithRetry(url, retries = MAX_RETRIES) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'Accept-Language': 'ja,en-US;q=0.9,en;q=0.8',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+        },
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
+      });
+
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status} ${res.statusText}`);
+      }
+
+      return await res.json();
+    } catch (err) {
+      if (attempt === retries) {
+        throw err;
+      }
+      const backoffMs = 1000 * attempt;
+      console.warn(`  Retry ${attempt}/${retries} after error (${err.message}). Waiting ${backoffMs}ms...`);
+      await new Promise(r => setTimeout(r, backoffMs));
+    }
+  }
+}
+
 async function fetchUnder500Games() {
   const games = new Map();
 
@@ -23,13 +55,7 @@ async function fetchUnder500Games() {
     for (let start = 0; start <= 300; start += 100) {
       try {
         const url = baseUrl.replace('{START}', start);
-        const res = await fetch(url, {
-          headers: {
-            'Accept-Language': 'ja,en-US;q=0.9,en;q=0.8',
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-          }
-        });
-        const data = await res.json();
+        const data = await fetchWithRetry(url);
         const html = data.results_html || '';
 
         const rows = html.split('<a href="https://store.steampowered.com/app/');
@@ -55,15 +81,22 @@ async function fetchUnder500Games() {
           }
         }
         console.log(`  start=${start}: current unique games: ${games.size}`);
-        await new Promise(r => setTimeout(r, 300));
       } catch (err) {
         console.error(`  Error at start=${start}:`, err.message);
+      } finally {
+        await new Promise(r => setTimeout(r, REQUEST_DELAY_MS));
       }
     }
   }
 
   const list = Array.from(games.values()).sort((a, b) => a.price - b.price);
   console.log(`Total collected under 500 yen: ${list.length}`);
+
+  // フェイルセーフ: 取得件数が極端に少ない場合は既存データを上書きせずに異常終了
+  if (list.length < MIN_EXPECTED_GAMES) {
+    console.error(`Error: Collected games count (${list.length}) is below minimum threshold (${MIN_EXPECTED_GAMES}). Aborting file write to protect existing data.`);
+    process.exit(1);
+  }
 
   // 価格帯の分布を表示
   const under150 = list.filter(g => g.price <= 150).length;
