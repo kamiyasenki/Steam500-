@@ -34,20 +34,21 @@ async function fetchWithRetry(url, retries = MAX_RETRIES) {
 
 async function fetchUnder500Games() {
   const games = new Map();
+  let yenDetected = false;
 
-  // 様々な検索クエリで500円以下のゲームを収集
+  // 様々な検索クエリで500円以下のゲームを収集（cc=jp&l=japanese で日本円・日本語を固定）
   const urls = [
     // 500円以下 トップセラー
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&filter=topsellers&infinite=1',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&filter=topsellers&infinite=1&cc=jp&l=japanese',
     // 500円以下 レビュー高評価順
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&sort_by=Reviews_DESC&infinite=1',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
     // 500円以下 セール中
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&specials=1&infinite=1',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&specials=1&infinite=1&cc=jp&l=japanese',
     // 250円以下 (複数本組み合わせ用)
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=250&sort_by=Reviews_DESC&infinite=1',
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=250&filter=topsellers&infinite=1',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=250&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=250&filter=topsellers&infinite=1&cc=jp&l=japanese',
     // 150円以下 (3〜4本組み合わせ用)
-    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=150&sort_by=Reviews_DESC&infinite=1'
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=150&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese'
   ];
 
   for (const baseUrl of urls) {
@@ -57,6 +58,10 @@ async function fetchUnder500Games() {
         const url = baseUrl.replace('{START}', start);
         const data = await fetchWithRetry(url);
         const html = data.results_html || '';
+
+        if (html.includes('¥') || html.includes('&#165;') || html.includes('&yen;')) {
+          yenDetected = true;
+        }
 
         const rows = html.split('<a href="https://store.steampowered.com/app/');
         for (let i = 1; i < rows.length; i++) {
@@ -89,12 +94,22 @@ async function fetchUnder500Games() {
     }
   }
 
-  const list = Array.from(games.values()).sort((a, b) => a.price - b.price);
+  // 価格昇順・同一価格内はID昇順で決定的にソート（不要な差分発生を防止）
+  const list = Array.from(games.values()).sort((a, b) => a.price - b.price || a.id - b.id);
   console.log(`Total collected under 500 yen: ${list.length}`);
 
-  // フェイルセーフ: 取得件数が極端に少ない場合は既存データを上書きせずに異常終了
+  // フェイルセーフ: 通貨が日本円でない場合や取得件数が極端に少ない場合は異常終了
+  if (!yenDetected) {
+    console.error('Error: Japanese Yen (¥) currency was not detected in Steam API responses. Aborting file write to prevent corrupting data with non-JPY prices.');
+    process.exit(1);
+  }
   if (list.length < MIN_EXPECTED_GAMES) {
     console.error(`Error: Collected games count (${list.length}) is below minimum threshold (${MIN_EXPECTED_GAMES}). Aborting file write to protect existing data.`);
+    process.exit(1);
+  }
+  const maxPrice = list[list.length - 1].price;
+  if (maxPrice < 200) {
+    console.error(`Error: Max collected price (${maxPrice}) is abnormally low (possible currency mismatch). Aborting file write.`);
     process.exit(1);
   }
 

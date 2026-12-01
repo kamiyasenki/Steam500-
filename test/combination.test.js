@@ -29,6 +29,9 @@ test('データ整合性テスト: games.json のスキーマと価格範囲', (
     assert.ok(!idSet.has(game.id), `IDが重複していないこと: id=${game.id} (${game.title})`);
     idSet.add(game.id);
   }
+
+  const maxPrice = Math.max(...games.map(g => g.price));
+  assert.ok(maxPrice >= 200, `最大価格が200円以上であること（通貨ズレ検知: max=${maxPrice}）`);
 });
 
 // 2. app.js のロジックテスト（DOMをモックして直接実行コンテキストを生成）
