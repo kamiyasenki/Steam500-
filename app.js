@@ -3,18 +3,21 @@
 let games = [];
 let selectedCount = 1;
 let selectedBudget = 500;
+let onlyJapanese = false;
 let isAnimating = false;
 let hasDrawn = false;
 let gachaHistory = [];
 let isHistoryOpen = false;
 
 const HISTORY_STORAGE_KEY = 'steam_gacha_history_v1';
+const JAPANESE_ONLY_STORAGE_KEY = 'steam_gacha_ja_only_v1';
 const MAX_HISTORY_ITEMS = 20;
 
 // DOM要素
 const logoText = document.getElementById('logoText');
 const budgetSelector = document.getElementById('budgetSelector');
 const countSelector = document.getElementById('countSelector');
+const japaneseOnlyCheckbox = document.getElementById('japaneseOnlyCheckbox');
 const summaryTotal = document.getElementById('summaryTotal');
 const summaryRem = document.getElementById('summaryRem');
 const cardArea = document.getElementById('cardArea');
@@ -28,22 +31,22 @@ const clearHistoryButton = document.getElementById('clearHistoryButton');
 
 // 初期フォールバック用ゲームリスト（万が一のデータ未ロード時）
 const fallbackGames = [
-  { id: 1794680, title: "Vampire Survivors", price: 374 },
-  { id: 945360, title: "Among Us", price: 300 },
-  { id: 2835570, title: "Buckshot Roulette", price: 350 },
-  { id: 774171, title: "Muse Dash", price: 360 },
-  { id: 1599600, title: "PlateUp!", price: 230 },
-  { id: 701160, title: "Kingdom Two Crowns", price: 230 },
-  { id: 262060, title: "Darkest Dungeon®", price: 435 },
-  { id: 2567870, title: "Chained Together", price: 464 },
-  { id: 242760, title: "The Forest", price: 210 },
-  { id: 387990, title: "Scrap Mechanic", price: 198 },
-  { id: 322330, title: "Don't Starve Together", price: 148 },
-  { id: 304650, title: "YOU HAVE TO WIN ONCE", price: 120 },
-  { id: 379720, title: "DOOM", price: 220 },
-  { id: 550, title: "Left 4 Dead 2", price: 120 },
-  { id: 620, title: "Portal 2", price: 120 },
-  { id: 400, title: "Portal", price: 120 }
+  { id: 1794680, title: "Vampire Survivors", price: 374, ja: true },
+  { id: 945360, title: "Among Us", price: 300, ja: true },
+  { id: 2835570, title: "Buckshot Roulette", price: 350, ja: true },
+  { id: 774171, title: "Muse Dash", price: 360, ja: true },
+  { id: 1599600, title: "PlateUp!", price: 230, ja: true },
+  { id: 701160, title: "Kingdom Two Crowns", price: 230, ja: true },
+  { id: 262060, title: "Darkest Dungeon®", price: 435, ja: true },
+  { id: 2567870, title: "Chained Together", price: 464, ja: true },
+  { id: 242760, title: "The Forest", price: 210, ja: true },
+  { id: 387990, title: "Scrap Mechanic", price: 198, ja: true },
+  { id: 322330, title: "Don't Starve Together", price: 148, ja: true },
+  { id: 304650, title: "YOU HAVE TO WIN ONCE", price: 120, ja: true },
+  { id: 379720, title: "DOOM", price: 220, ja: true },
+  { id: 550, title: "Left 4 Dead 2", price: 120, ja: true },
+  { id: 620, title: "Portal 2", price: 120, ja: true },
+  { id: 400, title: "Portal", price: 120, ja: true }
 ];
 
 // 初期化
@@ -107,11 +110,55 @@ async function init() {
     });
   });
 
+  // 日本語対応フィルター設定の復元とイベント設定
+  loadJapaneseFilterPreference();
+  if (japaneseOnlyCheckbox) {
+    japaneseOnlyCheckbox.addEventListener('change', () => {
+      if (isAnimating) {
+        japaneseOnlyCheckbox.checked = onlyJapanese;
+        return;
+      }
+      onlyJapanese = japaneseOnlyCheckbox.checked;
+      saveJapaneseFilterPreference(onlyJapanese);
+
+      if (hasDrawn) {
+        drawGacha();
+      }
+    });
+  }
+
   loadHistory();
   renderHistory();
   updateLogoText();
   updateButtonText();
   renderIdleState();
+}
+
+// 日本語フィルター設定の読み込み・保存
+function loadJapaneseFilterPreference() {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      onlyJapanese = localStorage.getItem(JAPANESE_ONLY_STORAGE_KEY) === 'true';
+    } else {
+      onlyJapanese = false;
+    }
+  } catch (err) {
+    console.warn('日本語フィルター設定の読み込みに失敗しました:', err);
+    onlyJapanese = false;
+  }
+  if (japaneseOnlyCheckbox) {
+    japaneseOnlyCheckbox.checked = onlyJapanese;
+  }
+}
+
+function saveJapaneseFilterPreference(enabled) {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(JAPANESE_ONLY_STORAGE_KEY, String(Boolean(enabled)));
+    }
+  } catch (err) {
+    console.warn('日本語フィルター設定の保存に失敗しました:', err);
+  }
 }
 
 // ロゴタイトルの更新
@@ -185,8 +232,10 @@ function wait(ms) {
 }
 
 // 指定された予算未満の組み合わせを探索
-function findCombination(count, maxBudget = selectedBudget) {
-  const eligible = games.filter(g => g.price > 0 && g.price < maxBudget);
+function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanese) {
+  const eligible = games.filter(
+    g => g.price > 0 && g.price < maxBudget && (!jaOnly || g.ja === true)
+  );
   if (eligible.length === 0) return [];
 
   // 高額予算時は予算の45%以上を満たす組み合わせを優先し、満足度を高める
@@ -287,7 +336,16 @@ async function drawGacha() {
   drawButtonText.textContent = '抽選中...';
 
   const currentBudget = selectedBudget;
-  const combo = findCombination(selectedCount, currentBudget);
+  const currentJaOnly = onlyJapanese;
+  const combo = findCombination(selectedCount, currentBudget, currentJaOnly);
+
+  if (combo.length === 0) {
+    summaryTotal.textContent = '¥0';
+    summaryRem.textContent = '条件に合うゲームがありません';
+    updateButtonText();
+    cleanup();
+    return;
+  }
 
   // 未開封スロットを並べてサマリーをリセット
   cardArea.innerHTML = '';

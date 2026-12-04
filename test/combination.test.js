@@ -26,12 +26,17 @@ test('データ整合性テスト: games.json のスキーマと価格範囲', (
       `priceは0円超かつ5000円未満であること: ${game.title} (¥${game.price})`
     );
 
+    assert.equal(typeof game.ja, 'boolean', `jaはbooleanであること: id=${game.id}`);
+
     assert.ok(!idSet.has(game.id), `IDが重複していないこと: id=${game.id} (${game.title})`);
     idSet.add(game.id);
   }
 
   const under500Count = games.filter(g => g.price < 500).length;
   assert.ok(under500Count >= 20, `500円未満のゲームが十分に含まれていること: count=${under500Count}`);
+
+  const jaCount = games.filter(g => g.ja === true).length;
+  assert.ok(jaCount >= 20, `日本語対応ゲームが十分に含まれていること: jaCount=${jaCount}`);
 
   const maxPrice = Math.max(...games.map(g => g.price));
   assert.ok(maxPrice >= 500, `最大価格が500円以上であること（通貨ズレ・高額帯収集検知: max=${maxPrice}）`);
@@ -141,4 +146,26 @@ test('履歴管理テスト: 保存・最大20件上限・クリア・破損JSON
   const clearedHistory = vm.runInContext('gachaHistory', context);
   assert.equal(clearedHistory.length, 0, 'clearHistoryで履歴が空になること');
   assert.equal(localStorageMock.getItem('steam_gacha_history_v1'), null, 'localStorageからも削除されること');
+});
+
+test('日本語対応フィルターテスト: 初期値OFF・設定保存・除外ロジック検証', () => {
+  // 初期状態ではOFFであること
+  const initial = createAppContext();
+  assert.equal(vm.runInContext('onlyJapanese', initial.context), false, '初期状態はonlyJapanese=falseであること');
+
+  // localStorageにtrueが保存されていれば復元されること
+  const restored = createAppContext(games, { steam_gacha_ja_only_v1: 'true' });
+  assert.equal(vm.runInContext('onlyJapanese', restored.context), true, '保存された設定が復元されること');
+
+  // onlyJapanese=true指定時、全予算・全本数でja===trueのみ選出されること
+  const { findCombination } = initial.context;
+  for (const budget of [500, 1000, 3000, 5000]) {
+    for (let count = 1; count <= 4; count++) {
+      const combo = findCombination(count, budget, true);
+      assert.equal(combo.length, count, `日本語のみフィルタでも${count}本選出できること (予算${budget}円)`);
+      for (const game of combo) {
+        assert.equal(game.ja, true, `選出されたゲームが日本語対応であること: ${game.title}`);
+      }
+    }
+  }
 });
