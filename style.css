@@ -93,8 +93,15 @@ body {
   color: var(--steam-blue);
 }
 
-/* 本数セレクター (1〜4本) */
-.count-selector {
+/* ヘッダーコントロール (予算・本数セレクター) */
+.header-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selector-group {
   display: flex;
   background: rgba(20, 27, 36, 0.8);
   border: 1px solid rgba(102, 192, 244, 0.18);
@@ -103,29 +110,36 @@ body {
   gap: 4px;
 }
 
-.count-btn {
+.selector-btn {
   background: transparent;
   border: none;
   color: var(--text-sub);
-  padding: 6px 14px;
-  font-size: 0.85rem;
+  padding: 6px 12px;
+  font-size: 0.83rem;
   font-weight: 600;
   border-radius: 7px;
   cursor: pointer;
   transition: var(--transition);
   font-family: inherit;
+  white-space: nowrap;
 }
 
-.count-btn:hover {
-  color: #fff;
+.selector-btn:hover {
+  color: var(--text-main);
   background: rgba(102, 192, 244, 0.08);
 }
 
-.count-btn.active {
+.selector-btn.active {
   background: var(--steam-blue);
-  color: #0b0e14;
+  color: var(--bg-color);
   font-weight: 700;
   box-shadow: 0 2px 8px rgba(102, 192, 244, 0.35);
+}
+
+.budget-btn.active {
+  background: var(--price-green);
+  color: var(--bg-color);
+  box-shadow: 0 2px 8px rgba(164, 208, 7, 0.35);
 }
 
 /* 合計金額サマリーバー */
@@ -552,13 +566,19 @@ body {
     justify-content: center;
   }
 
-  .count-selector {
+  .header-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .selector-group {
     justify-content: center;
   }
 
-  .count-btn {
+  .selector-btn {
     flex: 1;
     text-align: center;
+    padding: 6px 8px;
   }
 
   .card-area.count-2,
@@ -571,4 +591,234 @@ body {
     font-size: 1.05rem;
     min-height: auto;
   }
+
+  .history-game-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .history-game-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* ガチャ履歴セクション */
+.history-section {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.btn-history-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  background: rgba(20, 27, 36, 0.75);
+  color: var(--text-sub);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.btn-history-toggle:hover {
+  color: var(--text-main);
+  border-color: var(--card-hover-border);
+  background: rgba(102, 192, 244, 0.08);
+}
+
+.btn-history-toggle .chevron-icon {
+  transition: transform 0.2s ease;
+}
+
+.btn-history-toggle[aria-expanded="true"] .chevron-icon {
+  transform: rotate(180deg);
+}
+
+.history-panel {
+  width: 100%;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--shadow-lg);
+}
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 12px;
+}
+
+.history-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.btn-clear-history {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-sub);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.btn-clear-history:hover:not(:disabled) {
+  color: var(--text-main);
+  border-color: var(--card-hover-border);
+  background: rgba(102, 192, 244, 0.08);
+}
+
+.btn-clear-history:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.history-empty {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  padding: 20px 8px;
+}
+
+.history-item {
+  background: rgba(11, 14, 20, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8rem;
+}
+
+.history-date {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.history-item-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-budget-badge {
+  color: var(--text-sub);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.history-count-badge {
+  color: var(--steam-blue);
+  background: rgba(102, 192, 244, 0.1);
+  border: 1px solid rgba(102, 192, 244, 0.2);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.history-total-price {
+  color: var(--price-green);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.history-games {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.history-game-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.history-game-title {
+  color: var(--text-main);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.history-game-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.history-game-price {
+  color: var(--price-green);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.history-store-link {
+  color: var(--steam-blue);
+  background: rgba(102, 192, 244, 0.08);
+  border: 1px solid rgba(102, 192, 244, 0.2);
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.history-store-link:hover {
+  background: rgba(102, 192, 244, 0.2);
+  color: var(--text-main);
 }

@@ -1,9 +1,10 @@
 import fs from 'fs';
 
-const REQUEST_DELAY_MS = 350; // AGENTS.md規定: 300ms以上のウェイトを維持
+const REQUEST_DELAY_MS = 600; // AGENTS.md規定(300ms以上) + 429レートリミット対策
 const REQUEST_TIMEOUT_MS = 10000;
 const MAX_RETRIES = 3;
 const MIN_EXPECTED_GAMES = 10; // 異常検知用の最小取得件数閾値
+const MAX_PRICE_LIMIT = 5000; // 収集する最大価格（5000円未満）
 
 async function fetchWithRetry(url, retries = MAX_RETRIES) {
   for (let attempt = 1; attempt <= retries; attempt++) {
@@ -36,13 +37,21 @@ async function fetchUnder500Games() {
   const games = new Map();
   let yenDetected = false;
 
-  // 様々な検索クエリで500円以下のゲームを収集（cc=jp&l=japanese で日本円・日本語を固定）
+  // 様々な検索クエリで5000円未満のゲームを各価格帯からバランスよく収集（cc=jp&l=japanese で日本円・日本語を固定）
   const urls = [
-    // 500円以下 トップセラー
+    // 5000円以下 (高額予算向け)
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=5000&filter=topsellers&infinite=1&cc=jp&l=japanese',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=5000&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=5000&specials=1&infinite=1&cc=jp&l=japanese',
+    // 3000円以下
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=3000&filter=topsellers&infinite=1&cc=jp&l=japanese',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=3000&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
+    // 1000円以下
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=1000&filter=topsellers&infinite=1&cc=jp&l=japanese',
+    'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=1000&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
+    // 500円以下 トップセラー・高評価・セール中
     'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&filter=topsellers&infinite=1&cc=jp&l=japanese',
-    // 500円以下 レビュー高評価順
     'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
-    // 500円以下 セール中
     'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=500&specials=1&infinite=1&cc=jp&l=japanese',
     // 250円以下 (複数本組み合わせ用)
     'https://store.steampowered.com/search/results/?query&start={START}&count=100&dynamic_data=&force_infinite=1&category1=998&maxprice=250&sort_by=Reviews_DESC&infinite=1&cc=jp&l=japanese',
@@ -78,8 +87,8 @@ async function fetchUnder500Games() {
           // 日本円の場合: 100で割った値が円
           const price = Math.round(rawPrice / 100);
 
-          // 500円未満かつ0円より大きい有料ゲーム
-          if (id && title && price > 0 && price < 500) {
+          // 5000円未満かつ0円より大きい有料ゲーム
+          if (id && title && price > 0 && price < MAX_PRICE_LIMIT) {
             if (!games.has(id)) {
               games.set(id, { id, title, price });
             }
@@ -96,7 +105,7 @@ async function fetchUnder500Games() {
 
   // 価格昇順・同一価格内はID昇順で決定的にソート（不要な差分発生を防止）
   const list = Array.from(games.values()).sort((a, b) => a.price - b.price || a.id - b.id);
-  console.log(`Total collected under 500 yen: ${list.length}`);
+  console.log(`Total collected under ${MAX_PRICE_LIMIT} yen: ${list.length}`);
 
   // フェイルセーフ: 通貨が日本円でない場合や取得件数が極端に少ない場合は異常終了
   if (!yenDetected) {
@@ -108,16 +117,17 @@ async function fetchUnder500Games() {
     process.exit(1);
   }
   const maxPrice = list[list.length - 1].price;
-  if (maxPrice < 200) {
+  if (maxPrice < 500) {
     console.error(`Error: Max collected price (${maxPrice}) is abnormally low (possible currency mismatch). Aborting file write.`);
     process.exit(1);
   }
 
   // 価格帯の分布を表示
-  const under150 = list.filter(g => g.price <= 150).length;
-  const under250 = list.filter(g => g.price > 150 && g.price <= 250).length;
-  const under500 = list.filter(g => g.price > 250 && g.price < 500).length;
-  console.log(`Price distribution: <=150円: ${under150}, 151-250円: ${under250}, 251-499円: ${under500}`);
+  const under500 = list.filter(g => g.price < 500).length;
+  const under1000 = list.filter(g => g.price >= 500 && g.price < 1000).length;
+  const under3000 = list.filter(g => g.price >= 1000 && g.price < 3000).length;
+  const under5000 = list.filter(g => g.price >= 3000 && g.price < 5000).length;
+  console.log(`Price distribution: <500円: ${under500}, 500-999円: ${under1000}, 1000-2999円: ${under3000}, 3000-4999円: ${under5000}`);
 
   fs.writeFileSync('games.json', JSON.stringify(list, null, 2), 'utf-8');
   fs.writeFileSync('games.js', `const STEAM_GAMES = ${JSON.stringify(list, null, 2)};`, 'utf-8');

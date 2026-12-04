@@ -2,16 +2,29 @@
 
 let games = [];
 let selectedCount = 1;
+let selectedBudget = 500;
 let isAnimating = false;
 let hasDrawn = false;
+let gachaHistory = [];
+let isHistoryOpen = false;
+
+const HISTORY_STORAGE_KEY = 'steam_gacha_history_v1';
+const MAX_HISTORY_ITEMS = 20;
 
 // DOM要素
+const logoText = document.getElementById('logoText');
+const budgetSelector = document.getElementById('budgetSelector');
 const countSelector = document.getElementById('countSelector');
 const summaryTotal = document.getElementById('summaryTotal');
 const summaryRem = document.getElementById('summaryRem');
 const cardArea = document.getElementById('cardArea');
 const drawButton = document.getElementById('drawButton');
 const drawButtonText = document.getElementById('drawButtonText');
+const historyToggleButton = document.getElementById('historyToggleButton');
+const historyToggleText = document.getElementById('historyToggleText');
+const historyPanel = document.getElementById('historyPanel');
+const historyList = document.getElementById('historyList');
+const clearHistoryButton = document.getElementById('clearHistoryButton');
 
 // 初期フォールバック用ゲームリスト（万が一のデータ未ロード時）
 const fallbackGames = [
@@ -51,6 +64,28 @@ async function init() {
     }
   }
 
+  // 予算選択ボタンのイベント設定
+  const budgetButtons = budgetSelector.querySelectorAll('.budget-btn');
+  budgetButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (isAnimating) return;
+      const budget = parseInt(btn.dataset.budget, 10);
+      if (budget === selectedBudget) return;
+
+      budgetButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedBudget = budget;
+      updateLogoText();
+      updateButtonText();
+
+      if (!hasDrawn) {
+        renderIdleState();
+      } else {
+        drawGacha();
+      }
+    });
+  });
+
   // 本数選択ボタンのイベント設定
   const countButtons = countSelector.querySelectorAll('.count-btn');
   countButtons.forEach(btn => {
@@ -72,8 +107,18 @@ async function init() {
     });
   });
 
+  loadHistory();
+  renderHistory();
+  updateLogoText();
   updateButtonText();
   renderIdleState();
+}
+
+// ロゴタイトルの更新
+function updateLogoText() {
+  if (logoText) {
+    logoText.textContent = `STEAM ${selectedBudget.toLocaleString()}円ガチャ`;
+  }
 }
 
 // ボタンテキストの更新
@@ -100,7 +145,7 @@ function createMysteryCardElement(index, isDrawing = false) {
   slot.className = isDrawing ? 'mystery-card shimmering' : 'mystery-card';
   const labelText = isDrawing
     ? `SLOT ${index + 1} 抽選中...`
-    : (selectedCount === 1 ? '500円未満のゲームを抽選' : `SLOT ${index + 1} / ${selectedCount}`);
+    : (selectedCount === 1 ? `${selectedBudget.toLocaleString()}円未満のゲームを抽選` : `SLOT ${index + 1} / ${selectedCount}`);
 
   slot.innerHTML = `
     <div class="mystery-visual">
@@ -124,7 +169,7 @@ function renderIdleState() {
 
   summaryTotal.textContent = '¥0';
   summaryTotal.classList.remove('pulse');
-  summaryRem.textContent = '予算 500円未満';
+  summaryRem.textContent = `予算 ${selectedBudget.toLocaleString()}円未満`;
 }
 
 // アニメーション短縮設定の判定
@@ -139,19 +184,28 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, actualMs));
 }
 
-// 合計500円未満の組み合わせを探索
-function findCombination(count) {
-  const maxBudget = 500; // 500円未満
+// 指定された予算未満の組み合わせを探索
+function findCombination(count, maxBudget = selectedBudget) {
+  const eligible = games.filter(g => g.price > 0 && g.price < maxBudget);
+  if (eligible.length === 0) return [];
+
+  // 高額予算時は予算の45%以上を満たす組み合わせを優先し、満足度を高める
+  const preferredMinTotal = maxBudget >= 1000 ? Math.floor(maxBudget * 0.45) : 0;
 
   if (count === 1) {
-    // 500円未満のゲームからランダムに1本
-    const eligible = games.filter(g => g.price < maxBudget);
-    const chosen = eligible[Math.floor(Math.random() * eligible.length)];
+    const richPool = preferredMinTotal > 0
+      ? eligible.filter(g => g.price >= preferredMinTotal)
+      : [];
+    const pool = richPool.length > 0 ? richPool : eligible;
+    const chosen = pool[Math.floor(Math.random() * pool.length)];
     return [chosen];
   }
 
-  // 複数本の場合：合計が500円未満になる組み合わせをランダム探索
-  for (let attempt = 0; attempt < 200; attempt++) {
+  const minPriceInPool = Math.min(...eligible.map(g => g.price));
+
+  // 複数本の場合：合計が予算未満になる組み合わせをランダム探索
+  for (let attempt = 0; attempt < 220; attempt++) {
+    const minTarget = attempt < 120 ? preferredMinTotal : 0;
     const selected = [];
     const usedIds = new Set();
     let currentTotal = 0;
@@ -160,10 +214,9 @@ function findCombination(count) {
     for (let i = 0; i < count; i++) {
       const remainingSlots = count - i;
       const remainingBudget = maxBudget - currentTotal;
-      // 1本あたりの最大可能価格（最低でも他の残りのゲームに100円程度残す目安）
-      const maxForThis = remainingBudget - ((remainingSlots - 1) * 60);
+      const maxForThis = remainingBudget - ((remainingSlots - 1) * minPriceInPool);
 
-      const candidates = games.filter(g => !usedIds.has(g.id) && g.price < maxForThis);
+      const candidates = eligible.filter(g => !usedIds.has(g.id) && g.price < maxForThis);
       if (candidates.length === 0) {
         failed = true;
         break;
@@ -175,13 +228,13 @@ function findCombination(count) {
       currentTotal += pick.price;
     }
 
-    if (!failed && currentTotal < maxBudget && selected.length === count) {
+    if (!failed && currentTotal < maxBudget && currentTotal >= minTarget && selected.length === count) {
       return selected;
     }
   }
 
-  // フォールバック: 低価格順にソートして先頭からシャッフル選択
-  const sorted = [...games].sort((a, b) => a.price - b.price);
+  // フォールバック: 低価格順にソートして先頭から選択
+  const sorted = [...eligible].sort((a, b) => a.price - b.price);
   return sorted.slice(0, count);
 }
 
@@ -233,7 +286,8 @@ async function drawGacha() {
   drawButton.classList.add('animating');
   drawButtonText.textContent = '抽選中...';
 
-  const combo = findCombination(selectedCount);
+  const currentBudget = selectedBudget;
+  const combo = findCombination(selectedCount, currentBudget);
 
   // 未開封スロットを並べてサマリーをリセット
   cardArea.innerHTML = '';
@@ -259,7 +313,7 @@ async function drawGacha() {
     cardArea.replaceChild(card, slots[i]);
 
     revealedGames.push(combo[i]);
-    updateSummary(revealedGames, true);
+    updateSummary(revealedGames, true, currentBudget);
 
     if (i < combo.length - 1) {
       await wait(420);
@@ -267,17 +321,19 @@ async function drawGacha() {
   }
 
   hasDrawn = true;
+  saveHistoryEntry(combo, currentBudget);
+  renderHistory();
   updateButtonText();
   cleanup();
 }
 
 // 合計金額サマリーの更新
-function updateSummary(combo, animate = false) {
+function updateSummary(combo, animate = false, maxBudget = selectedBudget) {
   const total = combo.reduce((sum, g) => sum + g.price, 0);
-  const diff = 500 - total;
+  const diff = maxBudget - total;
 
   summaryTotal.textContent = `¥${total.toLocaleString()}`;
-  summaryRem.textContent = `500円まであと ¥${diff.toLocaleString()}`;
+  summaryRem.textContent = `${maxBudget.toLocaleString()}円まであと ¥${diff.toLocaleString()}`;
 
   if (animate) {
     summaryTotal.classList.remove('pulse');
@@ -303,8 +359,143 @@ function cleanup() {
   drawButton.classList.remove('animating');
 }
 
+// 履歴の読み込み
+function loadHistory() {
+  try {
+    if (typeof localStorage === 'undefined') {
+      gachaHistory = [];
+      return;
+    }
+    const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+    if (!raw) {
+      gachaHistory = [];
+      return;
+    }
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) {
+      gachaHistory = [];
+      return;
+    }
+    gachaHistory = parsed
+      .filter(entry =>
+        entry &&
+        typeof entry.drawnAt === 'string' &&
+        typeof entry.total === 'number' &&
+        Array.isArray(entry.games) &&
+        entry.games.every(g => g && typeof g.id === 'number' && typeof g.title === 'string' && typeof g.price === 'number')
+      )
+      .slice(0, MAX_HISTORY_ITEMS);
+  } catch (err) {
+    console.warn('履歴の読み込みに失敗しました:', err);
+    gachaHistory = [];
+  }
+}
+
+// 履歴エントリの保存
+function saveHistoryEntry(combo, budget = selectedBudget) {
+  if (!Array.isArray(combo) || combo.length === 0) return;
+
+  const total = combo.reduce((sum, g) => sum + g.price, 0);
+  const entry = {
+    drawnAt: new Date().toISOString(),
+    budget,
+    count: combo.length,
+    total,
+    games: combo.map(g => ({
+      id: g.id,
+      title: g.title,
+      price: g.price
+    }))
+  };
+
+  gachaHistory = [entry, ...gachaHistory].slice(0, MAX_HISTORY_ITEMS);
+
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(gachaHistory));
+    }
+  } catch (err) {
+    console.warn('履歴の保存に失敗しました:', err);
+  }
+}
+
+// 履歴のクリア
+function clearHistory() {
+  gachaHistory = [];
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.removeItem(HISTORY_STORAGE_KEY);
+    }
+  } catch (err) {
+    console.warn('履歴の削除に失敗しました:', err);
+  }
+  renderHistory();
+}
+
+// 日時フォーマット (MM/DD HH:mm)
+function formatHistoryDate(isoString) {
+  const date = new Date(isoString);
+  if (Number.isNaN(date.getTime())) return '';
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(date.getMonth() + 1)}/${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+}
+
+// 履歴リストの描画
+function renderHistory() {
+  const count = gachaHistory.length;
+  historyToggleText.textContent = isHistoryOpen
+    ? `履歴を閉じる (${count}件)`
+    : `履歴を見る (${count}件)`;
+
+  clearHistoryButton.disabled = count === 0;
+
+  if (count === 0) {
+    historyList.innerHTML = '<p class="history-empty">まだガチャ履歴がありません。</p>';
+    return;
+  }
+
+  historyList.innerHTML = gachaHistory.map(entry => {
+    const dateLabel = escapeHtml(formatHistoryDate(entry.drawnAt));
+    const gamesHtml = entry.games.map(g => `
+      <li class="history-game-row">
+        <span class="history-game-title" title="${escapeHtml(g.title)}">${escapeHtml(g.title)}</span>
+        <div class="history-game-meta">
+          <span class="history-game-price">¥${g.price.toLocaleString()}</span>
+          <a href="https://store.steampowered.com/app/${g.id}/" target="_blank" rel="noopener noreferrer" class="history-store-link">Steam</a>
+        </div>
+      </li>
+    `).join('');
+
+    const entryBudget = typeof entry.budget === 'number' ? entry.budget : 500;
+
+    return `
+      <article class="history-item">
+        <div class="history-item-head">
+          <span class="history-date">${dateLabel}</span>
+          <div class="history-item-summary">
+            <span class="history-budget-badge">¥${entryBudget.toLocaleString()}枠</span>
+            <span class="history-count-badge">${entry.games.length}本</span>
+            <span class="history-total-price">¥${entry.total.toLocaleString()}</span>
+          </div>
+        </div>
+        <ul class="history-games">${gamesHtml}</ul>
+      </article>
+    `;
+  }).join('');
+}
+
+// 履歴パネルの開閉
+function toggleHistoryPanel() {
+  isHistoryOpen = !isHistoryOpen;
+  historyPanel.hidden = !isHistoryOpen;
+  historyToggleButton.setAttribute('aria-expanded', String(isHistoryOpen));
+  renderHistory();
+}
+
 // イベントリスナー
 drawButton.addEventListener('click', drawGacha);
+historyToggleButton.addEventListener('click', toggleHistoryPanel);
+clearHistoryButton.addEventListener('click', clearHistory);
 
 // スペースキーでも引ける
 document.addEventListener('keydown', (e) => {
