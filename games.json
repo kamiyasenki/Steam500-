@@ -42,6 +42,30 @@
     "ja": true
   },
   {
+    "id": 1667400,
+    "title": "Cute Cats",
+    "price": 60,
+    "ja": true
+  },
+  {
+    "id": 1814710,
+    "title": "Cute Dogs",
+    "price": 60,
+    "ja": true
+  },
+  {
+    "id": 1829910,
+    "title": "Cute Cats 2",
+    "price": 60,
+    "ja": true
+  },
+  {
+    "id": 1985360,
+    "title": "Cute Cats 3",
+    "price": 60,
+    "ja": true
+  },
+  {
     "id": 2313240,
     "title": "Travellin Cats in Italy",
     "price": 60,
@@ -54,8 +78,20 @@
     "ja": true
   },
   {
+    "id": 2413840,
+    "title": "Cute Capybaras",
+    "price": 60,
+    "ja": true
+  },
+  {
     "id": 2551170,
     "title": "Travellin Cats in Maple Hollow 🍂",
+    "price": 60,
+    "ja": true
+  },
+  {
+    "id": 2584340,
+    "title": "Gabenwood 2: 99 Hidden Euros",
     "price": 60,
     "ja": true
   },
@@ -84,14 +120,14 @@
     "ja": true
   },
   {
-    "id": 4234170,
-    "title": "CPU Invaders - 3i Atlas",
+    "id": 2998040,
+    "title": "BLOODSAINT",
     "price": 60,
     "ja": true
   },
   {
-    "id": 4322050,
-    "title": "CPU Invaders - Aim Hero",
+    "id": 4187540,
+    "title": "BLOODSAINT 2",
     "price": 60,
     "ja": true
   },
@@ -104,12 +140,6 @@
   {
     "id": 2217440,
     "title": "Pair Of Stamps",
-    "price": 67,
-    "ja": true
-  },
-  {
-    "id": 2306590,
-    "title": "Apewar",
     "price": 67,
     "ja": true
   },
@@ -258,6 +288,12 @@
     "ja": true
   },
   {
+    "id": 852110,
+    "title": "RetroMaze",
+    "price": 97,
+    "ja": false
+  },
+  {
     "id": 1369340,
     "title": "Cats Organized Neatly",
     "price": 97,
@@ -270,8 +306,8 @@
     "ja": true
   },
   {
-    "id": 217790,
-    "title": "Dogfight 1942",
+    "id": 302350,
+    "title": "Tex Murphy: Under a Killing Moon",
     "price": 98,
     "ja": false
   },
@@ -282,8 +318,14 @@
     "ja": true
   },
   {
-    "id": 353640,
-    "title": "Train Valley",
+    "id": 434130,
+    "title": "Witch and Hero(魔女と勇者)",
+    "price": 98,
+    "ja": false
+  },
+  {
+    "id": 447780,
+    "title": "LostWinds",
     "price": 98,
     "ja": false
   },
@@ -297,7 +339,7 @@
     "id": 1676910,
     "title": "Onde",
     "price": 99,
-    "ja": true
+    "ja": false
   },
   {
     "id": 494600,
@@ -336,8 +378,26 @@
     "ja": false
   },
   {
+    "id": 252410,
+    "title": "SteamWorld Dig",
+    "price": 101,
+    "ja": false
+  },
+  {
+    "id": 354160,
+    "title": "WRC 5 FIA World Rally Championship",
+    "price": 101,
+    "ja": false
+  },
+  {
     "id": 599460,
     "title": "Weapon Shop Fantasy",
+    "price": 101,
+    "ja": false
+  },
+  {
+    "id": 1381440,
+    "title": "80's OVERDRIVE",
     "price": 101,
     "ja": false
   },
@@ -346,18 +406,6 @@
     "title": "Blue Estate The Game",
     "price": 102,
     "ja": false
-  },
-  {
-    "id": 612470,
-    "title": "Bio Inc. Redemption",
-    "price": 102,
-    "ja": false
-  },
-  {
-    "id": 1644750,
-    "title": "Sheep",
-    "price": 105,
-    "ja": true
   },
   {
     "id": 1969080,
@@ -400,12 +448,6 @@
     "title": "片道勇者",
     "price": 108,
     "ja": true
-  },
-  {
-    "id": 1257900,
-    "title": "Hexplore",
-    "price": 108,
-    "ja": false
   },
   {
     "id": 3110270,
@@ -492,9 +534,9 @@
     "ja": true
   },
   {
-    "id": 34870,
-    "title": "Sniper: Ghost Warrior 2",
-    "price": 120,
+    "id": 2216360,
+    "title": "Disaster Band",
+    "price": 119,
     "ja": false
   },
   {
@@ -513,7 +555,7 @@
     "id": 382140,
     "title": "SKYHILL",
     "price": 120,
-    "ja": true
+    "ja": false
   },
   {
     "id": 434570,
@@ -606,8 +648,8 @@
     "ja": true
   },
   {
-    "id": 1543240,
-    "title": "Gigapocalypse",
+    "id": 1502710,
+    "title": "Agent Intercept",
     "price": 120,
     "ja": false
   },
@@ -624,28 +666,10 @@
     "ja": true
   },
   {
-    "id": 1667400,
-    "title": "Cute Cats",
-    "price": 120,
-    "ja": true
-  },
-  {
     "id": 1722620,
     "title": "Toree 2",
     "price": 120,
     "ja": false
-  },
-  {
-    "id": 1814710,
-    "title": "Cute Dogs",
-    "price": 120,
-    "ja": true
-  },
-  {
-    "id": 1829910,
-    "title": "Cute Cats 2",
-    "price": 120,
-    "ja": true
   },
   {
     "id": 1841390,
@@ -660,16 +684,16 @@
     "ja": false
   },
   {
-    "id": 1985360,
-    "title": "Cute Cats 3",
-    "price": 120,
-    "ja": true
-  },
-  {
     "id": 2074480,
     "title": "サンセット・ルート",
     "price": 120,
     "ja": true
+  },
+  {
+    "id": 2156770,
+    "title": "Ghost Signal: A Stellaris Game",
+    "price": 120,
+    "ja": false
   },
   {
     "id": 2249850,
@@ -687,23 +711,11 @@
     "id": 2300300,
     "title": "Growth",
     "price": 120,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2412050,
     "title": "絶対に幽霊なんて出ない高層エレベーター",
-    "price": 120,
-    "ja": true
-  },
-  {
-    "id": 2413840,
-    "title": "Cute Capybaras",
-    "price": 120,
-    "ja": true
-  },
-  {
-    "id": 2584340,
-    "title": "Gabenwood 2: 99 Hidden Euros",
     "price": 120,
     "ja": true
   },
@@ -742,12 +754,6 @@
     "title": "Peaches Interplanetary",
     "price": 120,
     "ja": false
-  },
-  {
-    "id": 2998040,
-    "title": "BLOODSAINT",
-    "price": 120,
-    "ja": true
   },
   {
     "id": 3058940,
@@ -834,8 +840,8 @@
     "ja": false
   },
   {
-    "id": 4187540,
-    "title": "BLOODSAINT 2",
+    "id": 4322050,
+    "title": "CPU Invaders - Aim Hero",
     "price": 120,
     "ja": true
   },
@@ -846,22 +852,10 @@
     "ja": true
   },
   {
-    "id": 1736630,
-    "title": "マインスイーパーアルティメット",
-    "price": 122,
-    "ja": true
-  },
-  {
     "id": 1507190,
     "title": "Machinika: Museum",
     "price": 123,
     "ja": false
-  },
-  {
-    "id": 249650,
-    "title": "Blackguards",
-    "price": 129,
-    "ja": true
   },
   {
     "id": 893680,
@@ -874,12 +868,6 @@
     "title": "RiMS Racing",
     "price": 130,
     "ja": true
-  },
-  {
-    "id": 398030,
-    "title": "Old School Musical",
-    "price": 132,
-    "ja": false
   },
   {
     "id": 1139890,
@@ -910,6 +898,12 @@
     "title": "FIND ALL: Christmas 2025 🎁🎄🔔",
     "price": 135,
     "ja": false
+  },
+  {
+    "id": 4233550,
+    "title": "Brainrot Online",
+    "price": 135,
+    "ja": true
   },
   {
     "id": 4283340,
@@ -1008,9 +1002,9 @@
     "ja": true
   },
   {
-    "id": 5601620,
-    "title": "死域信号",
-    "price": 141,
+    "id": 4850,
+    "title": "Cossacks: Back to War",
+    "price": 145,
     "ja": false
   },
   {
@@ -1086,12 +1080,6 @@
     "ja": false
   },
   {
-    "id": 852110,
-    "title": "RetroMaze",
-    "price": 150,
-    "ja": false
-  },
-  {
     "id": 1536620,
     "title": "Galactic Glitch",
     "price": 150,
@@ -1112,18 +1100,6 @@
   {
     "id": 222880,
     "title": "Insurgency",
-    "price": 152,
-    "ja": false
-  },
-  {
-    "id": 322190,
-    "title": "SteamWorld Heist",
-    "price": 152,
-    "ja": false
-  },
-  {
-    "id": 602320,
-    "title": "Train Valley 2",
     "price": 152,
     "ja": false
   },
@@ -1158,12 +1134,6 @@
     "ja": true
   },
   {
-    "id": 3885420,
-    "title": "No Pain No Gain - Ragdoll Sandbox",
-    "price": 159,
-    "ja": true
-  },
-  {
     "id": 272600,
     "title": "Detective Grimoire",
     "price": 160,
@@ -1188,9 +1158,9 @@
     "ja": true
   },
   {
-    "id": 2100,
-    "title": "Dark Messiah of Might & Magic",
-    "price": 165,
+    "id": 425210,
+    "title": "Shadwen",
+    "price": 168,
     "ja": false
   },
   {
@@ -1198,12 +1168,6 @@
     "title": "Party Home: Tidy Up Together",
     "price": 168,
     "ja": true
-  },
-  {
-    "id": 215530,
-    "title": "The Incredible Adventures of Van Helsing",
-    "price": 170,
-    "ja": false
   },
   {
     "id": 221260,
@@ -1230,8 +1194,8 @@
     "ja": true
   },
   {
-    "id": 600090,
-    "title": "The Coma: Recut",
+    "id": 757300,
+    "title": "Truberbrook / Trüberbrook",
     "price": 170,
     "ja": false
   },
@@ -1245,7 +1209,7 @@
     "id": 1011670,
     "title": "Totally Reliable Delivery Service",
     "price": 170,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1045720,
@@ -1332,16 +1296,16 @@
     "ja": true
   },
   {
-    "id": 1301010,
-    "title": "World Racing 2 - Champion Edition",
+    "id": 1229060,
+    "title": "ダンジョンとパズル",
     "price": 180,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1433570,
     "title": "Car Detailing Simulator",
     "price": 180,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2747550,
@@ -1380,22 +1344,10 @@
     "ja": true
   },
   {
-    "id": 966330,
-    "title": "Flower",
-    "price": 192,
-    "ja": true
-  },
-  {
     "id": 40970,
     "title": "Stronghold Crusader HD (2012)",
     "price": 196,
     "ja": true
-  },
-  {
-    "id": 248820,
-    "title": "Risk of Rain (2013)",
-    "price": 196,
-    "ja": false
   },
   {
     "id": 313400,
@@ -1414,6 +1366,12 @@
     "title": "Momodora: Reverie Under The Moonlight",
     "price": 196,
     "ja": true
+  },
+  {
+    "id": 617480,
+    "title": "タワー・オブ・タイム",
+    "price": 196,
+    "ja": false
   },
   {
     "id": 3444050,
@@ -1461,7 +1419,7 @@
     "id": 280180,
     "title": "Hover",
     "price": 198,
-    "ja": true
+    "ja": false
   },
   {
     "id": 391720,
@@ -1494,14 +1452,8 @@
     "ja": false
   },
   {
-    "id": 1025140,
-    "title": "LAMUNATION! -international-",
-    "price": 198,
-    "ja": true
-  },
-  {
-    "id": 368070,
-    "title": "Sniper Ghost Warrior 3",
+    "id": 249330,
+    "title": "メゾン・ド・魔王",
     "price": 199,
     "ja": true
   },
@@ -1524,6 +1476,12 @@
     "ja": true
   },
   {
+    "id": 4607690,
+    "title": "Math-Havoc",
+    "price": 200,
+    "ja": true
+  },
+  {
     "id": 4826530,
     "title": "漢字でGOGO!",
     "price": 200,
@@ -1536,15 +1494,15 @@
     "ja": true
   },
   {
+    "id": 1339000,
+    "title": "Aquarium Designer",
+    "price": 202,
+    "ja": false
+  },
+  {
     "id": 3543890,
     "title": "Boat Together",
     "price": 203,
-    "ja": true
-  },
-  {
-    "id": 1592110,
-    "title": "Spirit of the Island",
-    "price": 204,
     "ja": true
   },
   {
@@ -1566,8 +1524,8 @@
     "ja": false
   },
   {
-    "id": 1108590,
-    "title": "Eldest Souls",
+    "id": 1049710,
+    "title": "Minute of Islands",
     "price": 205,
     "ja": false
   },
@@ -1584,8 +1542,14 @@
     "ja": true
   },
   {
-    "id": 1232570,
-    "title": "Paper Beast",
+    "id": 1330660,
+    "title": "Train Life: A Railway Simulator",
+    "price": 205,
+    "ja": false
+  },
+  {
+    "id": 1333470,
+    "title": "Alex Kidd in Miracle World DX",
     "price": 205,
     "ja": false
   },
@@ -1686,6 +1650,12 @@
     "ja": true
   },
   {
+    "id": 3986560,
+    "title": "FIND KITTENS 12: Cave Town",
+    "price": 222,
+    "ja": true
+  },
+  {
     "id": 1303990,
     "title": "Mini Motor Racing X",
     "price": 228,
@@ -1707,13 +1677,7 @@
     "id": 465200,
     "title": "Fury Unleashed",
     "price": 230,
-    "ja": true
-  },
-  {
-    "id": 820520,
-    "title": "Deceive Inc.",
-    "price": 230,
-    "ja": true
+    "ja": false
   },
   {
     "id": 874440,
@@ -1722,15 +1686,15 @@
     "ja": false
   },
   {
-    "id": 1172650,
-    "title": "INDUSTRIA",
+    "id": 1261040,
+    "title": "Streamer Life Simulator",
     "price": 230,
     "ja": false
   },
   {
-    "id": 1261040,
-    "title": "Streamer Life Simulator",
-    "price": 230,
+    "id": 2449040,
+    "title": "Cursorblade",
+    "price": 232,
     "ja": false
   },
   {
@@ -2076,12 +2040,6 @@
     "ja": true
   },
   {
-    "id": 2906530,
-    "title": "Cozy Merge",
-    "price": 235,
-    "ja": true
-  },
-  {
     "id": 3040820,
     "title": "Cat Memories - Find the Hidden Stories",
     "price": 235,
@@ -2148,6 +2106,18 @@
     "ja": true
   },
   {
+    "id": 63610,
+    "title": "Riven (1997)",
+    "price": 237,
+    "ja": true
+  },
+  {
+    "id": 63660,
+    "title": "Myst: Masterpiece Edition",
+    "price": 237,
+    "ja": false
+  },
+  {
     "id": 1186640,
     "title": "Pumpkin Jack (パンプキン・ジャック)",
     "price": 238,
@@ -2166,8 +2136,8 @@
     "ja": true
   },
   {
-    "id": 22180,
-    "title": "Penumbra Overture",
+    "id": 2990,
+    "title": "FlatOut 2",
     "price": 240,
     "ja": false
   },
@@ -2178,8 +2148,20 @@
     "ja": true
   },
   {
+    "id": 2279330,
+    "title": "Savant - Ascent REMIX",
+    "price": 240,
+    "ja": true
+  },
+  {
     "id": 4572790,
     "title": "スイカゲーム",
+    "price": 240,
+    "ja": true
+  },
+  {
+    "id": 5477370,
+    "title": "Only Arms: Grab, Sometimes Fall",
     "price": 240,
     "ja": true
   },
@@ -2196,14 +2178,14 @@
     "ja": false
   },
   {
-    "id": 285330,
-    "title": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
-    "price": 245,
-    "ja": false
-  },
-  {
     "id": 1291340,
     "title": "Townscaper",
+    "price": 245,
+    "ja": true
+  },
+  {
+    "id": 1906040,
+    "title": "ボードゲームパーティー",
     "price": 245,
     "ja": true
   },
@@ -2244,8 +2226,8 @@
     "ja": true
   },
   {
-    "id": 2138100,
-    "title": "ギシンアンキ ～二人用人狼～",
+    "id": 2093010,
+    "title": "Supernatural",
     "price": 250,
     "ja": true
   },
@@ -2268,8 +2250,20 @@
     "ja": true
   },
   {
-    "id": 1384380,
-    "title": "みんなで空気読み。2 ～令和～",
+    "id": 1221540,
+    "title": "みんなで空気読み。",
+    "price": 255,
+    "ja": true
+  },
+  {
+    "id": 1647250,
+    "title": "みんなで空気読み。3",
+    "price": 255,
+    "ja": true
+  },
+  {
+    "id": 5386080,
+    "title": "SearchBattle",
     "price": 255,
     "ja": true
   },
@@ -2295,7 +2289,7 @@
     "id": 943140,
     "title": "Sparklite",
     "price": 257,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1053710,
@@ -2310,26 +2304,26 @@
     "ja": true
   },
   {
-    "id": 1312960,
-    "title": "Epic Chef",
-    "price": 257,
-    "ja": true
-  },
-  {
     "id": 1361400,
     "title": "Moonglow Bay",
     "price": 257,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1037020,
     "title": "ScourgeBringer (スカージブリンガー)",
     "price": 259,
-    "ja": true
+    "ja": false
   },
   {
     "id": 420520,
     "title": "ロストテクノロジー",
+    "price": 260,
+    "ja": true
+  },
+  {
+    "id": 1391200,
+    "title": "Pixel With Your Friends",
     "price": 260,
     "ja": true
   },
@@ -2352,14 +2346,8 @@
     "ja": false
   },
   {
-    "id": 13600,
-    "title": "Prince of Persia®: The Sands of Time",
-    "price": 264,
-    "ja": false
-  },
-  {
-    "id": 1288410,
-    "title": "Outshine",
+    "id": 1936360,
+    "title": "Escape From Mandrillia: Local Asymmetric VR+PC",
     "price": 264,
     "ja": false
   },
@@ -2390,12 +2378,6 @@
   {
     "id": 2191190,
     "title": "FIND ALL 4: Magic",
-    "price": 265,
-    "ja": true
-  },
-  {
-    "id": 2780850,
-    "title": "Moon-Oriented Autonomous Biological Model",
     "price": 265,
     "ja": true
   },
@@ -2448,15 +2430,9 @@
     "ja": false
   },
   {
-    "id": 1041840,
-    "title": "Fight Angel Special Edition",
+    "id": 499890,
+    "title": "Aaero",
     "price": 266,
-    "ja": true
-  },
-  {
-    "id": 314790,
-    "title": "Silence",
-    "price": 268,
     "ja": false
   },
   {
@@ -2535,7 +2511,7 @@
     "id": 738520,
     "title": "Breathedge",
     "price": 280,
-    "ja": true
+    "ja": false
   },
   {
     "id": 773670,
@@ -2544,22 +2520,10 @@
     "ja": true
   },
   {
-    "id": 792300,
-    "title": "The Beast Inside",
-    "price": 280,
-    "ja": false
-  },
-  {
     "id": 815370,
     "title": "Green Hell",
     "price": 280,
     "ja": true
-  },
-  {
-    "id": 829590,
-    "title": "CryoFall",
-    "price": 280,
-    "ja": false
   },
   {
     "id": 862570,
@@ -2574,16 +2538,16 @@
     "ja": false
   },
   {
-    "id": 1285670,
-    "title": "Post Void",
+    "id": 1119980,
+    "title": "In Sound Mind",
     "price": 280,
     "ja": true
   },
   {
-    "id": 1591290,
-    "title": "Tree Simulator 2022",
+    "id": 1285670,
+    "title": "Post Void",
     "price": 280,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1955330,
@@ -2601,7 +2565,7 @@
     "id": 2022930,
     "title": "WARCANA",
     "price": 280,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2144590,
@@ -2632,6 +2596,12 @@
     "title": "Luna's Room",
     "price": 280,
     "ja": false
+  },
+  {
+    "id": 1837220,
+    "title": "Psalm 5:9-13",
+    "price": 282,
+    "ja": true
   },
   {
     "id": 1634080,
@@ -2670,6 +2640,12 @@
     "ja": false
   },
   {
+    "id": 2751050,
+    "title": "clickyland",
+    "price": 290,
+    "ja": true
+  },
+  {
     "id": 3087650,
     "title": "A Shelter Full of Cats",
     "price": 290,
@@ -2678,6 +2654,12 @@
   {
     "id": 3194890,
     "title": "Birdfull",
+    "price": 290,
+    "ja": true
+  },
+  {
+    "id": 3244220,
+    "title": "A Game About Digging A Hole™",
     "price": 290,
     "ja": true
   },
@@ -2712,10 +2694,10 @@
     "ja": false
   },
   {
-    "id": 1067540,
-    "title": "Röki",
-    "price": 295,
-    "ja": false
+    "id": 3511030,
+    "title": "ミニ・コージールーム：ローファイ",
+    "price": 294,
+    "ja": true
   },
   {
     "id": 1304680,
@@ -2724,21 +2706,27 @@
     "ja": false
   },
   {
-    "id": 230700,
-    "title": "La-Mulana",
+    "id": 204630,
+    "title": "Retro City Rampage™ DX",
     "price": 296,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 217200,
+    "title": "Worms Armageddon",
+    "price": 296,
+    "ja": false
+  },
+  {
+    "id": 462640,
+    "title": "Surf World Series",
+    "price": 296,
+    "ja": false
   },
   {
     "id": 4438030,
     "title": "kipi oppi",
     "price": 296,
-    "ja": false
-  },
-  {
-    "id": 21130,
-    "title": "LEGO® Harry Potter: Years 1-4",
-    "price": 297,
     "ja": false
   },
   {
@@ -2757,7 +2745,7 @@
     "id": 242700,
     "title": "Injustice: Gods Among Us Ultimate Edition",
     "price": 297,
-    "ja": true
+    "ja": false
   },
   {
     "id": 258970,
@@ -2778,16 +2766,16 @@
     "ja": false
   },
   {
-    "id": 265300,
-    "title": "Lords Of The Fallen™ 2014",
+    "id": 514900,
+    "title": "&gt;observer_",
     "price": 298,
     "ja": false
   },
   {
-    "id": 514900,
-    "title": "&gt;observer_",
+    "id": 1553120,
+    "title": "The Inheritance of Crimson Manor",
     "price": 298,
-    "ja": true
+    "ja": false
   },
   {
     "id": 761830,
@@ -2798,6 +2786,12 @@
   {
     "id": 1546790,
     "title": "Peace, Death! 2",
+    "price": 299,
+    "ja": false
+  },
+  {
+    "id": 1668190,
+    "title": "Once Upon a Jester",
     "price": 299,
     "ja": false
   },
@@ -2817,7 +2811,7 @@
     "id": 587520,
     "title": "Dungeons of Sundaria",
     "price": 300,
-    "ja": false
+    "ja": true
   },
   {
     "id": 677160,
@@ -2850,18 +2844,6 @@
     "ja": true
   },
   {
-    "id": 2423270,
-    "title": "Pilo and the Holobook",
-    "price": 300,
-    "ja": false
-  },
-  {
-    "id": 3250010,
-    "title": "霜夜ゆく",
-    "price": 300,
-    "ja": true
-  },
-  {
     "id": 3416070,
     "title": "ロプカのゆったりとした島",
     "price": 300,
@@ -2889,7 +2871,13 @@
     "id": 727850,
     "title": "ELDERBORN",
     "price": 304,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 859640,
+    "title": "Along Together",
+    "price": 304,
+    "ja": true
   },
   {
     "id": 1205450,
@@ -2922,18 +2910,6 @@
     "ja": true
   },
   {
-    "id": 1063490,
-    "title": "Still There",
-    "price": 306,
-    "ja": false
-  },
-  {
-    "id": 814680,
-    "title": "Unbound: Worlds Apart",
-    "price": 307,
-    "ja": false
-  },
-  {
     "id": 844040,
     "title": "RUSH",
     "price": 307,
@@ -2946,12 +2922,6 @@
     "ja": true
   },
   {
-    "id": 1413870,
-    "title": "Shadow Man Remastered",
-    "price": 307,
-    "ja": false
-  },
-  {
     "id": 1419160,
     "title": "Souldiers",
     "price": 307,
@@ -2960,6 +2930,12 @@
   {
     "id": 269190,
     "title": "Edge Of Eternity",
+    "price": 309,
+    "ja": true
+  },
+  {
+    "id": 396900,
+    "title": "GRIP: Combat Racing",
     "price": 309,
     "ja": true
   },
@@ -3042,12 +3018,6 @@
     "ja": false
   },
   {
-    "id": 2744880,
-    "title": "Climber Animals: Together",
-    "price": 314,
-    "ja": false
-  },
-  {
     "id": 4651120,
     "title": "Farming Incremental But With Guns",
     "price": 314,
@@ -3078,20 +3048,8 @@
     "ja": false
   },
   {
-    "id": 5044610,
-    "title": "地獄アパート",
-    "price": 317,
-    "ja": true
-  },
-  {
     "id": 960090,
     "title": "Bloons TD 6",
-    "price": 320,
-    "ja": true
-  },
-  {
-    "id": 1133300,
-    "title": "シスターズロワイヤル 5姉妹に嫌がらせを受けて困っています",
     "price": 320,
     "ja": true
   },
@@ -3102,15 +3060,15 @@
     "ja": true
   },
   {
-    "id": 3926770,
-    "title": "ウィッチリング",
+    "id": 3456800,
+    "title": "岩を砕く | Rock Crusher",
     "price": 320,
     "ja": true
   },
   {
-    "id": 378540,
-    "title": "The Surge",
-    "price": 322,
+    "id": 3926770,
+    "title": "ウィッチリング",
+    "price": 320,
     "ja": true
   },
   {
@@ -3132,14 +3090,14 @@
     "ja": true
   },
   {
-    "id": 3053390,
-    "title": "家屋探索 -Japanese House Exploration-",
+    "id": 1951780,
+    "title": "Jumping Jazz Cats",
     "price": 330,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 5088960,
-    "title": "DISK-Y",
+    "id": 3053390,
+    "title": "家屋探索 -Japanese House Exploration-",
     "price": 330,
     "ja": true
   },
@@ -3168,9 +3126,9 @@
     "ja": true
   },
   {
-    "id": 4388690,
-    "title": "Poor Samantha: 広場恐怖症のビジュアルノベル",
-    "price": 336,
+    "id": 4051900,
+    "title": "Fish to Cats: Catch & Feed",
+    "price": 335,
     "ja": true
   },
   {
@@ -3182,12 +3140,6 @@
   {
     "id": 5239830,
     "title": "Zombie Apocalypse Together",
-    "price": 336,
-    "ja": true
-  },
-  {
-    "id": 5417280,
-    "title": "Why Does the Ball Fall?",
     "price": 336,
     "ja": true
   },
@@ -3210,12 +3162,6 @@
     "ja": false
   },
   {
-    "id": 427570,
-    "title": "Dawn of Andromeda",
-    "price": 340,
-    "ja": false
-  },
-  {
     "id": 673880,
     "title": "Warhammer 40,000: Mechanicus",
     "price": 340,
@@ -3228,14 +3174,14 @@
     "ja": true
   },
   {
-    "id": 757320,
-    "title": "Atomicrops",
+    "id": 809230,
+    "title": "Unity of Command II",
     "price": 340,
     "ja": false
   },
   {
-    "id": 809230,
-    "title": "Unity of Command II",
+    "id": 1329360,
+    "title": "Lords of Exile",
     "price": 340,
     "ja": false
   },
@@ -3246,22 +3192,10 @@
     "ja": true
   },
   {
-    "id": 2206240,
-    "title": "Footgun: Underground",
-    "price": 340,
-    "ja": false
-  },
-  {
     "id": 3001200,
     "title": "しっぽノワール：反乱レース",
     "price": 344,
     "ja": true
-  },
-  {
-    "id": 33220,
-    "title": "スプリンターセル コンヴィクション",
-    "price": 345,
-    "ja": false
   },
   {
     "id": 518790,
@@ -3273,13 +3207,7 @@
     "id": 539470,
     "title": "Police Stories",
     "price": 345,
-    "ja": true
-  },
-  {
-    "id": 1239320,
-    "title": "Animal Shelter",
-    "price": 345,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1796220,
@@ -3294,20 +3222,20 @@
     "ja": true
   },
   {
-    "id": 2821890,
-    "title": "PegIdle",
+    "id": 2529820,
+    "title": "Wedding Witch",
+    "price": 348,
+    "ja": true
+  },
+  {
+    "id": 2543510,
+    "title": "GUNTOUCHABLES",
     "price": 348,
     "ja": true
   },
   {
     "id": 3769130,
     "title": "Keep on Mining!",
-    "price": 348,
-    "ja": true
-  },
-  {
-    "id": 3799100,
-    "title": "SIDE EFFECTS",
     "price": 348,
     "ja": true
   },
@@ -3326,12 +3254,6 @@
   {
     "id": 221640,
     "title": "Super Hexagon",
-    "price": 350,
-    "ja": false
-  },
-  {
-    "id": 249050,
-    "title": "Dungeon of the ENDLESS™",
     "price": 350,
     "ja": false
   },
@@ -3408,14 +3330,14 @@
     "ja": true
   },
   {
-    "id": 496890,
-    "title": "Replica",
+    "id": 499440,
+    "title": "klocki",
     "price": 350,
     "ja": true
   },
   {
-    "id": 499440,
-    "title": "klocki",
+    "id": 531180,
+    "title": "AIRHEART - Tales of broken Wings",
     "price": 350,
     "ja": true
   },
@@ -3424,6 +3346,12 @@
     "title": "Sally Face - Episode One",
     "price": 350,
     "ja": true
+  },
+  {
+    "id": 657200,
+    "title": "Hand Simulator",
+    "price": 350,
+    "ja": false
   },
   {
     "id": 709920,
@@ -3456,8 +3384,8 @@
     "ja": false
   },
   {
-    "id": 1098510,
-    "title": "LOST EGG",
+    "id": 1162680,
+    "title": "[Chilla's Art] Stigmatized Property | 事故物件",
     "price": 350,
     "ja": true
   },
@@ -3474,12 +3402,6 @@
     "ja": false
   },
   {
-    "id": 1306620,
-    "title": "[Chilla's Art] Missing Children | 行方不明",
-    "price": 350,
-    "ja": true
-  },
-  {
     "id": 1407420,
     "title": "Milo and the Magpies",
     "price": 350,
@@ -3488,6 +3410,12 @@
   {
     "id": 1434880,
     "title": "ROBO OH",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 1512940,
+    "title": "Malody V",
     "price": 350,
     "ja": true
   },
@@ -3516,14 +3444,14 @@
     "ja": true
   },
   {
-    "id": 1646030,
-    "title": "Cat Slide Tiles",
+    "id": 1644750,
+    "title": "Sheep",
     "price": 350,
     "ja": true
   },
   {
-    "id": 1751100,
-    "title": "G-MODEアーカイブス+ 怒首領蜂大往生DX",
+    "id": 1646030,
+    "title": "Cat Slide Tiles",
     "price": 350,
     "ja": true
   },
@@ -3550,12 +3478,6 @@
     "title": "Retro Kart Rush",
     "price": 350,
     "ja": false
-  },
-  {
-    "id": 1901990,
-    "title": "Machine Gun Fury",
-    "price": 350,
-    "ja": true
   },
   {
     "id": 1923790,
@@ -3622,12 +3544,6 @@
     "title": "Fateweaver: The Alchemist's Quandary",
     "price": 350,
     "ja": false
-  },
-  {
-    "id": 2238750,
-    "title": "LOST EGG 3: The Final",
-    "price": 350,
-    "ja": true
   },
   {
     "id": 2287790,
@@ -3726,18 +3642,6 @@
     "ja": true
   },
   {
-    "id": 3014150,
-    "title": "1/8192",
-    "price": 350,
-    "ja": true
-  },
-  {
-    "id": 3036080,
-    "title": "シャワルマの伝説 - Shawarma Legend",
-    "price": 350,
-    "ja": true
-  },
-  {
     "id": 3047720,
     "title": "Wakey Wakey",
     "price": 350,
@@ -3746,6 +3650,12 @@
   {
     "id": 3057180,
     "title": "異常1999:49番地区",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3060170,
+    "title": "Chained in the Backrooms",
     "price": 350,
     "ja": true
   },
@@ -3780,6 +3690,18 @@
     "ja": true
   },
   {
+    "id": 3308150,
+    "title": "Handstand Hank",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3311740,
+    "title": "The Cabin Factory",
+    "price": 350,
+    "ja": true
+  },
+  {
     "id": 3337220,
     "title": "That Level Again",
     "price": 350,
@@ -3806,6 +3728,18 @@
   {
     "id": 3372980,
     "title": "Tower Wizard",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3400040,
+    "title": "心霊物件",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3417120,
+    "title": "レイクサイドバー",
     "price": 350,
     "ja": true
   },
@@ -3894,30 +3828,6 @@
     "ja": true
   },
   {
-    "id": 4015530,
-    "title": "MyVoiceZoo",
-    "price": 350,
-    "ja": true
-  },
-  {
-    "id": 4142980,
-    "title": "Toilet 8",
-    "price": 350,
-    "ja": true
-  },
-  {
-    "id": 4161930,
-    "title": "いえのあじ | A taste of home",
-    "price": 350,
-    "ja": true
-  },
-  {
-    "id": 4226350,
-    "title": "夜勤清掃",
-    "price": 350,
-    "ja": true
-  },
-  {
     "id": 4272720,
     "title": "Pickupbal",
     "price": 350,
@@ -3942,6 +3852,12 @@
     "ja": true
   },
   {
+    "id": 4578060,
+    "title": "巡怪警備 -The Cursed Security-",
+    "price": 350,
+    "ja": true
+  },
+  {
     "id": 5163250,
     "title": "呪ショッピング",
     "price": 350,
@@ -3960,8 +3876,8 @@
     "ja": false
   },
   {
-    "id": 450500,
-    "title": "Ace of Seafood",
+    "id": 4356780,
+    "title": "Screen Stocks スクリーンストック",
     "price": 354,
     "ja": true
   },
@@ -3972,16 +3888,10 @@
     "ja": true
   },
   {
-    "id": 1283410,
-    "title": "Tails of Iron",
+    "id": 984800,
+    "title": "Automachef",
     "price": 358,
     "ja": true
-  },
-  {
-    "id": 398000,
-    "title": "Little Big Adventure 2",
-    "price": 360,
-    "ja": false
   },
   {
     "id": 430960,
@@ -3996,26 +3906,20 @@
     "ja": true
   },
   {
-    "id": 973580,
-    "title": "Sniper Ghost Warrior Contracts",
-    "price": 360,
-    "ja": true
-  },
-  {
     "id": 1121780,
     "title": "Astria Ascending",
     "price": 360,
     "ja": true
   },
   {
-    "id": 1933190,
-    "title": "Bahnsen Knights",
+    "id": 1669500,
+    "title": "We Are One",
     "price": 360,
     "ja": true
   },
   {
-    "id": 2781430,
-    "title": "元祖 落とし寿司 めびうす",
+    "id": 1933190,
+    "title": "Bahnsen Knights",
     "price": 360,
     "ja": true
   },
@@ -4050,14 +3954,20 @@
     "ja": true
   },
   {
-    "id": 2022180,
-    "title": "Miss Neko 3",
-    "price": 369,
+    "id": 5379970,
+    "title": "盤上の王国",
+    "price": 368,
     "ja": true
   },
   {
     "id": 40980,
     "title": "Stronghold Legends: Steam Edition",
+    "price": 370,
+    "ja": false
+  },
+  {
+    "id": 344740,
+    "title": "CRYPTARK",
     "price": 370,
     "ja": false
   },
@@ -4068,9 +3978,15 @@
     "ja": true
   },
   {
-    "id": 3298460,
-    "title": "Pushing it! Together - Sisyphus Co-op",
+    "id": 4568910,
+    "title": "FragMiner",
     "price": 371,
+    "ja": true
+  },
+  {
+    "id": 1269520,
+    "title": "Let Me Out",
+    "price": 375,
     "ja": true
   },
   {
@@ -4089,6 +4005,12 @@
     "id": 5349710,
     "title": "恐応研式 恐怖診断",
     "price": 376,
+    "ja": true
+  },
+  {
+    "id": 5132020,
+    "title": "インターネット4",
+    "price": 378,
     "ja": true
   },
   {
@@ -4116,10 +4038,10 @@
     "ja": true
   },
   {
-    "id": 1318740,
-    "title": "Farlanders",
+    "id": 1137350,
+    "title": "Filament",
     "price": 380,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1507720,
@@ -4152,26 +4074,26 @@
     "ja": true
   },
   {
-    "id": 1351000,
-    "title": "Gangs of Sherwood",
+    "id": 1830630,
+    "title": "Overpass 2",
     "price": 385,
     "ja": true
   },
   {
-    "id": 1819180,
-    "title": "Oxide Room 104",
+    "id": 2207230,
+    "title": "黒竜の魔導士",
+    "price": 385,
+    "ja": true
+  },
+  {
+    "id": 3159570,
+    "title": "Lynked: 火花の旗",
     "price": 385,
     "ja": true
   },
   {
     "id": 807120,
     "title": "Iratus: Lord of the Dead",
-    "price": 389,
-    "ja": true
-  },
-  {
-    "id": 2844700,
-    "title": "ドキドキAI尋問ゲーム 完全版",
     "price": 389,
     "ja": true
   },
@@ -4185,6 +4107,12 @@
     "id": 3293990,
     "title": "がんばれ！受付嬢2 ～Stardust Liberate～",
     "price": 390,
+    "ja": true
+  },
+  {
+    "id": 978190,
+    "title": "Steel Sword Story S",
+    "price": 392,
     "ja": true
   },
   {
@@ -4230,6 +4158,12 @@
     "ja": true
   },
   {
+    "id": 3913270,
+    "title": "Slimeward",
+    "price": 395,
+    "ja": true
+  },
+  {
     "id": 3957810,
     "title": "Beghost",
     "price": 395,
@@ -4256,12 +4190,6 @@
   {
     "id": 4691990,
     "title": "ソーセージについての奇妙なゲーム",
-    "price": 395,
-    "ja": true
-  },
-  {
-    "id": 4815880,
-    "title": "ノノグラム探偵",
     "price": 395,
     "ja": true
   },
@@ -4314,6 +4242,12 @@
     "ja": false
   },
   {
+    "id": 22600,
+    "title": "Worms Reloaded",
+    "price": 396,
+    "ja": false
+  },
+  {
     "id": 200260,
     "title": "Batman: Arkham City - Game of the Year Edition",
     "price": 396,
@@ -4356,22 +4290,10 @@
     "ja": true
   },
   {
-    "id": 285160,
-    "title": "LEGO® The Hobbit™",
-    "price": 396,
-    "ja": false
-  },
-  {
     "id": 352400,
     "title": "LEGO® Jurassic World",
     "price": 396,
     "ja": false
-  },
-  {
-    "id": 493540,
-    "title": "Figment",
-    "price": 396,
-    "ja": true
   },
   {
     "id": 1933180,
@@ -4419,7 +4341,7 @@
     "id": 907650,
     "title": "Stronghold: Warlords",
     "price": 398,
-    "ja": true
+    "ja": false
   },
   {
     "id": 813630,
@@ -4434,8 +4356,8 @@
     "ja": true
   },
   {
-    "id": 5272190,
-    "title": "Lootkeeper: Tidy Up the Loot",
+    "id": 2259310,
+    "title": "ORDER 13",
     "price": 399,
     "ja": true
   },
@@ -4446,38 +4368,20 @@
     "ja": true
   },
   {
-    "id": 1328840,
-    "title": "Lost in Play",
+    "id": 1957760,
+    "title": "Islands & Trains",
     "price": 400,
     "ja": true
   },
   {
-    "id": 1713060,
-    "title": "G-MODEアーカイブス39 フライハイトクラウディア4 永遠の絆",
+    "id": 2379910,
+    "title": "ディストピカ：未来都市の箱庭",
     "price": 400,
     "ja": true
   },
   {
-    "id": 2002220,
-    "title": "ソウル ハンター~血の輪舞",
-    "price": 400,
-    "ja": true
-  },
-  {
-    "id": 2488510,
-    "title": "FatalZone",
-    "price": 400,
-    "ja": true
-  },
-  {
-    "id": 2850170,
-    "title": "鳥魂2 ～みんなでチキン度診断～",
-    "price": 400,
-    "ja": true
-  },
-  {
-    "id": 3073580,
-    "title": "Aquatic Store Simulator",
+    "id": 2742710,
+    "title": "お掃除日和",
     "price": 400,
     "ja": true
   },
@@ -4492,6 +4396,24 @@
     "title": "怪異番号~20××~",
     "price": 400,
     "ja": true
+  },
+  {
+    "id": 4456110,
+    "title": "アストロ採掘社",
+    "price": 400,
+    "ja": true
+  },
+  {
+    "id": 5547050,
+    "title": "澱 —— 夜番",
+    "price": 400,
+    "ja": true
+  },
+  {
+    "id": 881320,
+    "title": "The LEGO Movie 2 Videogame",
+    "price": 401,
+    "ja": false
   },
   {
     "id": 3946950,
@@ -4551,11 +4473,17 @@
     "id": 232890,
     "title": "Stronghold Crusader 2",
     "price": 410,
-    "ja": true
+    "ja": false
   },
   {
     "id": 334940,
     "title": "Yoku's Island Express",
+    "price": 410,
+    "ja": true
+  },
+  {
+    "id": 577230,
+    "title": "三國志漢末覇業",
     "price": 410,
     "ja": true
   },
@@ -4578,12 +4506,6 @@
     "ja": false
   },
   {
-    "id": 968970,
-    "title": "Lumberjack's Dynasty",
-    "price": 410,
-    "ja": true
-  },
-  {
     "id": 1025960,
     "title": "ベリード・スターズ",
     "price": 410,
@@ -4596,14 +4518,14 @@
     "ja": true
   },
   {
-    "id": 1154810,
-    "title": "Going Under",
+    "id": 1161870,
+    "title": "Epiphyllum in Love",
     "price": 410,
     "ja": false
   },
   {
-    "id": 1161870,
-    "title": "Epiphyllum in Love",
+    "id": 1220150,
+    "title": "Blue Fire",
     "price": 410,
     "ja": false
   },
@@ -4616,12 +4538,6 @@
   {
     "id": 1338020,
     "title": "Super Glitter Rush",
-    "price": 410,
-    "ja": true
-  },
-  {
-    "id": 1338770,
-    "title": "Sniper Ghost Warrior Contracts 2",
     "price": 410,
     "ja": true
   },
@@ -4722,12 +4638,6 @@
     "ja": true
   },
   {
-    "id": 5531790,
-    "title": "Desert Cleaner",
-    "price": 419,
-    "ja": true
-  },
-  {
     "id": 559650,
     "title": "Witch It",
     "price": 420,
@@ -4737,7 +4647,7 @@
     "id": 651670,
     "title": "Star Renegades",
     "price": 420,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1016920,
@@ -4749,13 +4659,13 @@
     "id": 1054430,
     "title": "フリング・トゥ・ザ・フィニッシュ Fling to the Finish",
     "price": 420,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1086620,
-    "title": "Selfloss",
+    "id": 1343340,
+    "title": "HORROR TALES: The Beggar",
     "price": 420,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1376960,
@@ -4764,14 +4674,20 @@
     "ja": true
   },
   {
-    "id": 1555140,
-    "title": "Born of Bread",
+    "id": 1481440,
+    "title": "Guardians Frontline",
     "price": 420,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1647920,
     "title": "Valfaris: Mecha Therion",
+    "price": 420,
+    "ja": true
+  },
+  {
+    "id": 1956040,
+    "title": "Kingdom Eighties",
     "price": 420,
     "ja": false
   },
@@ -4800,20 +4716,8 @@
     "ja": true
   },
   {
-    "id": 4206270,
-    "title": "Wireworks",
-    "price": 420,
-    "ja": true
-  },
-  {
     "id": 4244930,
     "title": "Log.in",
-    "price": 420,
-    "ja": true
-  },
-  {
-    "id": 4546890,
-    "title": "Noblefold: Kingdoms of Chance",
     "price": 420,
     "ja": true
   },
@@ -4836,12 +4740,6 @@
     "ja": true
   },
   {
-    "id": 5417370,
-    "title": "东方自走棋",
-    "price": 420,
-    "ja": true
-  },
-  {
     "id": 5455340,
     "title": "Punch The Walls",
     "price": 420,
@@ -4854,14 +4752,14 @@
     "ja": true
   },
   {
-    "id": 4443690,
-    "title": "隅っこの魔女",
+    "id": 4660210,
+    "title": "Poolrooms Museum",
     "price": 423,
     "ja": true
   },
   {
-    "id": 4978410,
-    "title": "Too Many Pieces",
+    "id": 5045910,
+    "title": "Statue Gallery: Back in One Piece",
     "price": 424,
     "ja": true
   },
@@ -4884,16 +4782,22 @@
     "ja": true
   },
   {
+    "id": 1158940,
+    "title": "Blazing Sails",
+    "price": 425,
+    "ja": true
+  },
+  {
     "id": 1162700,
     "title": "Midnight Protocol",
     "price": 425,
     "ja": true
   },
   {
-    "id": 1543710,
-    "title": "Beyond Galaxyland",
+    "id": 1445790,
+    "title": "Make Way",
     "price": 425,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1781890,
@@ -4905,11 +4809,17 @@
     "id": 2237970,
     "title": "Outpath",
     "price": 425,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2721530,
     "title": "Afterplace",
+    "price": 425,
+    "ja": true
+  },
+  {
+    "id": 4566690,
+    "title": "180°",
     "price": 425,
     "ja": true
   },
@@ -4922,12 +4832,6 @@
   {
     "id": 4819300,
     "title": "Kaiju Harvest",
-    "price": 425,
-    "ja": true
-  },
-  {
-    "id": 5080570,
-    "title": "Cecilia",
     "price": 425,
     "ja": true
   },
@@ -4965,7 +4869,7 @@
     "id": 702670,
     "title": "Donut County",
     "price": 437,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1491670,
@@ -4977,7 +4881,7 @@
     "id": 973760,
     "title": "Thronebreaker: The Witcher Tales",
     "price": 439,
-    "ja": true
+    "ja": false
   },
   {
     "id": 239820,
@@ -4992,14 +4896,20 @@
     "ja": true
   },
   {
-    "id": 3054610,
-    "title": "アーティファクトシーカー",
+    "id": 2581050,
+    "title": "神椿市協奏中。",
     "price": 440,
     "ja": true
   },
   {
     "id": 3070380,
     "title": "スペースウィル",
+    "price": 440,
+    "ja": true
+  },
+  {
+    "id": 3215170,
+    "title": "NEEDY GIRL OVERDOSE タイピング オブ ザ ネット",
     "price": 440,
     "ja": true
   },
@@ -5043,6 +4953,12 @@
     "id": 1088790,
     "title": "Rebel Inc: Escalation レーベル・インク：エスカレーション",
     "price": 444,
+    "ja": true
+  },
+  {
+    "id": 2506480,
+    "title": "Clue/Cluedo",
+    "price": 444,
     "ja": false
   },
   {
@@ -5078,6 +4994,12 @@
   {
     "id": 2334280,
     "title": "Stick to the Plan",
+    "price": 448,
+    "ja": true
+  },
+  {
+    "id": 5518840,
+    "title": "Little St. Files Mayhem",
     "price": 448,
     "ja": true
   },
@@ -5154,6 +5076,12 @@
     "ja": true
   },
   {
+    "id": 5366060,
+    "title": "A Personal Winter",
+    "price": 450,
+    "ja": true
+  },
+  {
     "id": 3767740,
     "title": "Outhold",
     "price": 454,
@@ -5196,24 +5124,6 @@
     "ja": true
   },
   {
-    "id": 4643930,
-    "title": "Serve Or Die",
-    "price": 458,
-    "ja": true
-  },
-  {
-    "id": 4847780,
-    "title": "Chaos Warrior",
-    "price": 458,
-    "ja": false
-  },
-  {
-    "id": 5182260,
-    "title": "Keyboard Chaos",
-    "price": 458,
-    "ja": true
-  },
-  {
     "id": 57300,
     "title": "Amnesia: The Dark Descent",
     "price": 460,
@@ -5224,12 +5134,6 @@
     "title": "Amnesia: A Machine for Pigs",
     "price": 460,
     "ja": false
-  },
-  {
-    "id": 242860,
-    "title": "Verdun",
-    "price": 460,
-    "ja": true
   },
   {
     "id": 359510,
@@ -5244,20 +5148,26 @@
     "ja": true
   },
   {
+    "id": 633460,
+    "title": "Tannenberg",
+    "price": 460,
+    "ja": false
+  },
+  {
     "id": 701160,
     "title": "Kingdom Two Crowns",
     "price": 460,
     "ja": true
   },
   {
-    "id": 1015920,
-    "title": "Ynglet",
+    "id": 711540,
+    "title": "Lonely Mountains: Downhill",
     "price": 460,
     "ja": true
   },
   {
-    "id": 1520760,
-    "title": "Tyrant's Blessing",
+    "id": 1015920,
+    "title": "Ynglet",
     "price": 460,
     "ja": true
   },
@@ -5277,7 +5187,7 @@
     "id": 1815230,
     "title": "Summum Aeterna",
     "price": 460,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1823710,
@@ -5289,11 +5199,17 @@
     "id": 1831700,
     "title": "Tin Hearts",
     "price": 460,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1865960,
     "title": "Symphonia",
+    "price": 460,
+    "ja": true
+  },
+  {
+    "id": 1891620,
+    "title": "Lempo",
     "price": 460,
     "ja": true
   },
@@ -5322,14 +5238,20 @@
     "ja": true
   },
   {
-    "id": 2917350,
-    "title": "Spin Hero",
+    "id": 2198070,
+    "title": "段ボールの町",
     "price": 460,
     "ja": true
   },
   {
-    "id": 3957050,
-    "title": "Ballatory",
+    "id": 2315400,
+    "title": "Knights in Tight Spaces",
+    "price": 460,
+    "ja": true
+  },
+  {
+    "id": 2917350,
+    "title": "Spin Hero",
     "price": 460,
     "ja": true
   },
@@ -5340,10 +5262,22 @@
     "ja": false
   },
   {
-    "id": 3187550,
-    "title": "Cape Hideous",
+    "id": 428660,
+    "title": "Deliver Us The Moon",
+    "price": 462,
+    "ja": true
+  },
+  {
+    "id": 1610470,
+    "title": "MXGP 2021 - The Official Motocross Videogame",
     "price": 462,
     "ja": false
+  },
+  {
+    "id": 2262240,
+    "title": "ロジカル真王",
+    "price": 462,
+    "ja": true
   },
   {
     "id": 3745250,
@@ -5364,6 +5298,12 @@
     "ja": false
   },
   {
+    "id": 3872000,
+    "title": "Deadline Escape",
+    "price": 464,
+    "ja": false
+  },
+  {
     "id": 3810240,
     "title": "In Full Bloom",
     "price": 465,
@@ -5380,12 +5320,6 @@
     "title": "KAMI",
     "price": 470,
     "ja": false
-  },
-  {
-    "id": 389510,
-    "title": "Wild Animal Racing",
-    "price": 470,
-    "ja": true
   },
   {
     "id": 532110,
@@ -5414,12 +5348,6 @@
   {
     "id": 869690,
     "title": "Cat Lady - The Card Game",
-    "price": 470,
-    "ja": true
-  },
-  {
-    "id": 952040,
-    "title": "MUSYNX",
     "price": 470,
     "ja": true
   },
@@ -5510,6 +5438,12 @@
   {
     "id": 2653790,
     "title": "８番出口",
+    "price": 470,
+    "ja": true
+  },
+  {
+    "id": 2744880,
+    "title": "Climber Animals: Together",
     "price": 470,
     "ja": true
   },
@@ -5640,12 +5574,6 @@
     "ja": true
   },
   {
-    "id": 3505280,
-    "title": "Fluffy's House",
-    "price": 470,
-    "ja": true
-  },
-  {
     "id": 3541750,
     "title": "古咒迷途 (lost curse)",
     "price": 470,
@@ -5694,6 +5622,12 @@
     "ja": true
   },
   {
+    "id": 4084120,
+    "title": "CODEX MORTIS",
+    "price": 470,
+    "ja": true
+  },
+  {
     "id": 4124880,
     "title": "Hidden Cats in Christmas",
     "price": 470,
@@ -5702,12 +5636,6 @@
   {
     "id": 4327530,
     "title": "ギルド探求団へようこそ！",
-    "price": 470,
-    "ja": true
-  },
-  {
-    "id": 4359800,
-    "title": "Don't Panic Together",
     "price": 470,
     "ja": true
   },
@@ -5760,8 +5688,26 @@
     "ja": true
   },
   {
+    "id": 1222060,
+    "title": "千里の棋譜 ～現代将棋ミステリー～",
+    "price": 480,
+    "ja": true
+  },
+  {
     "id": 1267910,
     "title": "Melvor Idle",
+    "price": 480,
+    "ja": true
+  },
+  {
+    "id": 1965390,
+    "title": "オンライン線香花火",
+    "price": 480,
+    "ja": true
+  },
+  {
+    "id": 2015240,
+    "title": "Dwarven Realms",
     "price": 480,
     "ja": true
   },
@@ -5780,6 +5726,12 @@
   {
     "id": 2591410,
     "title": "Moose Miners",
+    "price": 480,
+    "ja": true
+  },
+  {
+    "id": 2655590,
+    "title": "カード王国",
     "price": 480,
     "ja": true
   },
@@ -5832,16 +5784,34 @@
     "ja": true
   },
   {
+    "id": 5366030,
+    "title": "ミスカトニック大学美術部",
+    "price": 480,
+    "ja": true
+  },
+  {
+    "id": 1582410,
+    "title": "Manafinder",
+    "price": 482,
+    "ja": true
+  },
+  {
     "id": 4074010,
     "title": "Dig, Dig, Die",
     "price": 484,
     "ja": true
   },
   {
-    "id": 826940,
-    "title": "Maid of Sker",
-    "price": 488,
-    "ja": false
+    "id": 5144560,
+    "title": "Yukinite Depths",
+    "price": 487,
+    "ja": true
+  },
+  {
+    "id": 3907940,
+    "title": "MMO98",
+    "price": 489,
+    "ja": true
   },
   {
     "id": 400170,
@@ -5868,8 +5838,8 @@
     "ja": true
   },
   {
-    "id": 1796200,
-    "title": "誰がだぁれ？",
+    "id": 1790340,
+    "title": "みんなで空気読み。オンライン",
     "price": 490,
     "ja": true
   },
@@ -5904,8 +5874,8 @@
     "ja": true
   },
   {
-    "id": 3254460,
-    "title": "NINJA REVENGER",
+    "id": 2988300,
+    "title": "Bugtopia ムシのハビタット",
     "price": 490,
     "ja": true
   },
@@ -5914,12 +5884,6 @@
     "title": "Capote",
     "price": 490,
     "ja": false
-  },
-  {
-    "id": 3511030,
-    "title": "ミニ・コージールーム：ローファイ",
-    "price": 490,
-    "ja": true
   },
   {
     "id": 3618390,
@@ -5994,34 +5958,10 @@
     "ja": true
   },
   {
-    "id": 3739920,
-    "title": "math is hard",
-    "price": 493,
-    "ja": false
-  },
-  {
-    "id": 5029630,
-    "title": "今日も冒険者ギルドは平和です。",
-    "price": 493,
+    "id": 5329820,
+    "title": "南国荘園の物語：お片づけ隊",
+    "price": 494,
     "ja": true
-  },
-  {
-    "id": 5178940,
-    "title": "Gravith",
-    "price": 493,
-    "ja": true
-  },
-  {
-    "id": 5472200,
-    "title": "Bee Shrimp Aquarium",
-    "price": 493,
-    "ja": true
-  },
-  {
-    "id": 207350,
-    "title": "Ys Origin",
-    "price": 495,
-    "ja": false
   },
   {
     "id": 312540,
@@ -6036,10 +5976,16 @@
     "ja": false
   },
   {
-    "id": 683900,
-    "title": "RollerCoaster Tycoon® Classic",
+    "id": 332200,
+    "title": "Axiom Verge",
     "price": 495,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 529660,
+    "title": "Mages of Mystralia",
+    "price": 495,
+    "ja": true
   },
   {
     "id": 1043260,
@@ -6114,6 +6060,12 @@
     "ja": true
   },
   {
+    "id": 5417420,
+    "title": "やさ死くシて",
+    "price": 497,
+    "ja": true
+  },
+  {
     "id": 3320,
     "title": "Insaniquarium Deluxe",
     "price": 498,
@@ -6162,12 +6114,6 @@
     "ja": false
   },
   {
-    "id": 281610,
-    "title": "Homeworld: Deserts of Kharak",
-    "price": 498,
-    "ja": false
-  },
-  {
     "id": 298030,
     "title": "Total Annihilation",
     "price": 498,
@@ -6204,12 +6150,6 @@
     "ja": true
   },
   {
-    "id": 644830,
-    "title": "The Surge 2",
-    "price": 498,
-    "ja": true
-  },
-  {
     "id": 664180,
     "title": "Draw Puzzle 画之谜",
     "price": 498,
@@ -6234,16 +6174,22 @@
     "ja": true
   },
   {
-    "id": 1052580,
-    "title": "farewell planet / おわかれのほし",
+    "id": 1034910,
+    "title": "Blaster Master Zero 2",
+    "price": 498,
+    "ja": true
+  },
+  {
+    "id": 205610,
+    "title": "Port Royale 3",
     "price": 499,
     "ja": true
   },
   {
-    "id": 1687700,
-    "title": "Crash Time - Undercover",
+    "id": 1052580,
+    "title": "farewell planet / おわかれのほし",
     "price": 499,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1794680,
@@ -6254,6 +6200,24 @@
   {
     "id": 2166690,
     "title": "Savage: Ultimate Boss Fight",
+    "price": 499,
+    "ja": true
+  },
+  {
+    "id": 2398170,
+    "title": "BORE BLASTERS",
+    "price": 499,
+    "ja": true
+  },
+  {
+    "id": 2693930,
+    "title": "サイコロ勇者と魔王の城",
+    "price": 499,
+    "ja": true
+  },
+  {
+    "id": 3645890,
+    "title": "GONE Fishing",
     "price": 499,
     "ja": true
   },
@@ -6294,12 +6258,6 @@
     "ja": true
   },
   {
-    "id": 651340,
-    "title": "Shephy",
-    "price": 500,
-    "ja": true
-  },
-  {
     "id": 1156990,
     "title": "シロナガス島への帰還 -Return to Shironagasu Island-",
     "price": 500,
@@ -6308,6 +6266,12 @@
   {
     "id": 1217830,
     "title": "Khimera: Puzzle Island",
+    "price": 500,
+    "ja": true
+  },
+  {
+    "id": 1475300,
+    "title": "Barbarian",
     "price": 500,
     "ja": true
   },
@@ -6344,6 +6308,12 @@
   {
     "id": 2113850,
     "title": "Spirit City: Lofi Sessions",
+    "price": 500,
+    "ja": true
+  },
+  {
+    "id": 2138100,
+    "title": "ギシンアンキ ～二人用人狼～",
     "price": 500,
     "ja": true
   },
@@ -6386,18 +6356,6 @@
   {
     "id": 3121110,
     "title": "Zort",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 3308150,
-    "title": "Handstand Hank",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 3344750,
-    "title": "デバッグデッドライン | DEBUG DEADLINE",
     "price": 500,
     "ja": true
   },
@@ -6468,6 +6426,18 @@
     "ja": true
   },
   {
+    "id": 4575390,
+    "title": "ワンワンバトル",
+    "price": 500,
+    "ja": true
+  },
+  {
+    "id": 4811080,
+    "title": "No Visitors Allowed",
+    "price": 500,
+    "ja": true
+  },
+  {
     "id": 4981040,
     "title": "恐怖夜話 第二夜",
     "price": 500,
@@ -6486,6 +6456,12 @@
     "ja": false
   },
   {
+    "id": 45740,
+    "title": "Dead Rising® 2",
+    "price": 506,
+    "ja": true
+  },
+  {
     "id": 316610,
     "title": "A Good Snowman Is Hard To Build",
     "price": 510,
@@ -6495,7 +6471,13 @@
     "id": 641320,
     "title": "Cooking Simulator",
     "price": 512,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 858820,
+    "title": "トライブス オブ ミッドガルド",
+    "price": 512,
+    "ja": true
   },
   {
     "id": 1424330,
@@ -6514,12 +6496,6 @@
     "title": "Bully: Scholarship Edition",
     "price": 518,
     "ja": false
-  },
-  {
-    "id": 5005750,
-    "title": "The Attic: A Mystery Puzzle Game",
-    "price": 519,
-    "ja": true
   },
   {
     "id": 584640,
@@ -6558,12 +6534,6 @@
     "ja": false
   },
   {
-    "id": 1509960,
-    "title": "PICO PARK",
-    "price": 520,
-    "ja": false
-  },
-  {
     "id": 1935660,
     "title": "Chop Goblins",
     "price": 520,
@@ -6576,27 +6546,9 @@
     "ja": false
   },
   {
-    "id": 3198540,
-    "title": "Dungeon Antiqua",
-    "price": 520,
-    "ja": true
-  },
-  {
-    "id": 4286550,
-    "title": "Keep on Mining! - Worlds",
-    "price": 520,
-    "ja": true
-  },
-  {
     "id": 5544560,
     "title": "Midnight Yakiniku | 深夜焼肉",
     "price": 522,
-    "ja": false
-  },
-  {
-    "id": 4737320,
-    "title": "GANA FORCE",
-    "price": 524,
     "ja": true
   },
   {
@@ -6606,16 +6558,10 @@
     "ja": true
   },
   {
-    "id": 470220,
-    "title": "UNO",
-    "price": 528,
-    "ja": true
-  },
-  {
     "id": 920210,
     "title": "レゴ®スター・ウォーズ／スカイウォーカー・サーガ",
     "price": 528,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1946560,
@@ -6651,6 +6597,12 @@
     "id": 4422260,
     "title": "ハコニワデンキ Hakoniwa Electric",
     "price": 540,
+    "ja": false
+  },
+  {
+    "id": 4835870,
+    "title": "Table Of Truth",
+    "price": 540,
     "ja": true
   },
   {
@@ -6660,10 +6612,22 @@
     "ja": true
   },
   {
+    "id": 305620,
+    "title": "The Long Dark",
+    "price": 550,
+    "ja": true
+  },
+  {
     "id": 1599880,
     "title": "Cats in Time",
     "price": 550,
     "ja": false
+  },
+  {
+    "id": 2644610,
+    "title": "忍び寄る恐怖：クトゥルフ選集",
+    "price": 550,
+    "ja": true
   },
   {
     "id": 3370870,
@@ -6678,12 +6642,6 @@
     "ja": false
   },
   {
-    "id": 5288650,
-    "title": "Love Locks",
-    "price": 559,
-    "ja": true
-  },
-  {
     "id": 874260,
     "title": "The Forgotten City",
     "price": 560,
@@ -6693,7 +6651,7 @@
     "id": 1137300,
     "title": "Sherlock Holmes Chapter One",
     "price": 560,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3399960,
@@ -6735,13 +6693,19 @@
     "id": 4703230,
     "title": "While 1",
     "price": 564,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 5020760,
+    "title": "Kitchen Tidy",
+    "price": 564,
+    "ja": true
   },
   {
     "id": 5529210,
     "title": "Auto Mechanic Tidy Up",
     "price": 564,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2881650,
@@ -6753,7 +6717,7 @@
     "id": 4412320,
     "title": "Dumb Ways to Build",
     "price": 571,
-    "ja": false
+    "ja": true
   },
   {
     "id": 359320,
@@ -6783,7 +6747,7 @@
     "id": 1599600,
     "title": "プレートアップ！",
     "price": 575,
-    "ja": true
+    "ja": false
   },
   {
     "id": 70300,
@@ -6897,7 +6861,7 @@
     "id": 1436990,
     "title": "Feign",
     "price": 580,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1454400,
@@ -6951,7 +6915,7 @@
     "id": 1942280,
     "title": "Brotato",
     "price": 580,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1944570,
@@ -7068,8 +7032,8 @@
     "ja": false
   },
   {
-    "id": 3587610,
-    "title": "The Dark Queen of Mortholme",
+    "id": 3757210,
+    "title": "利用規約に同意したい",
     "price": 580,
     "ja": true
   },
@@ -7092,6 +7056,12 @@
     "ja": false
   },
   {
+    "id": 5472200,
+    "title": "Bee Shrimp Aquarium",
+    "price": 580,
+    "ja": true
+  },
+  {
     "id": 5282710,
     "title": "恵みの大地",
     "price": 585,
@@ -7101,7 +7071,7 @@
     "id": 431240,
     "title": "Golf With Your Friends",
     "price": 589,
-    "ja": true
+    "ja": false
   },
   {
     "id": 460920,
@@ -7129,7 +7099,7 @@
   },
   {
     "id": 5062970,
-    "title": "Incremental Pachinko Heaven",
+    "title": "インクリメンタル・パチンコヘブン",
     "price": 595,
     "ja": true
   },
@@ -7143,7 +7113,7 @@
     "id": 578330,
     "title": "LEGO® City Undercover",
     "price": 597,
-    "ja": true
+    "ja": false
   },
   {
     "id": 410980,
@@ -7154,6 +7124,12 @@
   {
     "id": 526490,
     "title": "ひぐらしのなく頃に奉 暇潰し編",
+    "price": 598,
+    "ja": true
+  },
+  {
+    "id": 3525970,
+    "title": "Horripilant",
     "price": 598,
     "ja": true
   },
@@ -7182,6 +7158,18 @@
     "ja": false
   },
   {
+    "id": 2521630,
+    "title": "Mini Settlers",
+    "price": 600,
+    "ja": true
+  },
+  {
+    "id": 2698780,
+    "title": "コントラクト・ヴィレ",
+    "price": 600,
+    "ja": true
+  },
+  {
     "id": 2719060,
     "title": "ミラージュフェザーズ / Mirage Feathers",
     "price": 600,
@@ -7206,10 +7194,16 @@
     "ja": true
   },
   {
+    "id": 4359360,
+    "title": "リサイクル工房",
+    "price": 600,
+    "ja": true
+  },
+  {
     "id": 5040220,
     "title": "HoloCozy",
     "price": 600,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1390350,
@@ -7218,15 +7212,15 @@
     "ja": true
   },
   {
-    "id": 543460,
-    "title": "Dead Rising 4",
+    "id": 265550,
+    "title": "Dead Rising 3 Apocalypse Edition",
     "price": 609,
     "ja": true
   },
   {
-    "id": 1949030,
-    "title": "Sherlock Holmes The Awakened",
-    "price": 613,
+    "id": 543460,
+    "title": "Dead Rising 4",
+    "price": 609,
     "ja": true
   },
   {
@@ -7260,15 +7254,9 @@
     "ja": false
   },
   {
-    "id": 629820,
-    "title": "Maneater",
+    "id": 1918530,
+    "title": "G1牧場ステークス",
     "price": 627,
-    "ja": true
-  },
-  {
-    "id": 1279510,
-    "title": "Screw Drivers",
-    "price": 630,
     "ja": true
   },
   {
@@ -7281,7 +7269,7 @@
     "id": 4714820,
     "title": "SuperReap",
     "price": 632,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4294490,
@@ -7290,27 +7278,21 @@
     "ja": false
   },
   {
+    "id": 4833220,
+    "title": "ダンジョン金策隊",
+    "price": 633,
+    "ja": false
+  },
+  {
     "id": 5450560,
     "title": "Escape the Walls",
     "price": 634,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2400160,
     "title": "Glyphica: Typing Survival",
     "price": 637,
-    "ja": true
-  },
-  {
-    "id": 2879980,
-    "title": "ざこのあひる",
-    "price": 637,
-    "ja": true
-  },
-  {
-    "id": 675010,
-    "title": "MudRunner",
-    "price": 640,
     "ja": false
   },
   {
@@ -7320,22 +7302,16 @@
     "ja": false
   },
   {
-    "id": 2355150,
-    "title": "マッドボーン：カエル管理シミュレーター | Mudborne",
-    "price": 644,
-    "ja": false
-  },
-  {
     "id": 2514960,
     "title": "Refind Self: 性格診断ゲーム",
     "price": 644,
-    "ja": false
+    "ja": true
   },
   {
     "id": 367500,
     "title": "Dragon's Dogma: Dark Arisen",
     "price": 650,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5228920,
@@ -7371,7 +7347,7 @@
     "id": 4800590,
     "title": "Supermarket Chaos",
     "price": 655,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5020310,
@@ -7383,12 +7359,6 @@
     "id": 2950340,
     "title": "LEGO® Harry Potter™ Collection",
     "price": 657,
-    "ja": false
-  },
-  {
-    "id": 360430,
-    "title": "『マフィアIII コンプリート・エディション』",
-    "price": 660,
     "ja": true
   },
   {
@@ -7407,12 +7377,18 @@
     "id": 3405340,
     "title": "Megabonk",
     "price": 660,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4244510,
     "title": "Pratfall",
     "price": 660,
+    "ja": false
+  },
+  {
+    "id": 501300,
+    "title": "What Remains of Edith Finch",
+    "price": 662,
     "ja": true
   },
   {
@@ -7431,7 +7407,7 @@
     "id": 870780,
     "title": "Control Ultimate Edition",
     "price": 675,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2904000,
@@ -7443,12 +7419,6 @@
     "id": 3596700,
     "title": "TerraTech レギオン",
     "price": 675,
-    "ja": true
-  },
-  {
-    "id": 4745080,
-    "title": "クトゥルフ囲碁指南",
-    "price": 676,
     "ja": true
   },
   {
@@ -7464,12 +7434,6 @@
     "ja": true
   },
   {
-    "id": 282140,
-    "title": "SOMA",
-    "price": 680,
-    "ja": false
-  },
-  {
     "id": 576770,
     "title": "Low Magic Age",
     "price": 680,
@@ -7482,26 +7446,8 @@
     "ja": true
   },
   {
-    "id": 1590230,
-    "title": "Tyrion Cuthbert: Attorney of the Arcane",
-    "price": 680,
-    "ja": false
-  },
-  {
     "id": 1684410,
     "title": "アザラシの世界",
-    "price": 680,
-    "ja": true
-  },
-  {
-    "id": 2843190,
-    "title": "Camper Van: Make it Home",
-    "price": 680,
-    "ja": true
-  },
-  {
-    "id": 5472250,
-    "title": "Midnight Rest Stop | 深夜ドライブイン",
     "price": 680,
     "ja": true
   },
@@ -7509,6 +7455,12 @@
     "id": 5191120,
     "title": "PERI.CO",
     "price": 689,
+    "ja": true
+  },
+  {
+    "id": 726840,
+    "title": "ゲームスタジオタイクーン (City Game Studio)",
+    "price": 690,
     "ja": true
   },
   {
@@ -7521,12 +7473,24 @@
     "id": 1330000,
     "title": "ストーレンレルム",
     "price": 690,
+    "ja": false
+  },
+  {
+    "id": 2020710,
+    "title": "Havendock",
+    "price": 690,
     "ja": true
   },
   {
-    "id": 1687000,
-    "title": "Fading Afternoon",
+    "id": 3530820,
+    "title": "Puzzling Places - 3D Jigsaw Sim",
     "price": 690,
+    "ja": true
+  },
+  {
+    "id": 4167640,
+    "title": "Horde of Distraction",
+    "price": 692,
     "ja": true
   },
   {
@@ -7540,6 +7504,12 @@
     "title": "The Last Squad",
     "price": 693,
     "ja": false
+  },
+  {
+    "id": 3160640,
+    "title": "Don't Drop The Cake",
+    "price": 694,
+    "ja": true
   },
   {
     "id": 264080,
@@ -7582,6 +7552,12 @@
     "title": "Trepang2",
     "price": 699,
     "ja": true
+  },
+  {
+    "id": 5531790,
+    "title": "Desert Cleaner",
+    "price": 699,
+    "ja": false
   },
   {
     "id": 3480,
@@ -7644,6 +7620,12 @@
     "ja": true
   },
   {
+    "id": 1591290,
+    "title": "Tree Simulator 2022",
+    "price": 700,
+    "ja": false
+  },
+  {
     "id": 2291760,
     "title": "Papa's Freezeria Deluxe",
     "price": 700,
@@ -7665,7 +7647,7 @@
     "id": 2464880,
     "title": "Terracards",
     "price": 700,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2922410,
@@ -7704,15 +7686,15 @@
     "ja": false
   },
   {
-    "id": 4173110,
-    "title": "大岩持ち上げ！チルノちゃん！",
+    "id": 4018610,
+    "title": "A Game About Digging A Hole™ Together",
     "price": 700,
     "ja": true
   },
   {
-    "id": 2436340,
-    "title": "ゆらぎ荘の幽奈さん 湯けむり迷宮 極み",
-    "price": 704,
+    "id": 4173110,
+    "title": "大岩持ち上げ！チルノちゃん！",
+    "price": 700,
     "ja": true
   },
   {
@@ -7728,14 +7710,8 @@
     "ja": false
   },
   {
-    "id": 4994890,
-    "title": "ブラックホールになろう",
-    "price": 705,
-    "ja": true
-  },
-  {
-    "id": 5182360,
-    "title": "Boss After Boss",
+    "id": 5181520,
+    "title": "Mycelarium",
     "price": 705,
     "ja": true
   },
@@ -7758,20 +7734,20 @@
     "ja": true
   },
   {
-    "id": 3126150,
-    "title": "違う星のぼくら",
-    "price": 710,
-    "ja": true
-  },
-  {
-    "id": 4183130,
-    "title": "WE'RE ALL IN!",
-    "price": 713,
-    "ja": true
+    "id": 5123310,
+    "title": "Trash to Trees: Tidy up the forest!",
+    "price": 711,
+    "ja": false
   },
   {
     "id": 5152560,
     "title": "Quadrillion Carrots",
+    "price": 718,
+    "ja": true
+  },
+  {
+    "id": 5535320,
+    "title": "Tidy Up Christmas Shop",
     "price": 718,
     "ja": true
   },
@@ -7794,20 +7770,14 @@
     "ja": true
   },
   {
-    "id": 2560240,
-    "title": "Biped 2",
-    "price": 720,
-    "ja": true
-  },
-  {
     "id": 2714620,
     "title": "Duck Detective: The Ghost of Glamping",
     "price": 720,
     "ja": false
   },
   {
-    "id": 3406850,
-    "title": "デバッグヒーロー (Debugging Hero)",
+    "id": 3324650,
+    "title": "Judenki Kashite",
     "price": 720,
     "ja": true
   },
@@ -7836,12 +7806,6 @@
     "ja": true
   },
   {
-    "id": 1975580,
-    "title": "Wild Woods",
-    "price": 726,
-    "ja": true
-  },
-  {
     "id": 2688570,
     "title": "The Inn-Sanity",
     "price": 726,
@@ -7851,13 +7815,25 @@
     "id": 5274670,
     "title": "ノロイズミ(呪イ棲ミ)",
     "price": 736,
+    "ja": false
+  },
+  {
+    "id": 521710,
+    "title": "三國志III",
+    "price": 740,
+    "ja": true
+  },
+  {
+    "id": 521730,
+    "title": "三國志IV with パワーアップキット",
+    "price": 740,
     "ja": true
   },
   {
     "id": 521750,
     "title": "三國志V with パワーアップキット",
     "price": 740,
-    "ja": true
+    "ja": false
   },
   {
     "id": 628020,
@@ -7869,7 +7845,7 @@
     "id": 628030,
     "title": "三國志VII with パワーアップキット",
     "price": 740,
-    "ja": true
+    "ja": false
   },
   {
     "id": 628040,
@@ -7878,20 +7854,20 @@
     "ja": true
   },
   {
-    "id": 463530,
-    "title": "Empires of the Undergrowth エンパイア・オブ・ジ・アンダーグロウス",
-    "price": 745,
-    "ja": false
-  },
-  {
-    "id": 678520,
-    "title": "Gal*Gun VR",
-    "price": 745,
+    "id": 1010600,
+    "title": "The Princess, the Stray Cat, and Matters of the Heart",
+    "price": 744,
     "ja": true
   },
   {
-    "id": 4073860,
-    "title": "スイスイ株式会社",
+    "id": 1128260,
+    "title": "The Princess, the Stray Cat, and Matters of the Heart 2",
+    "price": 744,
+    "ja": true
+  },
+  {
+    "id": 463530,
+    "title": "Empires of the Undergrowth エンパイア・オブ・ジ・アンダーグロウス",
     "price": 745,
     "ja": true
   },
@@ -7916,12 +7892,6 @@
   {
     "id": 2663530,
     "title": "POOLS",
-    "price": 750,
-    "ja": true
-  },
-  {
-    "id": 3064290,
-    "title": "Trizon",
     "price": 750,
     "ja": true
   },
@@ -7956,6 +7926,12 @@
     "ja": true
   },
   {
+    "id": 2051120,
+    "title": "HOT WHEELS UNLEASHED™ 2 - Turbocharged",
+    "price": 775,
+    "ja": true
+  },
+  {
     "id": 582010,
     "title": "モンスターハンター：ワールド",
     "price": 777,
@@ -7965,11 +7941,17 @@
     "id": 768200,
     "title": "Smalland: Survive the Wilds",
     "price": 780,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1999520,
     "title": "CATO: Buttered Cat",
+    "price": 780,
+    "ja": true
+  },
+  {
+    "id": 2423300,
+    "title": "迷宮校舎",
     "price": 780,
     "ja": true
   },
@@ -7980,22 +7962,16 @@
     "ja": false
   },
   {
-    "id": 3548580,
-    "title": "Chill with You : Lo-Fi Story",
-    "price": 780,
-    "ja": true
-  },
-  {
     "id": 3808690,
     "title": "Pathogenic",
     "price": 780,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5069990,
     "title": "古今東西ダービー",
     "price": 780,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5460910,
@@ -8007,7 +7983,7 @@
     "id": 3601810,
     "title": "Clear the Snow",
     "price": 788,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4350100,
@@ -8034,6 +8010,12 @@
     "ja": false
   },
   {
+    "id": 1456820,
+    "title": "溶鉄のマルフーシャ:Sentinel Girls",
+    "price": 790,
+    "ja": true
+  },
+  {
     "id": 2608350,
     "title": "救国のスネジンカ:Sentinel Girls2",
     "price": 790,
@@ -8043,7 +8025,7 @@
     "id": 3396010,
     "title": "Black Friday Janitor: Clean the Whole Mall",
     "price": 790,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3764940,
@@ -8097,7 +8079,7 @@
     "id": 5035380,
     "title": "BALL PICKER - Clean Up the Golf Yard",
     "price": 790,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5064340,
@@ -8124,6 +8106,12 @@
     "ja": true
   },
   {
+    "id": 3088400,
+    "title": "デッドリートリック",
+    "price": 792,
+    "ja": true
+  },
+  {
     "id": 418370,
     "title": "BIOHAZARD 7 resident evil",
     "price": 796,
@@ -8134,6 +8122,18 @@
     "title": "BIOHAZARD 7 resident evil グロテスクVer.",
     "price": 796,
     "ja": true
+  },
+  {
+    "id": 1545560,
+    "title": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い",
+    "price": 796,
+    "ja": true
+  },
+  {
+    "id": 385250,
+    "title": "Paint it Back",
+    "price": 798,
+    "ja": false
   },
   {
     "id": 410890,
@@ -8181,7 +8181,7 @@
     "id": 4304900,
     "title": "超大発掘",
     "price": 799,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4901540,
@@ -8211,19 +8211,13 @@
     "id": 1341290,
     "title": "We Were Here Forever",
     "price": 800,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1540570,
     "title": "Fractal Block World",
     "price": 800,
     "ja": false
-  },
-  {
-    "id": 1749860,
-    "title": "Lushfoil Photography Sim",
-    "price": 800,
-    "ja": true
   },
   {
     "id": 1865060,
@@ -8236,6 +8230,12 @@
     "title": "Conbunn Cardboard",
     "price": 800,
     "ja": true
+  },
+  {
+    "id": 2077380,
+    "title": "The Multi-Medium",
+    "price": 800,
+    "ja": false
   },
   {
     "id": 2088030,
@@ -8262,6 +8262,12 @@
     "ja": false
   },
   {
+    "id": 3097560,
+    "title": "Liar's Bar",
+    "price": 800,
+    "ja": false
+  },
+  {
     "id": 3212530,
     "title": "Anthology Of The Killer",
     "price": 800,
@@ -8271,7 +8277,7 @@
     "id": 4005090,
     "title": "Dungeon Antiqua 2",
     "price": 800,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4053520,
@@ -8322,16 +8328,10 @@
     "ja": false
   },
   {
-    "id": 4059620,
-    "title": "ピクセルヒーロースクランブル プラス",
-    "price": 810,
-    "ja": true
-  },
-  {
     "id": 2794590,
     "title": "Scam Line",
     "price": 815,
-    "ja": true
+    "ja": false
   },
   {
     "id": 240720,
@@ -8343,7 +8343,7 @@
     "id": 427700,
     "title": "ツヴァイ２",
     "price": 820,
-    "ja": true
+    "ja": false
   },
   {
     "id": 980300,
@@ -8382,12 +8382,6 @@
     "ja": true
   },
   {
-    "id": 1824220,
-    "title": "Chivalry 2",
-    "price": 836,
-    "ja": false
-  },
-  {
     "id": 1105670,
     "title": "The Last Spell",
     "price": 840,
@@ -8406,8 +8400,8 @@
     "ja": false
   },
   {
-    "id": 1578650,
-    "title": "シチズン・スリーパー",
+    "id": 1651560,
+    "title": "Fabledom",
     "price": 840,
     "ja": true
   },
@@ -8439,13 +8433,13 @@
     "id": 3357960,
     "title": "KuloNiku: Bowl Up!",
     "price": 840,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3744430,
     "title": "トゥギャザー ：ムーンエスケープ",
     "price": 840,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3834090,
@@ -8454,32 +8448,8 @@
     "ja": true
   },
   {
-    "id": 4019180,
-    "title": "ULTRA0",
-    "price": 840,
-    "ja": true
-  },
-  {
-    "id": 4536480,
-    "title": "All Rats on Deck",
-    "price": 840,
-    "ja": true
-  },
-  {
-    "id": 3347910,
-    "title": "Rat Game",
-    "price": 845,
-    "ja": true
-  },
-  {
     "id": 3687090,
     "title": "Dice Hoarder",
-    "price": 845,
-    "ja": true
-  },
-  {
-    "id": 4954970,
-    "title": "死体さえなければ問題なし！",
     "price": 845,
     "ja": true
   },
@@ -8493,18 +8463,6 @@
     "id": 5458210,
     "title": "How They Built the Pyramids",
     "price": 845,
-    "ja": true
-  },
-  {
-    "id": 5484410,
-    "title": "Rocket Scrapyard",
-    "price": 845,
-    "ja": false
-  },
-  {
-    "id": 632360,
-    "title": "Risk of Rain 2",
-    "price": 848,
     "ja": true
   },
   {
@@ -8526,14 +8484,20 @@
     "ja": false
   },
   {
-    "id": 1337520,
-    "title": "Risk of Rain Returns",
+    "id": 2084000,
+    "title": "将軍 対決",
     "price": 850,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2321470,
     "title": "Deep Rock Galactic: Survivor",
+    "price": 850,
+    "ja": true
+  },
+  {
+    "id": 3585800,
+    "title": "Keep Digging / キープディギング",
     "price": 850,
     "ja": true
   },
@@ -8544,9 +8508,21 @@
     "ja": true
   },
   {
+    "id": 2488340,
+    "title": "創造タウンズ島",
+    "price": 855,
+    "ja": true
+  },
+  {
     "id": 924970,
     "title": "Back 4 Blood",
     "price": 858,
+    "ja": true
+  },
+  {
+    "id": 5617520,
+    "title": "REAL GO 囲碁",
+    "price": 862,
     "ja": true
   },
   {
@@ -8595,13 +8571,7 @@
     "id": 2772990,
     "title": "Ghost Janitors",
     "price": 877,
-    "ja": false
-  },
-  {
-    "id": 837470,
-    "title": "Untitled Goose Game 〜いたずらガチョウがやって来た！〜",
-    "price": 880,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1230140,
@@ -8616,16 +8586,10 @@
     "ja": true
   },
   {
-    "id": 1582510,
-    "title": "Mercenaries Blaze",
-    "price": 880,
-    "ja": true
-  },
-  {
     "id": 1789030,
     "title": "電気街の喫茶店",
     "price": 880,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3023190,
@@ -8649,7 +8613,7 @@
     "id": 4611990,
     "title": "日本事故物件監視協会3 -Japan Stigmatized Property-",
     "price": 880,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4922070,
@@ -8661,7 +8625,7 @@
     "id": 5057800,
     "title": "When Chests Rain Tons of Loot",
     "price": 886,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1970220,
@@ -8679,6 +8643,12 @@
     "id": 1422440,
     "title": "Cataclismo カタクリズモ",
     "price": 894,
+    "ja": false
+  },
+  {
+    "id": 2001070,
+    "title": "Heart of the Machine ハート・オブ・ザ・マシーン",
+    "price": 894,
     "ja": true
   },
   {
@@ -8691,7 +8661,7 @@
     "id": 571740,
     "title": "Golf It!",
     "price": 898,
-    "ja": true
+    "ja": false
   },
   {
     "id": 636450,
@@ -8724,10 +8694,16 @@
     "ja": false
   },
   {
+    "id": 2142260,
+    "title": "マーセナリーズウィングス 偽りの不死鳥",
+    "price": 900,
+    "ja": true
+  },
+  {
     "id": 2475490,
     "title": "Mouthwashing",
     "price": 900,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3883570,
@@ -8742,6 +8718,12 @@
     "ja": true
   },
   {
+    "id": 4130120,
+    "title": "Genome Guardian 2",
+    "price": 900,
+    "ja": true
+  },
+  {
     "id": 1333910,
     "title": "Sizeable",
     "price": 905,
@@ -8751,7 +8733,7 @@
     "id": 4832970,
     "title": "What the Buck?!",
     "price": 905,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5037510,
@@ -8763,12 +8745,6 @@
     "id": 5053820,
     "title": "Mimic Party",
     "price": 905,
-    "ja": true
-  },
-  {
-    "id": 2701720,
-    "title": "Wagotabi: A Japanese Journey",
-    "price": 909,
     "ja": true
   },
   {
@@ -8787,12 +8763,6 @@
     "id": 493340,
     "title": "プラネットコースター",
     "price": 916,
-    "ja": true
-  },
-  {
-    "id": 4120790,
-    "title": "整理工房 The Sorting Bureau",
-    "price": 918,
     "ja": true
   },
   {
@@ -8832,6 +8802,12 @@
     "ja": true
   },
   {
+    "id": 1428100,
+    "title": "Instruments of Destruction",
+    "price": 920,
+    "ja": true
+  },
+  {
     "id": 1927720,
     "title": "Monument Valley",
     "price": 920,
@@ -8840,6 +8816,18 @@
   {
     "id": 2159210,
     "title": "Just a To the Moon Series Beach Episode",
+    "price": 920,
+    "ja": false
+  },
+  {
+    "id": 2179850,
+    "title": "Cobalt Core",
+    "price": 920,
+    "ja": true
+  },
+  {
+    "id": 2355150,
+    "title": "マッドボーン：カエル管理シミュレーター | Mudborne",
     "price": 920,
     "ja": false
   },
@@ -8862,12 +8850,6 @@
     "ja": false
   },
   {
-    "id": 2692990,
-    "title": "DON'T SCREAM TOGETHER",
-    "price": 920,
-    "ja": true
-  },
-  {
     "id": 2943280,
     "title": "Dustland Delivery",
     "price": 920,
@@ -8882,12 +8864,6 @@
   {
     "id": 3438850,
     "title": "Sledding Game",
-    "price": 920,
-    "ja": true
-  },
-  {
-    "id": 3534790,
-    "title": "Mesmalie",
     "price": 920,
     "ja": false
   },
@@ -8907,12 +8883,6 @@
     "id": 3994120,
     "title": "AIドット絵バトル",
     "price": 920,
-    "ja": true
-  },
-  {
-    "id": 4226780,
-    "title": "C.A.R.S. - Creating A Ridiculous Shitshow",
-    "price": 920,
     "ja": false
   },
   {
@@ -8930,6 +8900,18 @@
   {
     "id": 5279840,
     "title": "SCRAPSCRAP",
+    "price": 920,
+    "ja": true
+  },
+  {
+    "id": 5357170,
+    "title": "We Are The Horde",
+    "price": 920,
+    "ja": true
+  },
+  {
+    "id": 5427110,
+    "title": "Lost Bitcoin",
     "price": 920,
     "ja": true
   },
@@ -8991,13 +8973,13 @@
     "id": 2163330,
     "title": "Yet Another Zombie Survivors - またまたゾンビサバイバーズ",
     "price": 935,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3099000,
     "title": "Guns of Fury",
     "price": 935,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1385380,
@@ -9018,12 +9000,6 @@
     "ja": true
   },
   {
-    "id": 3002740,
-    "title": "プロジェクト・ソラリス (Project Solaris)",
-    "price": 945,
-    "ja": true
-  },
-  {
     "id": 3755350,
     "title": "アリスと彼岸",
     "price": 945,
@@ -9033,12 +9009,6 @@
     "id": 867210,
     "title": "Songs of Conquest",
     "price": 947,
-    "ja": true
-  },
-  {
-    "id": 107410,
-    "title": "Arma 3",
-    "price": 950,
     "ja": false
   },
   {
@@ -9060,16 +9030,10 @@
     "ja": true
   },
   {
-    "id": 1633430,
-    "title": "OU",
-    "price": 960,
-    "ja": true
-  },
-  {
     "id": 1970030,
     "title": "東方華心伝 - Touhou Blooming Soul",
     "price": 960,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2747330,
@@ -9078,46 +9042,34 @@
     "ja": true
   },
   {
-    "id": 2842800,
-    "title": "屍姫の夢",
-    "price": 960,
-    "ja": true
-  },
-  {
     "id": 3558600,
     "title": "Leafy Corner",
     "price": 960,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5450460,
     "title": "ゲートローグ",
     "price": 960,
-    "ja": true
-  },
-  {
-    "id": 2334330,
-    "title": "CASSETTE BOY / カセットボーイ",
-    "price": 962,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4535780,
     "title": "Love is Undead",
     "price": 968,
-    "ja": true
+    "ja": false
   },
   {
     "id": 979110,
     "title": "Space Haven",
     "price": 969,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1622910,
-    "title": "Still Wakes the Deep",
-    "price": 975,
-    "ja": true
+    "id": 2201320,
+    "title": "Date Everything!",
+    "price": 974,
+    "ja": false
   },
   {
     "id": 2356780,
@@ -9129,6 +9081,18 @@
     "id": 2617700,
     "title": "Tinkerlands",
     "price": 975,
+    "ja": true
+  },
+  {
+    "id": 2678640,
+    "title": "朝露：境界旅程",
+    "price": 975,
+    "ja": true
+  },
+  {
+    "id": 5156290,
+    "title": "Chief? About That File...",
+    "price": 977,
     "ja": false
   },
   {
@@ -9255,11 +9219,17 @@
     "id": 2644470,
     "title": "PICO PARK 2",
     "price": 980,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2753620,
     "title": "フルーツマウンテン",
+    "price": 980,
+    "ja": true
+  },
+  {
+    "id": 2879980,
+    "title": "ざこのあひる",
     "price": 980,
     "ja": true
   },
@@ -9276,16 +9246,10 @@
     "ja": true
   },
   {
-    "id": 3360380,
-    "title": "おしゃべりキング！コミュ力診断ゲーム",
-    "price": 980,
-    "ja": true
-  },
-  {
     "id": 3915140,
     "title": "おにぎり屋さんシミュレーター",
     "price": 980,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4178790,
@@ -9297,12 +9261,6 @@
     "id": 4304060,
     "title": "SONIC PICO PARK",
     "price": 980,
-    "ja": false
-  },
-  {
-    "id": 5088440,
-    "title": "Rip It! Card Collector",
-    "price": 985,
     "ja": true
   },
   {
@@ -9314,18 +9272,6 @@
   {
     "id": 5378110,
     "title": "One More Lawn",
-    "price": 985,
-    "ja": true
-  },
-  {
-    "id": 5399320,
-    "title": "Bamboo Ronin: The Last Cut",
-    "price": 985,
-    "ja": false
-  },
-  {
-    "id": 5462360,
-    "title": "牛丼店シミュレーター",
     "price": 985,
     "ja": true
   },
@@ -9357,7 +9303,7 @@
     "id": 3636060,
     "title": "RogueDiceR",
     "price": 986,
-    "ja": false
+    "ja": true
   },
   {
     "id": 821880,
@@ -9366,38 +9312,20 @@
     "ja": true
   },
   {
-    "id": 1030840,
-    "title": "マフィア コンプリート・エディション",
-    "price": 990,
-    "ja": true
-  },
-  {
-    "id": 2005010,
-    "title": "Warhammer 40,000: Boltgun",
-    "price": 990,
-    "ja": true
-  },
-  {
     "id": 2289750,
     "title": "Super Fantasy Kingdom スーパー・ファンタジー・キングダム",
     "price": 990,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2470300,
     "title": "Hookah Haze",
     "price": 990,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2764460,
     "title": "Sandustry サンダストリー",
-    "price": 990,
-    "ja": true
-  },
-  {
-    "id": 2824490,
-    "title": "He is Coming ヒー・イズ・カミング",
     "price": 990,
     "ja": true
   },
@@ -9417,7 +9345,13 @@
     "id": 4465120,
     "title": "Dice Ark",
     "price": 990,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 4953670,
+    "title": "WAZATO — そのミス、ワザと？",
+    "price": 990,
+    "ja": true
   },
   {
     "id": 4995880,
@@ -9429,13 +9363,7 @@
     "id": 784150,
     "title": "Workers & Resources: Soviet Republic ワーカー&リソース：ソビエト リパブリック",
     "price": 995,
-    "ja": true
-  },
-  {
-    "id": 666140,
-    "title": "My Time at Portia",
-    "price": 996,
-    "ja": true
+    "ja": false
   },
   {
     "id": 743890,
@@ -9459,7 +9387,7 @@
     "id": 493520,
     "title": "GTFO",
     "price": 997,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1196590,
@@ -9513,7 +9441,7 @@
     "id": 617830,
     "title": "SUPERHOT VR",
     "price": 999,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2607060,
@@ -9537,13 +9465,25 @@
     "id": 4594150,
     "title": "司令官、オークの大群です！",
     "price": 999,
-    "ja": false
+    "ja": true
   },
   {
     "id": 422970,
     "title": "Devil Daggers",
     "price": 1000,
     "ja": false
+  },
+  {
+    "id": 1160330,
+    "title": "Fight of Animals",
+    "price": 1000,
+    "ja": true
+  },
+  {
+    "id": 1373180,
+    "title": "海洋ホテル☆海猫亭",
+    "price": 1000,
+    "ja": true
   },
   {
     "id": 1426490,
@@ -9588,6 +9528,12 @@
     "ja": false
   },
   {
+    "id": 2410590,
+    "title": "Dunk Dunk",
+    "price": 1000,
+    "ja": true
+  },
+  {
     "id": 2454890,
     "title": "DEATH IN UNISON",
     "price": 1000,
@@ -9598,6 +9544,12 @@
     "title": "Parking Garage Rally Circuit",
     "price": 1000,
     "ja": false
+  },
+  {
+    "id": 2845140,
+    "title": "アパシー小学校であった怖い話 月曜日",
+    "price": 1000,
+    "ja": true
   },
   {
     "id": 3083300,
@@ -9614,6 +9566,12 @@
   {
     "id": 3265230,
     "title": "Cursed Companions",
+    "price": 1000,
+    "ja": true
+  },
+  {
+    "id": 3382070,
+    "title": "Queen of treasure isle",
     "price": 1000,
     "ja": true
   },
@@ -9636,6 +9594,12 @@
     "ja": false
   },
   {
+    "id": 4486440,
+    "title": "Posthumors",
+    "price": 1000,
+    "ja": true
+  },
+  {
     "id": 4582650,
     "title": "Amazing Slot Survivor (A.S.S.)",
     "price": 1000,
@@ -9645,7 +9609,7 @@
     "id": 2880730,
     "title": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女",
     "price": 1003,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1527950,
@@ -9708,6 +9672,12 @@
     "ja": true
   },
   {
+    "id": 548430,
+    "title": "Deep Rock Galactic",
+    "price": 1020,
+    "ja": true
+  },
+  {
     "id": 673750,
     "title": "スーパーバニーマン",
     "price": 1020,
@@ -9741,7 +9711,7 @@
     "id": 1858720,
     "title": "Message From Aliens",
     "price": 1050,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2933200,
@@ -9810,6 +9780,12 @@
     "ja": true
   },
   {
+    "id": 1614550,
+    "title": "Astro Colony",
+    "price": 1099,
+    "ja": false
+  },
+  {
     "id": 205100,
     "title": "Dishonored",
     "price": 1100,
@@ -9828,6 +9804,12 @@
     "ja": true
   },
   {
+    "id": 1552550,
+    "title": "Castlevania Advance Collection",
+    "price": 1100,
+    "ja": false
+  },
+  {
     "id": 1169040,
     "title": "Necesse: ネセス",
     "price": 1104,
@@ -9838,6 +9820,24 @@
     "title": "けものティータイム",
     "price": 1105,
     "ja": true
+  },
+  {
+    "id": 833360,
+    "title": "Star Valor",
+    "price": 1120,
+    "ja": false
+  },
+  {
+    "id": 1253920,
+    "title": "Rogue Legacy 2",
+    "price": 1120,
+    "ja": false
+  },
+  {
+    "id": 1540210,
+    "title": "Arizona Sunshine® VR 2",
+    "price": 1120,
+    "ja": false
   },
   {
     "id": 1765350,
@@ -9852,22 +9852,10 @@
     "ja": false
   },
   {
-    "id": 2107860,
-    "title": "YGGDRA UNION ユグドラ・ユニオン",
-    "price": 1120,
-    "ja": false
-  },
-  {
     "id": 1268750,
     "title": "Starship Troopers: Extermination",
     "price": 1122,
-    "ja": false
-  },
-  {
-    "id": 1496790,
-    "title": "Gotham Knights",
-    "price": 1122,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3907790,
@@ -9885,12 +9873,6 @@
     "id": 4260270,
     "title": "生き残れ！無人島サバイバル生活♡",
     "price": 1144,
-    "ja": true
-  },
-  {
-    "id": 4111370,
-    "title": "バードウォッチングノート",
-    "price": 1147,
     "ja": true
   },
   {
@@ -9918,6 +9900,24 @@
     "ja": true
   },
   {
+    "id": 3534790,
+    "title": "Mesmalie",
+    "price": 1150,
+    "ja": false
+  },
+  {
+    "id": 4183130,
+    "title": "WE'RE ALL IN!",
+    "price": 1150,
+    "ja": true
+  },
+  {
+    "id": 4715160,
+    "title": "Finals Week ✍🏻",
+    "price": 1150,
+    "ja": true
+  },
+  {
     "id": 5037200,
     "title": "just volleyball",
     "price": 1150,
@@ -9927,7 +9927,7 @@
     "id": 5101960,
     "title": "Dungeons & Dynasties",
     "price": 1150,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5335510,
@@ -9966,21 +9966,21 @@
     "ja": true
   },
   {
+    "id": 4369130,
+    "title": "Chop Chop Inc.",
+    "price": 1190,
+    "ja": true
+  },
+  {
     "id": 5501070,
     "title": "Colonials",
     "price": 1190,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5541730,
     "title": "Night Lab",
     "price": 1190,
-    "ja": true
-  },
-  {
-    "id": 802880,
-    "title": "マブラヴ",
-    "price": 1192,
     "ja": false
   },
   {
@@ -10000,6 +10000,12 @@
     "title": "Papers, Please",
     "price": 1200,
     "ja": true
+  },
+  {
+    "id": 398000,
+    "title": "Little Big Adventure 2",
+    "price": 1200,
+    "ja": false
   },
   {
     "id": 420110,
@@ -10074,12 +10080,6 @@
     "ja": true
   },
   {
-    "id": 1966720,
-    "title": "Lethal Company",
-    "price": 1200,
-    "ja": false
-  },
-  {
     "id": 1970460,
     "title": "Garden Galaxy",
     "price": 1200,
@@ -10095,7 +10095,7 @@
     "id": 2141730,
     "title": "Backrooms: Escape Together",
     "price": 1200,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2262610,
@@ -10188,14 +10188,20 @@
     "ja": true
   },
   {
+    "id": 3548580,
+    "title": "Chill with You : Lo-Fi Story",
+    "price": 1200,
+    "ja": true
+  },
+  {
     "id": 3602570,
     "title": "おウマさんゲーム",
     "price": 1200,
     "ja": true
   },
   {
-    "id": 5321510,
-    "title": "肝試しオンライン",
+    "id": 3734680,
+    "title": "我只是想让她们都幸福",
     "price": 1200,
     "ja": false
   },
@@ -10209,7 +10215,13 @@
     "id": 4005220,
     "title": "Deep Blue Sushi",
     "price": 1235,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 588650,
+    "title": "Dead Cells",
+    "price": 1240,
+    "ja": true
   },
   {
     "id": 1931770,
@@ -10221,7 +10233,7 @@
     "id": 492720,
     "title": "Tropico 6",
     "price": 1249,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1140270,
@@ -10242,20 +10254,8 @@
     "ja": true
   },
   {
-    "id": 4855890,
-    "title": "放置事务所",
-    "price": 1259,
-    "ja": true
-  },
-  {
     "id": 312520,
     "title": "Rain World",
-    "price": 1260,
-    "ja": false
-  },
-  {
-    "id": 2522430,
-    "title": "BREAK ARTS III",
     "price": 1260,
     "ja": false
   },
@@ -10276,12 +10276,6 @@
     "title": "Grimshire",
     "price": 1275,
     "ja": false
-  },
-  {
-    "id": 2871440,
-    "title": "イラロジChoo：ネズミのお部屋をデコレート",
-    "price": 1275,
-    "ja": true
   },
   {
     "id": 2871520,
@@ -10308,10 +10302,10 @@
     "ja": false
   },
   {
-    "id": 1184370,
-    "title": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
-    "price": 1296,
-    "ja": false
+    "id": 2701720,
+    "title": "Wagotabi: A Japanese Journey",
+    "price": 1299,
+    "ja": true
   },
   {
     "id": 303310,
@@ -10354,12 +10348,6 @@
     "title": "420BLAZEIT 2: GAME OF THE YEAR -=Dank Dreams and Goated Memes=- [#wow/11 Like and Subscribe] Poggerz Edition",
     "price": 1300,
     "ja": false
-  },
-  {
-    "id": 2678640,
-    "title": "朝露：境界旅程",
-    "price": 1300,
-    "ja": true
   },
   {
     "id": 4198660,
@@ -10428,10 +10416,22 @@
     "ja": false
   },
   {
-    "id": 553540,
-    "title": "Phantom Brigade",
-    "price": 1360,
-    "ja": false
+    "id": 3722330,
+    "title": "Shift At Midnight",
+    "price": 1350,
+    "ja": true
+  },
+  {
+    "id": 4111370,
+    "title": "Birdwatching Notebook",
+    "price": 1350,
+    "ja": true
+  },
+  {
+    "id": 3193990,
+    "title": "Trading Kingdom",
+    "price": 1359,
+    "ja": true
   },
   {
     "id": 1079800,
@@ -10440,10 +10440,10 @@
     "ja": false
   },
   {
-    "id": 3755200,
-    "title": "キャノン・キープ",
-    "price": 1365,
-    "ja": false
+    "id": 3846120,
+    "title": "MineMogul",
+    "price": 1360,
+    "ja": true
   },
   {
     "id": 3228590,
@@ -10488,22 +10488,16 @@
     "ja": true
   },
   {
-    "id": 3161220,
-    "title": "Coffee Talk Tokyo",
-    "price": 1386,
-    "ja": false
+    "id": 1601280,
+    "title": "両手いっぱいに芋の花を",
+    "price": 1383,
+    "ja": true
   },
   {
     "id": 359550,
     "title": "レインボーシックス シージ",
     "price": 1390,
     "ja": true
-  },
-  {
-    "id": 2081400,
-    "title": "グリム・ガーディアンズ デーモンパージ",
-    "price": 1392,
-    "ja": false
   },
   {
     "id": 220,
@@ -10545,7 +10539,7 @@
     "id": 233860,
     "title": "Kenshi",
     "price": 1400,
-    "ja": true
+    "ja": false
   },
   {
     "id": 790060,
@@ -10564,12 +10558,6 @@
     "title": "ZED ZONE",
     "price": 1400,
     "ja": true
-  },
-  {
-    "id": 1996390,
-    "title": "さよならエバーアフター（Escape from Ever After）",
-    "price": 1400,
-    "ja": false
   },
   {
     "id": 2162800,
@@ -10722,12 +10710,6 @@
     "ja": true
   },
   {
-    "id": 322330,
-    "title": "Don't Starve Together",
-    "price": 1480,
-    "ja": true
-  },
-  {
     "id": 362680,
     "title": "Fran Bow",
     "price": 1480,
@@ -10782,10 +10764,16 @@
     "ja": true
   },
   {
+    "id": 1481170,
+    "title": "ZEPHON",
+    "price": 1494,
+    "ja": false
+  },
+  {
     "id": 1766060,
     "title": "HumanitZ",
     "price": 1495,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1876590,
@@ -10797,7 +10785,7 @@
     "id": 3419520,
     "title": "クォランティン・ゾーン：ザ・ラスト・チェック",
     "price": 1495,
-    "ja": true
+    "ja": false
   },
   {
     "id": 265610,
@@ -10828,12 +10816,6 @@
     "title": "Fretless - The Wrath of Riffson",
     "price": 1500,
     "ja": false
-  },
-  {
-    "id": 3103620,
-    "title": "Witch the Showdown",
-    "price": 1500,
-    "ja": true
   },
   {
     "id": 3509160,
@@ -10896,22 +10878,16 @@
     "ja": false
   },
   {
-    "id": 4697880,
-    "title": "Rock Band Simulator",
-    "price": 1520,
-    "ja": true
+    "id": 587620,
+    "title": "大神 絶景版",
+    "price": 1523,
+    "ja": false
   },
   {
     "id": 2594620,
     "title": "Figure Drawing Garden",
     "price": 1530,
     "ja": true
-  },
-  {
-    "id": 2958970,
-    "title": "The Thing: Remastered",
-    "price": 1530,
-    "ja": false
   },
   {
     "id": 3917700,
@@ -10974,21 +10950,9 @@
     "ja": true
   },
   {
-    "id": 1388880,
-    "title": "Doki Doki Literature Club Plus!",
-    "price": 1550,
-    "ja": true
-  },
-  {
     "id": 5268810,
     "title": "Flak Simulator",
     "price": 1550,
-    "ja": true
-  },
-  {
-    "id": 3411510,
-    "title": "ステラーコード",
-    "price": 1584,
     "ja": true
   },
   {
@@ -11031,7 +10995,7 @@
     "id": 3196440,
     "title": "Vacation Cafe Simulator",
     "price": 1610,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4966990,
@@ -11064,12 +11028,6 @@
     "ja": true
   },
   {
-    "id": 3755860,
-    "title": "BLACK SOULS",
-    "price": 1650,
-    "ja": false
-  },
-  {
     "id": 3855540,
     "title": "BLACK SOULS II",
     "price": 1650,
@@ -11082,16 +11040,16 @@
     "ja": true
   },
   {
-    "id": 1307550,
-    "title": "Craftopia / クラフトピア",
-    "price": 1680,
+    "id": 2751000,
+    "title": "プリンス オブ ペルシャ 失われた王冠",
+    "price": 1672,
     "ja": false
   },
   {
     "id": 2340520,
     "title": "清宮物語",
     "price": 1680,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2585830,
@@ -11112,9 +11070,15 @@
     "ja": true
   },
   {
-    "id": 1647220,
-    "title": "隐藏真探",
-    "price": 1687,
+    "id": 4504970,
+    "title": "AetherCycle",
+    "price": 1680,
+    "ja": false
+  },
+  {
+    "id": 4700550,
+    "title": "Handwalk",
+    "price": 1680,
     "ja": false
   },
   {
@@ -11220,6 +11184,12 @@
     "ja": false
   },
   {
+    "id": 1121640,
+    "title": "The Wandering Village～さまよえる村",
+    "price": 1700,
+    "ja": true
+  },
+  {
     "id": 1286710,
     "title": "Hylics 2",
     "price": 1700,
@@ -11248,12 +11218,6 @@
     "title": "Wilmot Works It Out",
     "price": 1700,
     "ja": true
-  },
-  {
-    "id": 2062430,
-    "title": "BALL x PIT",
-    "price": 1700,
-    "ja": false
   },
   {
     "id": 2132850,
@@ -11290,6 +11254,12 @@
     "title": "Monster Prom 4: Monster Con",
     "price": 1700,
     "ja": false
+  },
+  {
+    "id": 2871440,
+    "title": "イラロジChoo：ネズミのお部屋をデコレート",
+    "price": 1700,
+    "ja": true
   },
   {
     "id": 2912430,
@@ -11334,21 +11304,15 @@
     "ja": true
   },
   {
-    "id": 1332010,
-    "title": "Stray",
-    "price": 1750,
-    "ja": true
-  },
-  {
-    "id": 2442460,
-    "title": "シチズンスリーパー2: スターワードベクター",
-    "price": 1750,
+    "id": 3067930,
+    "title": "東方の迷宮Tri 夢見る乙女と神秘の宝珠",
+    "price": 1736,
     "ja": false
   },
   {
-    "id": 668580,
-    "title": "Atomic Heart",
-    "price": 1760,
+    "id": 1332010,
+    "title": "Stray",
+    "price": 1750,
     "ja": true
   },
   {
@@ -11361,7 +11325,7 @@
     "id": 1084600,
     "title": "My Time at Sandrock",
     "price": 1782,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4996610,
@@ -11380,18 +11344,6 @@
     "title": "Medieval Dynasty",
     "price": 1789,
     "ja": true
-  },
-  {
-    "id": 802890,
-    "title": "マブラヴ オルタネイティヴ",
-    "price": 1791,
-    "ja": true
-  },
-  {
-    "id": 2057760,
-    "title": "Esoteric Ebb",
-    "price": 1792,
-    "ja": false
   },
   {
     "id": 1702010,
@@ -11427,13 +11379,7 @@
     "id": 3167020,
     "title": "エスケープ フロム ダッコフ",
     "price": 1800,
-    "ja": true
-  },
-  {
-    "id": 4088520,
-    "title": "ニャーファクトリー",
-    "price": 1800,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4633680,
@@ -11463,7 +11409,7 @@
     "id": 2779120,
     "title": "Modulus：工場自動化シミュレーター",
     "price": 1820,
-    "ja": true
+    "ja": false
   },
   {
     "id": 851100,
@@ -11487,7 +11433,7 @@
     "id": 2235200,
     "title": "Neon Abyss 2",
     "price": 1840,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3020510,
@@ -11500,12 +11446,6 @@
     "title": "フレミング邸の殺人事件",
     "price": 1840,
     "ja": true
-  },
-  {
-    "id": 2404370,
-    "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
-    "price": 1848,
-    "ja": false
   },
   {
     "id": 2090390,
@@ -11556,16 +11496,46 @@
     "ja": true
   },
   {
+    "id": 4697880,
+    "title": "Rock Band Simulator",
+    "price": 1900,
+    "ja": true
+  },
+  {
+    "id": 4740930,
+    "title": "要塞英雄伝",
+    "price": 1900,
+    "ja": false
+  },
+  {
     "id": 4968640,
     "title": "Japanese Ramen Simulator",
     "price": 1900,
     "ja": true
   },
   {
+    "id": 2967950,
+    "title": "The Witch's Bakery",
+    "price": 1920,
+    "ja": false
+  },
+  {
+    "id": 2369900,
+    "title": "Castlevania Dominus Collection",
+    "price": 1925,
+    "ja": true
+  },
+  {
+    "id": 2426530,
+    "title": "Nova Roma ノヴァ・ローマ",
+    "price": 1937,
+    "ja": false
+  },
+  {
     "id": 1430190,
     "title": "Killing Floor 3",
     "price": 1940,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1796580,
@@ -11577,7 +11547,7 @@
     "id": 1620730,
     "title": "Hell is Us",
     "price": 1974,
-    "ja": false
+    "ja": true
   },
   {
     "id": 268910,
@@ -11652,21 +11622,9 @@
     "ja": true
   },
   {
-    "id": 2784470,
-    "title": "9 Kings 9 キングス",
-    "price": 1980,
-    "ja": true
-  },
-  {
     "id": 2950790,
     "title": "IRON NEST: Heavy Turret Simulator",
     "price": 1980,
-    "ja": true
-  },
-  {
-    "id": 538680,
-    "title": "英雄伝説 閃の軌跡",
-    "price": 1990,
     "ja": true
   },
   {
@@ -11674,12 +11632,6 @@
     "title": "英雄伝説 閃の軌跡II",
     "price": 1990,
     "ja": false
-  },
-  {
-    "id": 1465360,
-    "title": "SnowRunner",
-    "price": 1992,
-    "ja": true
   },
   {
     "id": 1158850,
@@ -11691,7 +11643,7 @@
     "id": 2527390,
     "title": "デッドライジング デラックスリマスター",
     "price": 1996,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1058830,
@@ -11720,6 +11672,12 @@
   {
     "id": 558990,
     "title": "Opus Magnum",
+    "price": 2000,
+    "ja": true
+  },
+  {
+    "id": 1328840,
+    "title": "Lost in Play",
     "price": 2000,
     "ja": true
   },
@@ -11766,22 +11724,28 @@
     "ja": false
   },
   {
+    "id": 3189340,
+    "title": "Dungeons of Eternity",
+    "price": 2040,
+    "ja": false
+  },
+  {
     "id": 2059170,
     "title": "Quasimorph",
     "price": 2047,
     "ja": false
   },
   {
-    "id": 2097570,
-    "title": "StarVaders",
-    "price": 2047,
-    "ja": true
-  },
-  {
     "id": 244210,
     "title": "Assetto Corsa",
     "price": 2050,
     "ja": false
+  },
+  {
+    "id": 477160,
+    "title": "Human Fall Flat",
+    "price": 2050,
+    "ja": true
   },
   {
     "id": 553310,
@@ -11853,7 +11817,7 @@
     "id": 2315050,
     "title": "We Were Here Tomorrow",
     "price": 2080,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3618850,
@@ -11910,6 +11874,12 @@
     "ja": true
   },
   {
+    "id": 2223980,
+    "title": "Nomad Drive",
+    "price": 2100,
+    "ja": false
+  },
+  {
     "id": 2236070,
     "title": "Peaks of Yore",
     "price": 2100,
@@ -11928,20 +11898,14 @@
     "ja": false
   },
   {
-    "id": 3218350,
-    "title": "Melvor Idle 2: A RuneScape Adventure",
+    "id": 3454650,
+    "title": "BitCraft Online",
     "price": 2100,
     "ja": false
   },
   {
     "id": 5160800,
     "title": "Find The Needle",
-    "price": 2100,
-    "ja": true
-  },
-  {
-    "id": 5196330,
-    "title": "IT THINKS! - Build Your Own GPU",
     "price": 2100,
     "ja": true
   },
@@ -11988,14 +11952,14 @@
     "ja": true
   },
   {
-    "id": 1034860,
-    "title": "グランディア HDリマスター",
+    "id": 2495450,
+    "title": "あまえんぼ冬",
     "price": 2200,
     "ja": true
   },
   {
-    "id": 2495450,
-    "title": "あまえんぼ冬",
+    "id": 2717010,
+    "title": "カルパ: コズミック シンフォニー(KALPA: Cosmic Symphony)",
     "price": 2200,
     "ja": true
   },
@@ -12021,7 +11985,13 @@
     "id": 5129200,
     "title": "President FC: Football Club Owner",
     "price": 2210,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 1388880,
+    "title": "Doki Doki Literature Club Plus!",
+    "price": 2215,
+    "ja": true
   },
   {
     "id": 2530980,
@@ -12042,6 +12012,12 @@
     "ja": true
   },
   {
+    "id": 2740170,
+    "title": "Horse Racing Manager",
+    "price": 2240,
+    "ja": true
+  },
+  {
     "id": 1812450,
     "title": "Bellwright",
     "price": 2244,
@@ -12050,12 +12026,6 @@
   {
     "id": 306130,
     "title": "The Elder Scrolls® Online",
-    "price": 2246,
-    "ja": true
-  },
-  {
-    "id": 377160,
-    "title": "Fallout 4",
     "price": 2246,
     "ja": true
   },
@@ -12069,6 +12039,12 @@
     "id": 3556750,
     "title": "Warhammer 40,000: Dawn of War - Definitive Edition",
     "price": 2275,
+    "ja": false
+  },
+  {
+    "id": 335070,
+    "title": "VRC PRO",
+    "price": 2290,
     "ja": false
   },
   {
@@ -12088,12 +12064,6 @@
     "title": "Paint the Town Red",
     "price": 2300,
     "ja": true
-  },
-  {
-    "id": 376210,
-    "title": "The Isle",
-    "price": 2300,
-    "ja": false
   },
   {
     "id": 519860,
@@ -12130,6 +12100,12 @@
     "title": "Tactical Breach Wizards",
     "price": 2300,
     "ja": false
+  },
+  {
+    "id": 1104280,
+    "title": "The Slormancer",
+    "price": 2300,
+    "ja": true
   },
   {
     "id": 1123450,
@@ -12192,22 +12168,10 @@
     "ja": true
   },
   {
-    "id": 2080690,
-    "title": "Sunkenland",
-    "price": 2300,
-    "ja": false
-  },
-  {
     "id": 2147950,
     "title": "4D Golf",
     "price": 2300,
     "ja": true
-  },
-  {
-    "id": 2670630,
-    "title": "Supermarket Simulator",
-    "price": 2300,
-    "ja": false
   },
   {
     "id": 2870350,
@@ -12222,16 +12186,16 @@
     "ja": false
   },
   {
+    "id": 1465460,
+    "title": "Infection Free Zone",
+    "price": 2309,
+    "ja": false
+  },
+  {
     "id": 730,
     "title": "Counter-Strike 2",
     "price": 2320,
     "ja": true
-  },
-  {
-    "id": 690830,
-    "title": "Foundation",
-    "price": 2340,
-    "ja": false
   },
   {
     "id": 570940,
@@ -12249,7 +12213,7 @@
     "id": 1631270,
     "title": "StarRupture",
     "price": 2399,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1868140,
@@ -12261,6 +12225,18 @@
     "id": 3124540,
     "title": "Far Far West",
     "price": 2400,
+    "ja": true
+  },
+  {
+    "id": 2124490,
+    "title": "SILENT HILL 2",
+    "price": 2402,
+    "ja": true
+  },
+  {
+    "id": 2947440,
+    "title": "SILENT HILL f",
+    "price": 2402,
     "ja": true
   },
   {
@@ -12279,13 +12255,13 @@
     "id": 2861730,
     "title": "Food Devils",
     "price": 2430,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1947910,
     "title": "OPUS: Prism Peak",
     "price": 2436,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1040200,
@@ -12294,8 +12270,8 @@
     "ja": true
   },
   {
-    "id": 2183900,
-    "title": "Warhammer 40,000: Space Marine 2",
+    "id": 1466060,
+    "title": "Tainted Grail: The Fall of Avalon",
     "price": 2450,
     "ja": true
   },
@@ -12306,28 +12282,16 @@
     "ja": true
   },
   {
-    "id": 588650,
-    "title": "Dead Cells",
-    "price": 2480,
-    "ja": true
-  },
-  {
     "id": 1864950,
     "title": "Beastieball",
     "price": 2480,
     "ja": true
   },
   {
-    "id": 4466620,
-    "title": "SiNiSistar 2",
-    "price": 2480,
-    "ja": false
-  },
-  {
     "id": 3407390,
     "title": "ENDLESS Legend™ 2 エンドレス・レジェンド 2",
     "price": 2490,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1172710,
@@ -12348,6 +12312,12 @@
     "ja": true
   },
   {
+    "id": 3204330,
+    "title": "カウンティ・オブ・フォーチュン",
+    "price": 2499,
+    "ja": false
+  },
+  {
     "id": 432350,
     "title": "Epic Battle Fantasy 5",
     "price": 2500,
@@ -12363,7 +12333,13 @@
     "id": 1913120,
     "title": "Tears of Metal",
     "price": 2520,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 2004680,
+    "title": "ボイドリング・バウンド：モンスター進化シューター",
+    "price": 2520,
+    "ja": false
   },
   {
     "id": 3404260,
@@ -12384,20 +12360,14 @@
     "ja": true
   },
   {
-    "id": 3867170,
-    "title": "戦国ランス",
-    "price": 2530,
-    "ja": true
-  },
-  {
     "id": 488860,
     "title": "MADNESS: Project Nexus",
     "price": 2570,
     "ja": false
   },
   {
-    "id": 568220,
-    "title": "Lobotomy Corporation | Monster Management Simulation",
+    "id": 632360,
+    "title": "Risk of Rain 2",
     "price": 2570,
     "ja": true
   },
@@ -12412,12 +12382,6 @@
     "title": "Overcooked! 2",
     "price": 2570,
     "ja": true
-  },
-  {
-    "id": 1313140,
-    "title": "Cult of the Lamb",
-    "price": 2570,
-    "ja": false
   },
   {
     "id": 1348700,
@@ -12442,6 +12406,12 @@
     "title": "Manor Lords マナー・ロード",
     "price": 2587,
     "ja": false
+  },
+  {
+    "id": 2928330,
+    "title": "MASH VP! Re:VISION",
+    "price": 2587,
+    "ja": true
   },
   {
     "id": 292030,
@@ -12492,12 +12462,6 @@
     "ja": true
   },
   {
-    "id": 3629430,
-    "title": "DREADMOOR (ドレッドムア)",
-    "price": 2600,
-    "ja": true
-  },
-  {
     "id": 3891160,
     "title": "クライムライト／CRYMELIGHT",
     "price": 2622,
@@ -12522,12 +12486,6 @@
     "ja": false
   },
   {
-    "id": 1712350,
-    "title": "Riven",
-    "price": 2640,
-    "ja": true
-  },
-  {
     "id": 2190220,
     "title": "東方ダンマクカグラ ファンタジア・ロスト",
     "price": 2650,
@@ -12537,7 +12495,7 @@
     "id": 1602000,
     "title": "Hotel Architect",
     "price": 2695,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3446770,
@@ -12591,7 +12549,7 @@
     "id": 2752470,
     "title": "バトルスピリッツ クロスオーバー",
     "price": 2772,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1368140,
@@ -12630,20 +12588,8 @@
     "ja": true
   },
   {
-    "id": 1190000,
-    "title": "Car Mechanic Simulator 2021",
-    "price": 2800,
-    "ja": false
-  },
-  {
     "id": 1238680,
     "title": "あまいろショコラータ",
-    "price": 2800,
-    "ja": true
-  },
-  {
-    "id": 1239080,
-    "title": "Door Kickers 2: Task Force North",
     "price": 2800,
     "ja": true
   },
@@ -12684,10 +12630,10 @@
     "ja": false
   },
   {
-    "id": 2740170,
-    "title": "Horse Racing Manager",
+    "id": 2742830,
+    "title": "Monster Train 2",
     "price": 2800,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2860490,
@@ -12714,6 +12660,18 @@
     "ja": true
   },
   {
+    "id": 3499520,
+    "title": "Piano Glow",
+    "price": 2800,
+    "ja": true
+  },
+  {
+    "id": 3818160,
+    "title": "奇兽杂货铺",
+    "price": 2800,
+    "ja": false
+  },
+  {
     "id": 4013270,
     "title": "偽りのアリス -Retold Tale-",
     "price": 2800,
@@ -12738,6 +12696,12 @@
     "ja": false
   },
   {
+    "id": 5275590,
+    "title": "Dirt Town",
+    "price": 2800,
+    "ja": true
+  },
+  {
     "id": 2686570,
     "title": "ワルツとジャム",
     "price": 2805,
@@ -12756,10 +12720,28 @@
     "ja": false
   },
   {
+    "id": 2343610,
+    "title": "文字遊戯(日本語版)",
+    "price": 2880,
+    "ja": true
+  },
+  {
+    "id": 2920390,
+    "title": "北海道連鎖殺人　オホーツクに消ゆ　 ～追憶の流氷・涙のニポポ人形～",
+    "price": 2880,
+    "ja": true
+  },
+  {
     "id": 2102040,
     "title": "マイリトルパピー",
     "price": 2900,
     "ja": true
+  },
+  {
+    "id": 3717070,
+    "title": "『WWE 2K26』",
+    "price": 2904,
+    "ja": false
   },
   {
     "id": 2432860,
@@ -12771,13 +12753,7 @@
     "id": 3105440,
     "title": "Heroes of Might and Magic: Olden Era ヒーローズ・オブ・マイト・アンド・マジック：オルデン・エラ",
     "price": 2945,
-    "ja": false
-  },
-  {
-    "id": 1182900,
-    "title": "A Plague Tale: Requiem",
-    "price": 2950,
-    "ja": false
+    "ja": true
   },
   {
     "id": 374320,
@@ -12858,6 +12834,12 @@
     "ja": true
   },
   {
+    "id": 2510710,
+    "title": "祇（くにつがみ）：Path of the Goddess",
+    "price": 2992,
+    "ja": true
+  },
+  {
     "id": 2401970,
     "title": "逆転検事1&2 御剣セレクション",
     "price": 2994,
@@ -12886,12 +12868,6 @@
     "title": "American Truck Simulator",
     "price": 2999,
     "ja": true
-  },
-  {
-    "id": 1237970,
-    "title": "Titanfall® 2",
-    "price": 3000,
-    "ja": false
   },
   {
     "id": 2211170,
@@ -12942,12 +12918,6 @@
     "ja": true
   },
   {
-    "id": 294100,
-    "title": "RimWorld",
-    "price": 3120,
-    "ja": true
-  },
-  {
     "id": 2124120,
     "title": "サルファー",
     "price": 3120,
@@ -12972,8 +12942,20 @@
     "ja": true
   },
   {
+    "id": 219990,
+    "title": "Grim Dawn",
+    "price": 3150,
+    "ja": true
+  },
+  {
     "id": 526870,
     "title": "Satisfactory",
+    "price": 3150,
+    "ja": true
+  },
+  {
+    "id": 2097570,
+    "title": "StarVaders",
     "price": 3150,
     "ja": true
   },
@@ -12990,8 +12972,8 @@
     "ja": false
   },
   {
-    "id": 2929250,
-    "title": "over the hill",
+    "id": 3788110,
+    "title": "DungeonBox",
     "price": 3150,
     "ja": true
   },
@@ -13074,12 +13056,6 @@
     "ja": true
   },
   {
-    "id": 548430,
-    "title": "Deep Rock Galactic",
-    "price": 3400,
-    "ja": true
-  },
-  {
     "id": 850190,
     "title": "Goat Simulator 3",
     "price": 3400,
@@ -13104,12 +13080,6 @@
     "ja": true
   },
   {
-    "id": 1588550,
-    "title": "Cairn",
-    "price": 3400,
-    "ja": true
-  },
-  {
     "id": 1677110,
     "title": "Lightyear Frontier",
     "price": 3400,
@@ -13128,18 +13098,6 @@
     "ja": true
   },
   {
-    "id": 3917090,
-    "title": "Assetto Corsa Rally",
-    "price": 3400,
-    "ja": false
-  },
-  {
-    "id": 1874880,
-    "title": "Arma Reforger",
-    "price": 3430,
-    "ja": false
-  },
-  {
     "id": 2730810,
     "title": "みんなのGOLF WORLD",
     "price": 3465,
@@ -13152,9 +13110,15 @@
     "ja": true
   },
   {
-    "id": 2104890,
-    "title": "RoadCraft",
-    "price": 3490,
+    "id": 1140150,
+    "title": "東方光耀夜 〜 Lost Branch of Legend",
+    "price": 3500,
+    "ja": true
+  },
+  {
+    "id": 1272080,
+    "title": "PAYDAY 3",
+    "price": 3500,
     "ja": true
   },
   {
@@ -13188,10 +13152,10 @@
     "ja": true
   },
   {
-    "id": 1492730,
-    "title": "ドラえもん のび太の牧場物語 大自然の王国とみんなの家",
-    "price": 3592,
-    "ja": false
+    "id": 3218230,
+    "title": "ArcheAge Chronicles",
+    "price": 3600,
+    "ja": true
   },
   {
     "id": 1858630,
@@ -13236,6 +13200,12 @@
     "ja": true
   },
   {
+    "id": 2130460,
+    "title": "零 ～月蝕の仮面～",
+    "price": 3828,
+    "ja": true
+  },
+  {
     "id": 3920610,
     "title": "零 ～紅い蝶～ REMAKE",
     "price": 3828,
@@ -13260,6 +13230,12 @@
     "ja": true
   },
   {
+    "id": 1259790,
+    "title": "ぷよぷよ™テトリス® ２",
+    "price": 3850,
+    "ja": true
+  },
+  {
     "id": 4004820,
     "title": "フリースタイルフットボール2",
     "price": 3850,
@@ -13278,6 +13254,18 @@
     "ja": true
   },
   {
+    "id": 294100,
+    "title": "RimWorld",
+    "price": 3900,
+    "ja": true
+  },
+  {
+    "id": 427410,
+    "title": "Abiotic Factor",
+    "price": 3900,
+    "ja": true
+  },
+  {
     "id": 2406770,
     "title": "Bodycam",
     "price": 3900,
@@ -13293,12 +13281,6 @@
     "id": 3470960,
     "title": "テイルズ オブ エターニア リマスター",
     "price": 3960,
-    "ja": true
-  },
-  {
-    "id": 586140,
-    "title": "BlazBlue Centralfiction",
-    "price": 3980,
     "ja": true
   },
   {
@@ -13338,12 +13320,6 @@
     "ja": true
   },
   {
-    "id": 2661300,
-    "title": "Grounded 2",
-    "price": 3990,
-    "ja": true
-  },
-  {
     "id": 2679460,
     "title": "メタファー：リファンタジオ",
     "price": 3990,
@@ -13374,16 +13350,16 @@
     "ja": true
   },
   {
+    "id": 617290,
+    "title": "Remnant: From the Ashes",
+    "price": 4100,
+    "ja": false
+  },
+  {
     "id": 2001120,
     "title": "スプリット・フィクション",
     "price": 4140,
     "ja": true
-  },
-  {
-    "id": 1941540,
-    "title": "マフィア：オリジン ～裏切りの祖国",
-    "price": 4158,
-    "ja": false
   },
   {
     "id": 2221490,
@@ -13392,32 +13368,14 @@
     "ja": true
   },
   {
-    "id": 805550,
-    "title": "Assetto Corsa Competizione",
-    "price": 4250,
-    "ja": true
-  },
-  {
-    "id": 4356430,
-    "title": "『NBA 2K27』",
-    "price": 4257,
+    "id": 1466860,
+    "title": "Age of Empires IV: Anniversary Edition",
+    "price": 4290,
     "ja": true
   },
   {
     "id": 264710,
     "title": "サブノーティカ",
-    "price": 4300,
-    "ja": true
-  },
-  {
-    "id": 1238840,
-    "title": "バトルフィールド 1",
-    "price": 4300,
-    "ja": true
-  },
-  {
-    "id": 1426210,
-    "title": "It Takes Two",
     "price": 4300,
     "ja": true
   },
@@ -13440,12 +13398,6 @@
     "ja": true
   },
   {
-    "id": 489830,
-    "title": "The Elder Scrolls V: Skyrim Special Edition",
-    "price": 4399,
-    "ja": true
-  },
-  {
     "id": 3768760,
     "title": "007 ファーストライト",
     "price": 4455,
@@ -13458,26 +13410,20 @@
     "ja": true
   },
   {
-    "id": 2456740,
-    "title": "inZOI (インゾイ)",
-    "price": 4480,
-    "ja": true
-  },
-  {
     "id": 1752080,
     "title": "HUNGER",
     "price": 4482,
     "ja": false
   },
   {
-    "id": 2887580,
-    "title": "Active Matter",
-    "price": 4499,
-    "ja": false
-  },
-  {
     "id": 610370,
     "title": "Desperados III",
+    "price": 4500,
+    "ja": true
+  },
+  {
+    "id": 1149460,
+    "title": "ICARUS サバイブイカルス",
     "price": 4500,
     "ja": true
   },
@@ -13584,38 +13530,14 @@
     "ja": true
   },
   {
-    "id": 220200,
-    "title": "Kerbal Space Program",
-    "price": 4950,
-    "ja": true
-  },
-  {
     "id": 1778820,
     "title": "鉄拳8",
     "price": 4950,
     "ja": true
   },
   {
-    "id": 1902690,
-    "title": "Fate/Samurai Remnant",
-    "price": 4950,
-    "ja": true
-  },
-  {
-    "id": 3004100,
-    "title": "FREEDOM WARS Remastered",
-    "price": 4950,
-    "ja": true
-  },
-  {
     "id": 3575980,
     "title": "幻想少女大戦 - DREAM OF THE STRAY DREAMER -",
-    "price": 4950,
-    "ja": true
-  },
-  {
-    "id": 4416300,
-    "title": "遊戯王 TAG FORCE GX",
     "price": 4950,
     "ja": true
   },
@@ -13632,8 +13554,8 @@
     "ja": true
   },
   {
-    "id": 1850570,
-    "title": "DEATH STRANDING DIRECTOR'S CUT",
+    "id": 1465360,
+    "title": "SnowRunner",
     "price": 4980,
     "ja": true
   },
@@ -13641,12 +13563,6 @@
     "id": 1867240,
     "title": "WARDOGS",
     "price": 4980,
-    "ja": true
-  },
-  {
-    "id": 2400430,
-    "title": "カプコン ファイティング コレクション2",
-    "price": 4990,
     "ja": true
   },
   {
