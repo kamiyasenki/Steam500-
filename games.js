@@ -6,28 +6,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 630060,
-    "title": "寇莎梅特：困世迷情 Consummate:Missing World",
+    "id": 1184810,
+    "title": "Mainframe Defenders メインフレーム・ディフェンダーズ",
     "price": 60,
     "ja": false
-  },
-  {
-    "id": 939620,
-    "title": "Pleasure Puzzle:Portrait 趣拼拼：肖像画",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 1145130,
-    "title": "卖萌恶霸喵霸霸 Cute Bully Nyanbaba",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 1191770,
-    "title": "混世萌王喵霸霸 Cute Chaos Demon Nyanbaba",
-    "price": 60,
-    "ja": true
   },
   {
     "id": 1364690,
@@ -36,8 +18,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1600900,
-    "title": "怕不怕趴喵霸霸 Ghost Party Nyanbaba",
+    "id": 1459910,
+    "title": "Isolomus",
     "price": 60,
     "ja": true
   },
@@ -66,26 +48,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2313240,
-    "title": "Travellin Cats in Italy",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 2356500,
-    "title": "Travellin Cats in Bali",
-    "price": 60,
-    "ja": true
-  },
-  {
     "id": 2413840,
     "title": "Cute Capybaras",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 2551170,
-    "title": "Travellin Cats in Maple Hollow 🍂",
     "price": 60,
     "ja": true
   },
@@ -96,34 +60,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2685240,
-    "title": "Where Cats 猫咪在哪里",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 2700540,
-    "title": "Travellin Cats in Japan",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 2701910,
-    "title": "古代ロシアの生命シミュレーター",
-    "price": 60,
-    "ja": true
-  },
-  {
-    "id": 2776570,
-    "title": "Travellin Cats in Germany",
-    "price": 60,
-    "ja": true
-  },
-  {
     "id": 2998040,
     "title": "BLOODSAINT",
     "price": 60,
     "ja": true
+  },
+  {
+    "id": 3028290,
+    "title": "F*ck the HELL out",
+    "price": 60,
+    "ja": false
   },
   {
     "id": 4187540,
@@ -144,15 +90,9 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2685200,
-    "title": "Where Christmas Elves 圣诞精灵在哪里",
+    "id": 2306590,
+    "title": "Apewar",
     "price": 67,
-    "ja": true
-  },
-  {
-    "id": 2608040,
-    "title": "Travellin Cats in China",
-    "price": 70,
     "ja": true
   },
   {
@@ -168,34 +108,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2181930,
-    "title": "DR LIVESEY ROM AND DEATH EDITION",
-    "price": 77,
-    "ja": true
-  },
-  {
     "id": 20820,
     "title": "Shatter",
     "price": 82,
     "ja": false
-  },
-  {
-    "id": 1555110,
-    "title": "Chasing Tails ~A Promise in the Snow~",
-    "price": 82,
-    "ja": false
-  },
-  {
-    "id": 2315450,
-    "title": "Street of Secrets",
-    "price": 82,
-    "ja": true
-  },
-  {
-    "id": 2784140,
-    "title": "100 Cats London",
-    "price": 82,
-    "ja": true
   },
   {
     "id": 359050,
@@ -212,6 +128,18 @@ const STEAM_GAMES = [
   {
     "id": 327400,
     "title": "Sid Meier's Colonization (Classic)",
+    "price": 90,
+    "ja": false
+  },
+  {
+    "id": 781220,
+    "title": "Drakkhen",
+    "price": 90,
+    "ja": false
+  },
+  {
+    "id": 784010,
+    "title": "Dragonview",
     "price": 90,
     "ja": false
   },
@@ -246,6 +174,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2053580,
+    "title": "Nonozle",
+    "price": 92,
+    "ja": false
+  },
+  {
     "id": 598700,
     "title": "The Vagrant",
     "price": 94,
@@ -258,52 +192,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3019870,
-    "title": "三更",
-    "price": 96,
-    "ja": true
-  },
-  {
-    "id": 3339420,
-    "title": "あなたの妻",
-    "price": 96,
-    "ja": true
-  },
-  {
-    "id": 3601790,
-    "title": "あなたの女の子",
-    "price": 96,
-    "ja": true
-  },
-  {
-    "id": 3666080,
-    "title": "虹の牛",
-    "price": 96,
-    "ja": true
-  },
-  {
-    "id": 4341360,
-    "title": "あによめ",
-    "price": 96,
-    "ja": true
-  },
-  {
     "id": 852110,
     "title": "RetroMaze",
     "price": 97,
     "ja": false
-  },
-  {
-    "id": 1369340,
-    "title": "Cats Organized Neatly",
-    "price": 97,
-    "ja": true
-  },
-  {
-    "id": 1597730,
-    "title": "Dogs Organized Neatly",
-    "price": 97,
-    "ja": true
   },
   {
     "id": 302350,
@@ -318,28 +210,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 434130,
-    "title": "Witch and Hero(魔女と勇者)",
-    "price": 98,
-    "ja": false
-  },
-  {
     "id": 447780,
     "title": "LostWinds",
     "price": 98,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2642570,
     "title": "ピンボール地獄LOKANTA",
     "price": 98,
     "ja": true
-  },
-  {
-    "id": 1676910,
-    "title": "Onde",
-    "price": 99,
-    "ja": false
   },
   {
     "id": 494600,
@@ -393,7 +273,7 @@ const STEAM_GAMES = [
     "id": 599460,
     "title": "Weapon Shop Fantasy",
     "price": 101,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1381440,
@@ -410,12 +290,6 @@ const STEAM_GAMES = [
   {
     "id": 1969080,
     "title": "A Building Full of Cats",
-    "price": 105,
-    "ja": true
-  },
-  {
-    "id": 2833860,
-    "title": "坤坤ルーレット",
     "price": 105,
     "ja": true
   },
@@ -456,12 +330,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5206420,
-    "title": "お姉ちゃん",
-    "price": 108,
-    "ja": true
-  },
-  {
     "id": 1689190,
     "title": "RAYZE",
     "price": 109,
@@ -483,12 +351,6 @@ const STEAM_GAMES = [
     "id": 2294660,
     "title": "The Quinfall",
     "price": 115,
-    "ja": false
-  },
-  {
-    "id": 2707110,
-    "title": "Birds Organized Neatly",
-    "price": 115,
     "ja": true
   },
   {
@@ -496,6 +358,12 @@ const STEAM_GAMES = [
     "title": "Doughlings: Arcade",
     "price": 116,
     "ja": true
+  },
+  {
+    "id": 2361610,
+    "title": "In His Time",
+    "price": 116,
+    "ja": false
   },
   {
     "id": 1651540,
@@ -516,12 +384,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 40800,
-    "title": "Super Meat Boy",
-    "price": 118,
-    "ja": false
-  },
-  {
     "id": 40950,
     "title": "Stronghold HD (2012)",
     "price": 119,
@@ -534,14 +396,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2216360,
-    "title": "Disaster Band",
-    "price": 119,
-    "ja": false
-  },
-  {
-    "id": 325210,
-    "title": "Arctico",
+    "id": 223470,
+    "title": "POSTAL 2",
     "price": 120,
     "ja": false
   },
@@ -555,7 +411,7 @@ const STEAM_GAMES = [
     "id": 382140,
     "title": "SKYHILL",
     "price": 120,
-    "ja": false
+    "ja": true
   },
   {
     "id": 434570,
@@ -576,8 +432,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 630060,
+    "title": "寇莎梅特：困世迷情 Consummate:Missing World",
+    "price": 120,
+    "ja": false
+  },
+  {
     "id": 765410,
     "title": "ビーンバトル",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 939620,
+    "title": "Pleasure Puzzle:Portrait 趣拼拼：肖像画",
     "price": 120,
     "ja": true
   },
@@ -594,6 +462,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1099500,
+    "title": "The Curious Tale of the Stolen Pets",
+    "price": 120,
+    "ja": false
+  },
+  {
     "id": 1123310,
     "title": "Super Lobster Run",
     "price": 120,
@@ -604,6 +478,18 @@ const STEAM_GAMES = [
     "title": "Internet Cafe Simulator",
     "price": 120,
     "ja": false
+  },
+  {
+    "id": 1145130,
+    "title": "卖萌恶霸喵霸霸 Cute Bully Nyanbaba",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 1191770,
+    "title": "混世萌王喵霸霸 Cute Chaos Demon Nyanbaba",
+    "price": 120,
+    "ja": true
   },
   {
     "id": 1232180,
@@ -642,22 +528,28 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1459910,
-    "title": "Isolomus",
+    "id": 1502710,
+    "title": "Agent Intercept",
     "price": 120,
     "ja": true
   },
   {
-    "id": 1502710,
-    "title": "Agent Intercept",
+    "id": 1543240,
+    "title": "Gigapocalypse",
     "price": 120,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1564090,
     "title": "Landlord of the Woods",
     "price": 120,
     "ja": false
+  },
+  {
+    "id": 1600900,
+    "title": "怕不怕趴喵霸霸 Ghost Party Nyanbaba",
+    "price": 120,
+    "ja": true
   },
   {
     "id": 1655700,
@@ -690,6 +582,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2145700,
+    "title": "Tead",
+    "price": 120,
+    "ja": false
+  },
+  {
     "id": 2156770,
     "title": "Ghost Signal: A Stellaris Game",
     "price": 120,
@@ -708,8 +606,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2300300,
-    "title": "Growth",
+    "id": 2313240,
+    "title": "Travellin Cats in Italy",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 2356500,
+    "title": "Travellin Cats in Bali",
     "price": 120,
     "ja": true
   },
@@ -720,10 +624,46 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2551170,
+    "title": "Travellin Cats in Maple Hollow 🍂",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 2608040,
+    "title": "Travellin Cats in China",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 2685240,
+    "title": "Where Cats 猫咪在哪里",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 2700540,
+    "title": "Travellin Cats in Japan",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 2701910,
+    "title": "古代ロシアの生命シミュレーター",
+    "price": 120,
+    "ja": true
+  },
+  {
     "id": 2759900,
     "title": "I KNOW YOUR ADDRESS",
     "price": 120,
     "ja": false
+  },
+  {
+    "id": 2776570,
+    "title": "Travellin Cats in Germany",
+    "price": 120,
+    "ja": true
   },
   {
     "id": 2812480,
@@ -756,6 +696,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 3019870,
+    "title": "三更",
+    "price": 120,
+    "ja": true
+  },
+  {
     "id": 3058940,
     "title": "Backspace Backspace Backspace",
     "price": 120,
@@ -780,14 +726,32 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3339420,
+    "title": "あなたの妻",
+    "price": 120,
+    "ja": true
+  },
+  {
     "id": 3384180,
     "title": "簡単なゴミ捨てゲーム",
     "price": 120,
     "ja": true
   },
   {
+    "id": 3601790,
+    "title": "あなたの女の子",
+    "price": 120,
+    "ja": true
+  },
+  {
     "id": 3659410,
     "title": "幻獣大農場：放置ほっこりタイム",
+    "price": 120,
+    "ja": true
+  },
+  {
+    "id": 3666080,
+    "title": "虹の牛",
     "price": 120,
     "ja": true
   },
@@ -808,12 +772,6 @@ const STEAM_GAMES = [
     "title": "Coconut Simulator 2",
     "price": 120,
     "ja": true
-  },
-  {
-    "id": 3902830,
-    "title": "おれのイキりはぜんぶAIだのみ",
-    "price": 120,
-    "ja": false
   },
   {
     "id": 3963070,
@@ -846,6 +804,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4341360,
+    "title": "あによめ",
+    "price": 120,
+    "ja": true
+  },
+  {
     "id": 4387110,
     "title": "Stardust Trial",
     "price": 120,
@@ -864,10 +828,22 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1135910,
+    "title": "Hunting Simulator 2",
+    "price": 130,
+    "ja": true
+  },
+  {
     "id": 1346010,
     "title": "RiMS Racing",
     "price": 130,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 398030,
+    "title": "Old School Musical",
+    "price": 132,
+    "ja": false
   },
   {
     "id": 1139890,
@@ -882,8 +858,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2475420,
+    "title": "Parking Tycoon: Business Simulator",
+    "price": 135,
+    "ja": false
+  },
+  {
     "id": 2571400,
     "title": "子猫のクローゼット",
+    "price": 135,
+    "ja": true
+  },
+  {
+    "id": 2685200,
+    "title": "Where Christmas Elves 圣诞精灵在哪里",
     "price": 135,
     "ja": true
   },
@@ -898,12 +886,6 @@ const STEAM_GAMES = [
     "title": "FIND ALL: Christmas 2025 🎁🎄🔔",
     "price": 135,
     "ja": false
-  },
-  {
-    "id": 4233550,
-    "title": "Brainrot Online",
-    "price": 135,
-    "ja": true
   },
   {
     "id": 4283340,
@@ -936,6 +918,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5206420,
+    "title": "お姉ちゃん",
+    "price": 135,
+    "ja": true
+  },
+  {
     "id": 5208240,
     "title": "ESC ape, You died?",
     "price": 135,
@@ -951,12 +939,6 @@ const STEAM_GAMES = [
     "id": 5338320,
     "title": "Age of Borders: WW3",
     "price": 135,
-    "ja": true
-  },
-  {
-    "id": 1167680,
-    "title": "Orbital Bullet – 360° ローグライト",
-    "price": 138,
     "ja": true
   },
   {
@@ -986,6 +968,12 @@ const STEAM_GAMES = [
   {
     "id": 5157730,
     "title": "蓬莱の雪",
+    "price": 140,
+    "ja": true
+  },
+  {
+    "id": 5481810,
+    "title": "Northmen",
     "price": 140,
     "ja": true
   },
@@ -1038,14 +1026,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 844850,
-    "title": "タワーハンター ～エルザの試練～",
-    "price": 147,
-    "ja": true
-  },
-  {
     "id": 35700,
     "title": "Trine Enchanted Edition",
+    "price": 148,
+    "ja": false
+  },
+  {
+    "id": 297920,
+    "title": "Space Colony: Steam Edition",
     "price": 148,
     "ja": false
   },
@@ -1053,13 +1041,13 @@ const STEAM_GAMES = [
     "id": 390720,
     "title": "Anarcute",
     "price": 148,
-    "ja": false
+    "ja": true
   },
   {
     "id": 582270,
     "title": "Everything",
     "price": 148,
-    "ja": true
+    "ja": false
   },
   {
     "id": 20900,
@@ -1092,6 +1080,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3902830,
+    "title": "おれのイキりはぜんぶAIだのみ",
+    "price": 150,
+    "ja": false
+  },
+  {
     "id": 1678420,
     "title": "Blade Runner: Enhanced Edition",
     "price": 151,
@@ -1104,15 +1098,21 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1071870,
-    "title": "Biped",
+    "id": 322190,
+    "title": "SteamWorld Heist",
     "price": 152,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1643850,
-    "title": "Slaycation Paradise",
+    "id": 447820,
+    "title": "Day of Infamy",
     "price": 152,
+    "ja": false
+  },
+  {
+    "id": 1571460,
+    "title": "Zorro The Chronicles",
+    "price": 154,
     "ja": false
   },
   {
@@ -1134,32 +1134,32 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 272600,
-    "title": "Detective Grimoire",
-    "price": 160,
-    "ja": false
-  },
-  {
     "id": 3021850,
     "title": "Monster Meals",
     "price": 160,
     "ja": true
   },
   {
-    "id": 1422650,
-    "title": "Chicken Hill",
-    "price": 161,
+    "id": 2100,
+    "title": "Dark Messiah of Might & Magic",
+    "price": 165,
     "ja": false
-  },
-  {
-    "id": 1742930,
-    "title": "上に天井がある。",
-    "price": 164,
-    "ja": true
   },
   {
     "id": 425210,
     "title": "Shadwen",
+    "price": 168,
+    "ja": false
+  },
+  {
+    "id": 914010,
+    "title": "Train Station Renovation",
+    "price": 168,
+    "ja": false
+  },
+  {
+    "id": 975470,
+    "title": "Silver Chains",
     "price": 168,
     "ja": false
   },
@@ -1176,16 +1176,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 241600,
-    "title": "Rogue Legacy",
-    "price": 170,
-    "ja": false
-  },
-  {
     "id": 247080,
     "title": "Crypt of the NecroDancer",
     "price": 170,
     "ja": true
+  },
+  {
+    "id": 363930,
+    "title": "Dead Age",
+    "price": 170,
+    "ja": false
   },
   {
     "id": 496300,
@@ -1194,8 +1194,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 600090,
+    "title": "The Coma: Recut",
+    "price": 170,
+    "ja": false
+  },
+  {
     "id": 757300,
     "title": "Truberbrook / Trüberbrook",
+    "price": 170,
+    "ja": false
+  },
+  {
+    "id": 940680,
+    "title": "The Textorcist: The Story of Ray Bibbia",
     "price": 170,
     "ja": false
   },
@@ -1203,7 +1215,7 @@ const STEAM_GAMES = [
     "id": 940710,
     "title": "Colt Canyon",
     "price": 170,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1011670,
@@ -1218,20 +1230,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 276810,
-    "title": "Mordheim: City of the Damned",
-    "price": 173,
+    "id": 6220,
+    "title": "FlatOut",
+    "price": 172,
     "ja": false
   },
   {
     "id": 1273250,
     "title": "Breakpoint",
-    "price": 174,
-    "ja": true
-  },
-  {
-    "id": 3683850,
-    "title": "進化か死か",
     "price": 174,
     "ja": true
   },
@@ -1278,18 +1284,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1076200,
-    "title": "Roguebook",
-    "price": 179,
-    "ja": true
-  },
-  {
-    "id": 365450,
-    "title": "Hacknet",
-    "price": 180,
-    "ja": true
-  },
-  {
     "id": 915230,
     "title": "ゾンビ ローラーズ：ピンボール・ヒーロー Zombie Rollerz: Pinball Heroes",
     "price": 180,
@@ -1311,12 +1305,6 @@ const STEAM_GAMES = [
     "id": 2747550,
     "title": "Bloodshed",
     "price": 180,
-    "ja": true
-  },
-  {
-    "id": 1252830,
-    "title": "A Juggler's Tale",
-    "price": 184,
     "ja": true
   },
   {
@@ -1380,6 +1368,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3956470,
+    "title": "ナイトメア・キング",
+    "price": 197,
+    "ja": true
+  },
+  {
     "id": 35720,
     "title": "Trine 2: Complete Story",
     "price": 198,
@@ -1404,34 +1398,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 263720,
-    "title": "Brawlout",
-    "price": 198,
-    "ja": true
-  },
-  {
-    "id": 274520,
-    "title": "Darkwood ダークウッド",
-    "price": 198,
-    "ja": false
-  },
-  {
-    "id": 280180,
-    "title": "Hover",
-    "price": 198,
-    "ja": false
-  },
-  {
     "id": 391720,
     "title": "Layers of Fear (2016)",
     "price": 198,
     "ja": true
-  },
-  {
-    "id": 421050,
-    "title": "Deponia Doomsday",
-    "price": 198,
-    "ja": false
   },
   {
     "id": 467780,
@@ -1440,8 +1410,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 641990,
-    "title": "The Escapists 2",
+    "id": 644480,
+    "title": "Outbreak: The New Nightmare",
     "price": 198,
     "ja": false
   },
@@ -1494,6 +1464,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4903800,
+    "title": "Living on Plain Pasta",
+    "price": 200,
+    "ja": true
+  },
+  {
     "id": 1339000,
     "title": "Aquarium Designer",
     "price": 202,
@@ -1503,6 +1479,12 @@ const STEAM_GAMES = [
     "id": 3543890,
     "title": "Boat Together",
     "price": 203,
+    "ja": true
+  },
+  {
+    "id": 1992350,
+    "title": "まじかるまじっくワールド",
+    "price": 204,
     "ja": true
   },
   {
@@ -1518,38 +1500,32 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 688140,
+    "title": "Tempest 4000",
+    "price": 205,
+    "ja": false
+  },
+  {
+    "id": 762650,
+    "title": "Depraved",
+    "price": 205,
+    "ja": true
+  },
+  {
     "id": 818320,
     "title": "LEGO® The Incredibles",
     "price": 205,
     "ja": false
   },
   {
-    "id": 1049710,
-    "title": "Minute of Islands",
-    "price": 205,
-    "ja": false
-  },
-  {
-    "id": 1132910,
-    "title": "ITORAH",
+    "id": 971690,
+    "title": "Cake Bash",
     "price": 205,
     "ja": true
   },
   {
-    "id": 1213700,
-    "title": "Spirit of the North",
-    "price": 205,
-    "ja": true
-  },
-  {
-    "id": 1330660,
-    "title": "Train Life: A Railway Simulator",
-    "price": 205,
-    "ja": false
-  },
-  {
-    "id": 1333470,
-    "title": "Alex Kidd in Miracle World DX",
+    "id": 1232570,
+    "title": "Paper Beast",
     "price": 205,
     "ja": false
   },
@@ -1590,9 +1566,9 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1102130,
-    "title": "Florence",
-    "price": 206,
+    "id": 1022480,
+    "title": "KAMIKO",
+    "price": 208,
     "ja": true
   },
   {
@@ -1602,22 +1578,22 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 893050,
+    "title": "Hasbro's BATTLESHIP",
+    "price": 210,
+    "ja": false
+  },
+  {
     "id": 4028640,
     "title": "DEFRAG",
     "price": 210,
     "ja": true
   },
   {
-    "id": 4147820,
-    "title": "お前の母ちゃん",
-    "price": 212,
-    "ja": true
-  },
-  {
-    "id": 933820,
-    "title": "Endzone - A World Apart",
-    "price": 215,
-    "ja": true
+    "id": 781480,
+    "title": "Tech Support: Error Unknown",
+    "price": 216,
+    "ja": false
   },
   {
     "id": 1209770,
@@ -1632,20 +1608,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 674940,
-    "title": "Stick Fight: The Game",
-    "price": 220,
-    "ja": false
-  },
-  {
     "id": 1293910,
     "title": "リードオンリーメモリーズ：ニューロダイバー",
     "price": 220,
     "ja": true
   },
   {
-    "id": 2377970,
-    "title": "Travellin Cats Around the World",
+    "id": 3772330,
+    "title": "The Cheated Man's Revenge: Triple the Payback",
     "price": 220,
     "ja": true
   },
@@ -1656,32 +1626,50 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1573630,
+    "title": "Choice of Life: Middle Ages 2",
+    "price": 224,
+    "ja": true
+  },
+  {
+    "id": 4082900,
+    "title": "castle idler",
+    "price": 225,
+    "ja": true
+  },
+  {
     "id": 1303990,
     "title": "Mini Motor Racing X",
     "price": 228,
     "ja": false
   },
   {
-    "id": 241910,
-    "title": "Goodbye Deponia",
+    "id": 310510,
+    "title": "Deathtrap",
     "price": 230,
     "ja": false
   },
   {
-    "id": 416600,
-    "title": "Full Metal Furies",
-    "price": 230,
-    "ja": false
-  },
-  {
-    "id": 465200,
-    "title": "Fury Unleashed",
+    "id": 613470,
+    "title": "The Inner World - The Last Wind Monk",
     "price": 230,
     "ja": false
   },
   {
     "id": 874440,
     "title": "Border Bots VR",
+    "price": 230,
+    "ja": true
+  },
+  {
+    "id": 1120320,
+    "title": "Builder Simulator",
+    "price": 230,
+    "ja": true
+  },
+  {
+    "id": 1172650,
+    "title": "INDUSTRIA",
     "price": 230,
     "ja": false
   },
@@ -1696,12 +1684,6 @@ const STEAM_GAMES = [
     "title": "Cursorblade",
     "price": 232,
     "ja": false
-  },
-  {
-    "id": 2951880,
-    "title": "Travellin Cats Around the World 2",
-    "price": 232,
-    "ja": true
   },
   {
     "id": 435120,
@@ -1752,6 +1734,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 658550,
+    "title": "Zup! Zero 2",
+    "price": 235,
+    "ja": true
+  },
+  {
     "id": 658560,
     "title": "Zup! 7",
     "price": 235,
@@ -1762,6 +1750,12 @@ const STEAM_GAMES = [
     "title": "Desert Golfing",
     "price": 235,
     "ja": false
+  },
+  {
+    "id": 757330,
+    "title": "qop 2",
+    "price": 235,
+    "ja": true
   },
   {
     "id": 799070,
@@ -1802,6 +1796,12 @@ const STEAM_GAMES = [
   {
     "id": 1161360,
     "title": "Shisensho Solitaire",
+    "price": 235,
+    "ja": true
+  },
+  {
+    "id": 1187510,
+    "title": "Rock Simulator",
     "price": 235,
     "ja": true
   },
@@ -1874,6 +1874,12 @@ const STEAM_GAMES = [
   {
     "id": 1428310,
     "title": "The Test: Final Revelation",
+    "price": 235,
+    "ja": false
+  },
+  {
+    "id": 1428370,
+    "title": "times infinity",
     "price": 235,
     "ja": false
   },
@@ -1980,6 +1986,24 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2302140,
+    "title": "q.u.q.",
+    "price": 235,
+    "ja": true
+  },
+  {
+    "id": 2315450,
+    "title": "Street of Secrets",
+    "price": 235,
+    "ja": true
+  },
+  {
+    "id": 2424240,
+    "title": "プリンと盾琴",
+    "price": 235,
+    "ja": true
+  },
+  {
     "id": 2429100,
     "title": "Homestar Runner: Halloween Hide n' Seek",
     "price": 235,
@@ -2030,6 +2054,12 @@ const STEAM_GAMES = [
   {
     "id": 2782400,
     "title": "Papercut Art Gallery-Nature",
+    "price": 235,
+    "ja": true
+  },
+  {
+    "id": 2784140,
+    "title": "100 Cats London",
     "price": 235,
     "ja": true
   },
@@ -2142,8 +2172,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 322450,
-    "title": "FRAMED Collection",
+    "id": 1785000,
+    "title": "モココ X",
     "price": 240,
     "ja": true
   },
@@ -2178,10 +2208,16 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1291340,
-    "title": "Townscaper",
+    "id": 285330,
+    "title": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
     "price": 245,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 474210,
+    "title": "BUTCHER",
+    "price": 245,
+    "ja": false
   },
   {
     "id": 1906040,
@@ -2208,6 +2244,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 453300,
+    "title": "A Healer Only Lives Twice",
+    "price": 249,
+    "ja": true
+  },
+  {
     "id": 703320,
     "title": "Hidden & Dangerous 2: Courage Under Fire",
     "price": 249,
@@ -2226,9 +2268,9 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2093010,
-    "title": "Supernatural",
-    "price": 250,
+    "id": 491950,
+    "title": "Orwell: Keeping an Eye On You",
+    "price": 252,
     "ja": true
   },
   {
@@ -2250,14 +2292,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1221540,
-    "title": "みんなで空気読み。",
+    "id": 308420,
+    "title": "Ziggurat",
     "price": 255,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1647250,
-    "title": "みんなで空気読み。3",
+    "id": 1221540,
+    "title": "みんなで空気読み。",
     "price": 255,
     "ja": true
   },
@@ -2274,20 +2316,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 600130,
-    "title": "Valfaris",
+    "id": 4752780,
+    "title": "少女大戦ゴブリン",
+    "price": 256,
+    "ja": true
+  },
+  {
+    "id": 774361,
+    "title": "Blasphemous",
     "price": 257,
     "ja": true
   },
   {
-    "id": 897450,
-    "title": "The Survivalists",
-    "price": 257,
-    "ja": true
-  },
-  {
-    "id": 943140,
-    "title": "Sparklite",
+    "id": 804010,
+    "title": "SteamWorld Quest: Hand of Gilgamech",
     "price": 257,
     "ja": false
   },
@@ -2298,28 +2340,28 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1140890,
-    "title": "Morbid: The Seven Acolytes",
+    "id": 1361400,
+    "title": "Moonglow Bay",
     "price": 257,
     "ja": true
   },
   {
-    "id": 1361400,
-    "title": "Moonglow Bay",
-    "price": 257,
-    "ja": false
+    "id": 2976400,
+    "title": "丁字路",
+    "price": 258,
+    "ja": true
   },
   {
     "id": 1037020,
     "title": "ScourgeBringer (スカージブリンガー)",
     "price": 259,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 420520,
-    "title": "ロストテクノロジー",
-    "price": 260,
-    "ja": true
+    "id": 1175460,
+    "title": "Revita",
+    "price": 259,
+    "ja": false
   },
   {
     "id": 1391200,
@@ -2340,14 +2382,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 3948550,
+    "title": "明末：欲望の復活",
+    "price": 262,
+    "ja": true
+  },
+  {
     "id": 4247070,
     "title": "Trinket Bag Maker",
     "price": 262,
     "ja": false
   },
   {
-    "id": 1936360,
-    "title": "Escape From Mandrillia: Local Asymmetric VR+PC",
+    "id": 1288410,
+    "title": "Outshine",
     "price": 264,
     "ja": false
   },
@@ -2394,6 +2442,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 4147820,
+    "title": "お前の母ちゃん",
+    "price": 265,
+    "ja": true
+  },
+  {
     "id": 4169160,
     "title": "妹控计划",
     "price": 265,
@@ -2430,9 +2484,15 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 499890,
-    "title": "Aaero",
-    "price": 266,
+    "id": 986040,
+    "title": "The Unliving",
+    "price": 267,
+    "ja": false
+  },
+  {
+    "id": 314790,
+    "title": "Silence",
+    "price": 268,
     "ja": false
   },
   {
@@ -2460,20 +2520,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1651240,
+    "title": "クソゲーと呼ばないでくれストリーマーさん: ハッピーナナル",
+    "price": 270,
+    "ja": true
+  },
+  {
     "id": 1924170,
     "title": "TT Isle Of Man: Ride on the Edge 3",
     "price": 275,
     "ja": true
   },
   {
-    "id": 1127610,
-    "title": "イリスと巨人",
-    "price": 276,
-    "ja": false
-  },
-  {
     "id": 1418390,
     "title": "アートハザード",
+    "price": 276,
+    "ja": true
+  },
+  {
+    "id": 2276980,
+    "title": "FACEMINER",
     "price": 276,
     "ja": true
   },
@@ -2490,6 +2556,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4429930,
+    "title": "Water You Doing?",
+    "price": 279,
+    "ja": true
+  },
+  {
     "id": 433950,
     "title": "Bit Blaster XL",
     "price": 280,
@@ -2498,6 +2570,12 @@ const STEAM_GAMES = [
   {
     "id": 526160,
     "title": "The Wild Eight",
+    "price": 280,
+    "ja": true
+  },
+  {
+    "id": 613100,
+    "title": "ハウスフリッパー",
     "price": 280,
     "ja": true
   },
@@ -2511,7 +2589,7 @@ const STEAM_GAMES = [
     "id": 738520,
     "title": "Breathedge",
     "price": 280,
-    "ja": false
+    "ja": true
   },
   {
     "id": 773670,
@@ -2520,10 +2598,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 792300,
+    "title": "The Beast Inside",
+    "price": 280,
+    "ja": false
+  },
+  {
     "id": 815370,
     "title": "Green Hell",
     "price": 280,
     "ja": true
+  },
+  {
+    "id": 829590,
+    "title": "CryoFall",
+    "price": 280,
+    "ja": false
   },
   {
     "id": 862570,
@@ -2556,16 +2646,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1999170,
-    "title": "虫潮",
-    "price": 280,
-    "ja": true
-  },
-  {
     "id": 2022930,
     "title": "WARCANA",
     "price": 280,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2144590,
@@ -2592,16 +2676,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3948580,
+    "title": "ドキドキプリンコ",
+    "price": 280,
+    "ja": true
+  },
+  {
     "id": 4522280,
     "title": "Luna's Room",
     "price": 280,
     "ja": false
-  },
-  {
-    "id": 1837220,
-    "title": "Psalm 5:9-13",
-    "price": 282,
-    "ja": true
   },
   {
     "id": 1634080,
@@ -2634,26 +2718,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2535670,
-    "title": "Frog's Adventure",
-    "price": 290,
-    "ja": false
-  },
-  {
-    "id": 2751050,
-    "title": "clickyland",
-    "price": 290,
-    "ja": true
-  },
-  {
     "id": 3087650,
     "title": "A Shelter Full of Cats",
-    "price": 290,
-    "ja": true
-  },
-  {
-    "id": 3194890,
-    "title": "Birdfull",
     "price": 290,
     "ja": true
   },
@@ -2664,14 +2730,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3256030,
-    "title": "Hideko",
-    "price": 290,
-    "ja": true
-  },
-  {
-    "id": 3421300,
-    "title": "Lyca",
+    "id": 3352300,
+    "title": "The Electrifying Incident: A Monster Mini-Expedition",
     "price": 290,
     "ja": true
   },
@@ -2694,6 +2754,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 292500,
+    "title": "ケロブラスター",
+    "price": 294,
+    "ja": true
+  },
+  {
     "id": 3511030,
     "title": "ミニ・コージールーム：ローファイ",
     "price": 294,
@@ -2703,6 +2769,30 @@ const STEAM_GAMES = [
     "id": 1304680,
     "title": "Voidigo",
     "price": 295,
+    "ja": false
+  },
+  {
+    "id": 1369340,
+    "title": "Cats Organized Neatly",
+    "price": 295,
+    "ja": true
+  },
+  {
+    "id": 1597730,
+    "title": "Dogs Organized Neatly",
+    "price": 295,
+    "ja": true
+  },
+  {
+    "id": 70600,
+    "title": "Worms Ultimate Mayhem",
+    "price": 296,
+    "ja": false
+  },
+  {
+    "id": 200170,
+    "title": "Worms Revolution",
+    "price": 296,
     "ja": false
   },
   {
@@ -2724,9 +2814,21 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 503560,
+    "title": "911 Operator",
+    "price": 296,
+    "ja": true
+  },
+  {
     "id": 4438030,
     "title": "kipi oppi",
     "price": 296,
+    "ja": false
+  },
+  {
+    "id": 21130,
+    "title": "LEGO® Harry Potter: Years 1-4",
+    "price": 297,
     "ja": false
   },
   {
@@ -2766,6 +2868,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 67370,
+    "title": "The Darkness II",
+    "price": 298,
+    "ja": false
+  },
+  {
     "id": 514900,
     "title": "&gt;observer_",
     "price": 298,
@@ -2776,6 +2884,12 @@ const STEAM_GAMES = [
     "title": "The Inheritance of Crimson Manor",
     "price": 298,
     "ja": false
+  },
+  {
+    "id": 3888240,
+    "title": "Dr. KYANTA",
+    "price": 298,
+    "ja": true
   },
   {
     "id": 761830,
@@ -2802,12 +2916,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3570070,
-    "title": "パドルパドルパドる",
-    "price": 299,
-    "ja": true
-  },
-  {
     "id": 587520,
     "title": "Dungeons of Sundaria",
     "price": 300,
@@ -2826,12 +2934,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 945360,
-    "title": "Among Us",
-    "price": 300,
-    "ja": true
-  },
-  {
     "id": 1291010,
     "title": "Warpips",
     "price": 300,
@@ -2840,6 +2942,12 @@ const STEAM_GAMES = [
   {
     "id": 1602540,
     "title": "旅人ソフィア",
+    "price": 300,
+    "ja": true
+  },
+  {
+    "id": 3250010,
+    "title": "霜夜ゆく",
     "price": 300,
     "ja": true
   },
@@ -2871,11 +2979,17 @@ const STEAM_GAMES = [
     "id": 727850,
     "title": "ELDERBORN",
     "price": 304,
+    "ja": false
+  },
+  {
+    "id": 747620,
+    "title": "Joggernauts",
+    "price": 304,
     "ja": true
   },
   {
-    "id": 859640,
-    "title": "Along Together",
+    "id": 1186040,
+    "title": "Worms Rumble",
     "price": 304,
     "ja": true
   },
@@ -2904,10 +3018,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4575860,
-    "title": "Musical Slime",
-    "price": 305,
-    "ja": true
+    "id": 814680,
+    "title": "Unbound: Worlds Apart",
+    "price": 307,
+    "ja": false
   },
   {
     "id": 844040,
@@ -2916,22 +3030,28 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1075740,
-    "title": "バナーオブルイン: 破滅の戦旗",
-    "price": 307,
-    "ja": true
-  },
-  {
-    "id": 1419160,
-    "title": "Souldiers",
+    "id": 886900,
+    "title": "Chef: A Restaurant Tycoon Game",
     "price": 307,
     "ja": false
   },
   {
-    "id": 269190,
-    "title": "Edge Of Eternity",
-    "price": 309,
-    "ja": true
+    "id": 1075740,
+    "title": "バナーオブルイン: 破滅の戦旗",
+    "price": 307,
+    "ja": false
+  },
+  {
+    "id": 1413870,
+    "title": "Shadow Man Remastered",
+    "price": 307,
+    "ja": false
+  },
+  {
+    "id": 1608450,
+    "title": "Hellslave",
+    "price": 307,
+    "ja": false
   },
   {
     "id": 396900,
@@ -2946,10 +3066,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1082180,
-    "title": "TT Isle of Man: Ride on the Edge 2",
+    "id": 658700,
+    "title": "V-Rally 4",
     "price": 309,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1176050,
@@ -3000,6 +3120,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1518810,
+    "title": "Koi Farm",
+    "price": 310,
+    "ja": true
+  },
+  {
     "id": 1578860,
     "title": "亿万恋人 Billionaire Lovers",
     "price": 310,
@@ -3042,10 +3168,28 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4529730,
+    "title": "XX GAME: The Evolution Merge Puzzle",
+    "price": 316,
+    "ja": true
+  },
+  {
     "id": 4164310,
     "title": "这是谐音梗",
     "price": 317,
     "ja": false
+  },
+  {
+    "id": 5044610,
+    "title": "地獄アパート",
+    "price": 317,
+    "ja": true
+  },
+  {
+    "id": 3657180,
+    "title": "Skigill",
+    "price": 319,
+    "ja": true
   },
   {
     "id": 960090,
@@ -3054,8 +3198,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1144440,
-    "title": "UnderParty",
+    "id": 3204250,
+    "title": "遺失物センターの日常",
     "price": 320,
     "ja": true
   },
@@ -3069,6 +3213,12 @@ const STEAM_GAMES = [
     "id": 3926770,
     "title": "ウィッチリング",
     "price": 320,
+    "ja": true
+  },
+  {
+    "id": 3588490,
+    "title": "Bogos Binted?",
+    "price": 321,
     "ja": true
   },
   {
@@ -3088,12 +3238,6 @@ const STEAM_GAMES = [
     "title": "RAILGRADE",
     "price": 328,
     "ja": true
-  },
-  {
-    "id": 1951780,
-    "title": "Jumping Jazz Cats",
-    "price": 330,
-    "ja": false
   },
   {
     "id": 3053390,
@@ -3118,18 +3262,6 @@ const STEAM_GAMES = [
     "title": "One Small Fire At A Time",
     "price": 333,
     "ja": false
-  },
-  {
-    "id": 1557740,
-    "title": "ROUNDS",
-    "price": 335,
-    "ja": true
-  },
-  {
-    "id": 4051900,
-    "title": "Fish to Cats: Catch & Feed",
-    "price": 335,
-    "ja": true
   },
   {
     "id": 4422430,
@@ -3168,26 +3300,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 688420,
-    "title": "Bad North: Jotunn Edition",
-    "price": 340,
-    "ja": true
-  },
-  {
     "id": 809230,
     "title": "Unity of Command II",
     "price": 340,
     "ja": false
   },
   {
-    "id": 1329360,
-    "title": "Lords of Exile",
+    "id": 1122340,
+    "title": "Chef Life: A Restaurant Simulator",
     "price": 340,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1659040,
     "title": "HITMAN World of Assassination",
+    "price": 340,
+    "ja": true
+  },
+  {
+    "id": 2206240,
+    "title": "Footgun: Underground",
     "price": 340,
     "ja": true
   },
@@ -3210,6 +3342,30 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1239320,
+    "title": "Animal Shelter",
+    "price": 345,
+    "ja": true
+  },
+  {
+    "id": 1432910,
+    "title": "Godlike Burger",
+    "price": 345,
+    "ja": false
+  },
+  {
+    "id": 1486630,
+    "title": "Intravenous",
+    "price": 345,
+    "ja": false
+  },
+  {
+    "id": 1546710,
+    "title": "Vernal Edge",
+    "price": 345,
+    "ja": true
+  },
+  {
     "id": 1796220,
     "title": "Laika: Aged Through Blood",
     "price": 345,
@@ -3222,14 +3378,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2529820,
-    "title": "Wedding Witch",
+    "id": 2543510,
+    "title": "GUNTOUCHABLES",
     "price": 348,
     "ja": true
   },
   {
-    "id": 2543510,
-    "title": "GUNTOUCHABLES",
+    "id": 3209480,
+    "title": "Last Report",
+    "price": 348,
+    "ja": true
+  },
+  {
+    "id": 3589820,
+    "title": "Don't Pop The Balloon",
     "price": 348,
     "ja": true
   },
@@ -3237,12 +3399,6 @@ const STEAM_GAMES = [
     "id": 3769130,
     "title": "Keep on Mining!",
     "price": 348,
-    "ja": true
-  },
-  {
-    "id": 259680,
-    "title": "Tales of Maj'Eyal",
-    "price": 349,
     "ja": true
   },
   {
@@ -3284,6 +3440,12 @@ const STEAM_GAMES = [
   {
     "id": 299080,
     "title": "the white chamber",
+    "price": 350,
+    "ja": false
+  },
+  {
+    "id": 349100,
+    "title": "Notrium",
     "price": 350,
     "ja": false
   },
@@ -3336,16 +3498,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 531180,
-    "title": "AIRHEART - Tales of broken Wings",
-    "price": 350,
-    "ja": true
-  },
-  {
     "id": 541570,
     "title": "Sally Face - Episode One",
     "price": 350,
     "ja": true
+  },
+  {
+    "id": 652340,
+    "title": "Flagsplosion",
+    "price": 350,
+    "ja": false
   },
   {
     "id": 657200,
@@ -3384,8 +3546,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1162680,
-    "title": "[Chilla's Art] Stigmatized Property | 事故物件",
+    "id": 1137460,
+    "title": "ALTF4",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 1162070,
+    "title": "クレーのウサギのぬいぐるみ",
     "price": 350,
     "ja": true
   },
@@ -3406,6 +3574,12 @@ const STEAM_GAMES = [
     "title": "Milo and the Magpies",
     "price": 350,
     "ja": true
+  },
+  {
+    "id": 1422650,
+    "title": "Chicken Hill",
+    "price": 350,
+    "ja": false
   },
   {
     "id": 1434880,
@@ -3534,6 +3708,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2181930,
+    "title": "DR LIVESEY ROM AND DEATH EDITION",
+    "price": 350,
+    "ja": true
+  },
+  {
     "id": 2216120,
     "title": "Magicube",
     "price": 350,
@@ -3544,6 +3724,12 @@ const STEAM_GAMES = [
     "title": "Fateweaver: The Alchemist's Quandary",
     "price": 350,
     "ja": false
+  },
+  {
+    "id": 2238750,
+    "title": "LOST EGG 3: The Final",
+    "price": 350,
+    "ja": true
   },
   {
     "id": 2287790,
@@ -3558,8 +3744,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2299150,
+    "title": "Dusk of the Cage",
+    "price": 350,
+    "ja": false
+  },
+  {
     "id": 2334500,
     "title": "Wizard Shrimp",
+    "price": 350,
+    "ja": false
+  },
+  {
+    "id": 2421910,
+    "title": "Ratyrinth",
     "price": 350,
     "ja": false
   },
@@ -3600,6 +3798,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2707110,
+    "title": "Birds Organized Neatly",
+    "price": 350,
+    "ja": true
+  },
+  {
     "id": 2781210,
     "title": "CAT & ONION",
     "price": 350,
@@ -3608,6 +3812,12 @@ const STEAM_GAMES = [
   {
     "id": 2788310,
     "title": "トワサバ / Twilight Survivors",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 2833860,
+    "title": "坤坤ルーレット",
     "price": 350,
     "ja": true
   },
@@ -3638,6 +3848,18 @@ const STEAM_GAMES = [
   {
     "id": 3006240,
     "title": "ポリリリリズム",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3010070,
+    "title": "Man I Just Wanna Go Home",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 3014150,
+    "title": "1/8192",
     "price": 350,
     "ja": true
   },
@@ -3696,12 +3918,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3311740,
-    "title": "The Cabin Factory",
-    "price": 350,
-    "ja": true
-  },
-  {
     "id": 3337220,
     "title": "That Level Again",
     "price": 350,
@@ -3728,12 +3944,6 @@ const STEAM_GAMES = [
   {
     "id": 3372980,
     "title": "Tower Wizard",
-    "price": 350,
-    "ja": true
-  },
-  {
-    "id": 3400040,
-    "title": "心霊物件",
     "price": 350,
     "ja": true
   },
@@ -3822,8 +4032,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3929760,
-    "title": "Incredicer",
+    "id": 4015530,
+    "title": "MyVoiceZoo",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 4161930,
+    "title": "いえのあじ | A taste of home",
+    "price": 350,
+    "ja": true
+  },
+  {
+    "id": 4226350,
+    "title": "夜勤清掃",
     "price": 350,
     "ja": true
   },
@@ -3852,8 +4074,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4578060,
-    "title": "巡怪警備 -The Cursed Security-",
+    "id": 4696490,
+    "title": "光るだけしかない機械",
     "price": 350,
     "ja": true
   },
@@ -3876,24 +4098,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4356780,
-    "title": "Screen Stocks スクリーンストック",
-    "price": 354,
-    "ja": true
-  },
-  {
-    "id": 597180,
-    "title": "Old World オールド・ワールド",
-    "price": 358,
-    "ja": true
-  },
-  {
-    "id": 984800,
-    "title": "Automachef",
-    "price": 358,
-    "ja": true
-  },
-  {
     "id": 430960,
     "title": "ルーシィ ～彼女が望んでいたもの～",
     "price": 360,
@@ -3902,6 +4106,12 @@ const STEAM_GAMES = [
   {
     "id": 774171,
     "title": "Muse Dash",
+    "price": 360,
+    "ja": true
+  },
+  {
+    "id": 1086410,
+    "title": "Golf Around!",
     "price": 360,
     "ja": true
   },
@@ -3915,7 +4125,7 @@ const STEAM_GAMES = [
     "id": 1669500,
     "title": "We Are One",
     "price": 360,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1933190,
@@ -3948,14 +4158,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3510060,
-    "title": "Hellbrella",
+    "id": 2205750,
+    "title": "女拳主義F-ist！一般向版",
     "price": 368,
     "ja": true
   },
   {
-    "id": 5379970,
-    "title": "盤上の王国",
+    "id": 3510060,
+    "title": "Hellbrella",
     "price": 368,
     "ja": true
   },
@@ -3966,26 +4176,32 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 344740,
-    "title": "CRYPTARK",
-    "price": 370,
-    "ja": false
-  },
-  {
     "id": 1996210,
     "title": "桜姫3",
     "price": 371,
     "ja": true
   },
   {
-    "id": 4568910,
-    "title": "FragMiner",
+    "id": 3298460,
+    "title": "Pushing it! Together - Sisyphus Co-op",
     "price": 371,
     "ja": true
   },
   {
-    "id": 1269520,
-    "title": "Let Me Out",
+    "id": 3559840,
+    "title": "桜姫6",
+    "price": 371,
+    "ja": true
+  },
+  {
+    "id": 2886550,
+    "title": "Shop Simulator: Supermarket",
+    "price": 374,
+    "ja": true
+  },
+  {
+    "id": 2603040,
+    "title": "MXGP 24: The Official Game",
     "price": 375,
     "ja": true
   },
@@ -3996,12 +4212,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3376250,
-    "title": "Nine-Ball Roulette",
-    "price": 376,
-    "ja": true
-  },
-  {
     "id": 5349710,
     "title": "恐応研式 恐怖診断",
     "price": 376,
@@ -4010,6 +4220,12 @@ const STEAM_GAMES = [
   {
     "id": 5132020,
     "title": "インターネット4",
+    "price": 378,
+    "ja": true
+  },
+  {
+    "id": 5611850,
+    "title": "新米歯科医シミュレーター",
     "price": 378,
     "ja": true
   },
@@ -4044,6 +4260,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4725780,
+    "title": "死写ZERO -SHISYA ZERO-",
+    "price": 380,
+    "ja": true
+  },
+  {
     "id": 1507720,
     "title": "メルヘンフォーレスト",
     "price": 382,
@@ -4056,38 +4278,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1036240,
-    "title": "Definitely Not Fried Chicken",
-    "price": 385,
-    "ja": true
-  },
-  {
     "id": 1242980,
     "title": "KeyWe",
-    "price": 385,
-    "ja": true
-  },
-  {
-    "id": 1283400,
-    "title": "Steelrising",
-    "price": 385,
-    "ja": true
-  },
-  {
-    "id": 1830630,
-    "title": "Overpass 2",
-    "price": 385,
-    "ja": true
-  },
-  {
-    "id": 2207230,
-    "title": "黒竜の魔導士",
-    "price": 385,
-    "ja": true
-  },
-  {
-    "id": 3159570,
-    "title": "Lynked: 火花の旗",
     "price": 385,
     "ja": true
   },
@@ -4110,14 +4302,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 978190,
-    "title": "Steel Sword Story S",
-    "price": 392,
-    "ja": true
-  },
-  {
-    "id": 1151990,
-    "title": "スルスルスライム / Slip 'n Slime",
+    "id": 705280,
+    "title": "箱庭えくすぷろーらもあ",
     "price": 392,
     "ja": true
   },
@@ -4140,8 +4326,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2793540,
-    "title": "No Love No Money",
+    "id": 897800,
+    "title": "Arcane Golf",
     "price": 395,
     "ja": false
   },
@@ -4194,6 +4380,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4902480,
+    "title": "Rever4",
+    "price": 395,
+    "ja": true
+  },
+  {
     "id": 4918300,
     "title": "『車椅子の男 2』",
     "price": 395,
@@ -4236,14 +4428,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 13520,
-    "title": "Far Cry®",
+    "id": 22600,
+    "title": "Worms Reloaded",
     "price": 396,
     "ja": false
   },
   {
-    "id": 22600,
-    "title": "Worms Reloaded",
+    "id": 24240,
+    "title": "PAYDAY™ The Heist",
     "price": 396,
     "ja": false
   },
@@ -4278,20 +4470,32 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 267530,
-    "title": "The LEGO® Movie - Videogame",
-    "price": 396,
-    "ja": false
-  },
-  {
     "id": 283680,
     "title": "Astebreed: Definitive Edition",
     "price": 396,
     "ja": true
   },
   {
+    "id": 285160,
+    "title": "LEGO® The Hobbit™",
+    "price": 396,
+    "ja": false
+  },
+  {
     "id": 352400,
     "title": "LEGO® Jurassic World",
+    "price": 396,
+    "ja": false
+  },
+  {
+    "id": 493540,
+    "title": "Figment",
+    "price": 396,
+    "ja": true
+  },
+  {
+    "id": 598730,
+    "title": "Shakedown: Hawaii",
     "price": 396,
     "ja": false
   },
@@ -4302,14 +4506,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2133870,
+    "title": "Golfinite",
+    "price": 396,
+    "ja": false
+  },
+  {
     "id": 2518630,
     "title": "None Shall Intrude",
     "price": 396,
     "ja": true
   },
   {
-    "id": 3196850,
-    "title": "Travellin Cats in USA",
+    "id": 4300950,
+    "title": "Around The Core",
     "price": 397,
     "ja": true
   },
@@ -4344,8 +4554,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 813630,
-    "title": "Supraland",
+    "id": 978520,
+    "title": "Legend of Keepers: Welcome to the Dungeons Company",
     "price": 399,
     "ja": true
   },
@@ -4362,8 +4572,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 440650,
-    "title": "Niche - a genetics survival game",
+    "id": 1622350,
+    "title": "偽猫物語",
     "price": 400,
     "ja": true
   },
@@ -4386,8 +4596,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2760790,
+    "title": "農場ローグライク: リバース",
+    "price": 400,
+    "ja": true
+  },
+  {
     "id": 3441280,
     "title": "The Greenening",
+    "price": 400,
+    "ja": true
+  },
+  {
+    "id": 3754530,
+    "title": "PURPLEARC",
     "price": 400,
     "ja": true
   },
@@ -4404,20 +4626,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5547050,
-    "title": "澱 —— 夜番",
-    "price": 400,
+    "id": 783180,
+    "title": "Fairune Collection",
+    "price": 404,
     "ja": true
-  },
-  {
-    "id": 881320,
-    "title": "The LEGO Movie 2 Videogame",
-    "price": 401,
-    "ja": false
   },
   {
     "id": 3946950,
     "title": "Click the Button",
+    "price": 405,
+    "ja": true
+  },
+  {
+    "id": 3962270,
+    "title": "パフューマーアトリエ",
     "price": 405,
     "ja": true
   },
@@ -4436,6 +4658,12 @@ const STEAM_GAMES = [
   {
     "id": 2305900,
     "title": "GUNFIELD",
+    "price": 406,
+    "ja": true
+  },
+  {
+    "id": 2551300,
+    "title": "BROKEN LIFE",
     "price": 406,
     "ja": true
   },
@@ -4470,20 +4698,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 232890,
-    "title": "Stronghold Crusader 2",
-    "price": 410,
-    "ja": false
+    "id": 2870420,
+    "title": "Mech Builder",
+    "price": 409,
+    "ja": true
   },
   {
-    "id": 334940,
-    "title": "Yoku's Island Express",
+    "id": 232890,
+    "title": "Stronghold Crusader 2",
     "price": 410,
     "ja": true
   },
   {
-    "id": 577230,
-    "title": "三國志漢末覇業",
+    "id": 334940,
+    "title": "Yoku's Island Express",
     "price": 410,
     "ja": true
   },
@@ -4522,18 +4750,6 @@ const STEAM_GAMES = [
     "title": "Epiphyllum in Love",
     "price": 410,
     "ja": false
-  },
-  {
-    "id": 1220150,
-    "title": "Blue Fire",
-    "price": 410,
-    "ja": false
-  },
-  {
-    "id": 1289380,
-    "title": "Sheltered 2",
-    "price": 410,
-    "ja": true
   },
   {
     "id": 1338020,
@@ -4644,8 +4860,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 651670,
-    "title": "Star Renegades",
+    "id": 865040,
+    "title": "Super Bit Blaster XL",
     "price": 420,
     "ja": true
   },
@@ -4662,12 +4878,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1343340,
-    "title": "HORROR TALES: The Beggar",
-    "price": 420,
-    "ja": true
-  },
-  {
     "id": 1376960,
     "title": "Dead World",
     "price": 420,
@@ -4680,16 +4890,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1647920,
-    "title": "Valfaris: Mecha Therion",
-    "price": 420,
-    "ja": true
-  },
-  {
     "id": 1956040,
     "title": "Kingdom Eighties",
     "price": 420,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2055910,
@@ -4698,8 +4902,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2171560,
+    "title": "Morbid: The Lords of Ire",
+    "price": 420,
+    "ja": false
+  },
+  {
     "id": 2841060,
     "title": "Pawsome Cats in Kittynawa",
+    "price": 420,
+    "ja": false
+  },
+  {
+    "id": 2999030,
+    "title": "Exploding Kittens® 2",
     "price": 420,
     "ja": false
   },
@@ -4716,14 +4932,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3673060,
+    "title": "鶏肉兄貴",
+    "price": 420,
+    "ja": true
+  },
+  {
     "id": 4244930,
     "title": "Log.in",
     "price": 420,
     "ja": true
   },
   {
-    "id": 5015330,
-    "title": "Death Row",
+    "id": 4546890,
+    "title": "Noblefold: Kingdoms of Chance",
+    "price": 420,
+    "ja": true
+  },
+  {
+    "id": 4750760,
+    "title": "La Agencia del Riel",
     "price": 420,
     "ja": true
   },
@@ -4740,6 +4968,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5303370,
+    "title": "SUSPENCIL",
+    "price": 420,
+    "ja": true
+  },
+  {
+    "id": 5417370,
+    "title": "东方自走棋",
+    "price": 420,
+    "ja": true
+  },
+  {
     "id": 5455340,
     "title": "Punch The Walls",
     "price": 420,
@@ -4752,27 +4992,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4660210,
-    "title": "Poolrooms Museum",
+    "id": 5597470,
+    "title": "サッカークラブ運営をやろう！",
+    "price": 420,
+    "ja": true
+  },
+  {
+    "id": 5523110,
+    "title": "Elya",
     "price": 423,
-    "ja": true
-  },
-  {
-    "id": 5045910,
-    "title": "Statue Gallery: Back in One Piece",
-    "price": 424,
-    "ja": true
-  },
-  {
-    "id": 457680,
-    "title": "OPUS 地球計画",
-    "price": 425,
-    "ja": true
-  },
-  {
-    "id": 742250,
-    "title": "OPUS 魂の架け橋",
-    "price": 425,
     "ja": true
   },
   {
@@ -4784,12 +5012,6 @@ const STEAM_GAMES = [
   {
     "id": 1158940,
     "title": "Blazing Sails",
-    "price": 425,
-    "ja": true
-  },
-  {
-    "id": 1162700,
-    "title": "Midnight Protocol",
     "price": 425,
     "ja": true
   },
@@ -4806,20 +5028,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2162020,
+    "title": "Strayed Lights",
+    "price": 425,
+    "ja": true
+  },
+  {
     "id": 2237970,
     "title": "Outpath",
-    "price": 425,
-    "ja": true
-  },
-  {
-    "id": 2721530,
-    "title": "Afterplace",
-    "price": 425,
-    "ja": true
-  },
-  {
-    "id": 4566690,
-    "title": "180°",
     "price": 425,
     "ja": true
   },
@@ -4836,15 +5052,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5102610,
-    "title": "ピニャータをボコせ！",
-    "price": 429,
+    "id": 4995440,
+    "title": "Draw & Fight",
+    "price": 425,
     "ja": true
   },
   {
-    "id": 2667120,
-    "title": "Ballionaire",
-    "price": 431,
+    "id": 5102610,
+    "title": "ピニャータをボコせ！",
+    "price": 429,
     "ja": true
   },
   {
@@ -4866,12 +5082,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 702670,
-    "title": "Donut County",
-    "price": 437,
-    "ja": false
-  },
-  {
     "id": 1491670,
     "title": "Venba",
     "price": 437,
@@ -4881,13 +5091,7 @@ const STEAM_GAMES = [
     "id": 973760,
     "title": "Thronebreaker: The Witcher Tales",
     "price": 439,
-    "ja": false
-  },
-  {
-    "id": 239820,
-    "title": "Game Dev Tycoon",
-    "price": 440,
-    "ja": false
+    "ja": true
   },
   {
     "id": 433340,
@@ -4896,20 +5100,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2581050,
-    "title": "神椿市協奏中。",
+    "id": 3054610,
+    "title": "アーティファクトシーカー",
     "price": 440,
     "ja": true
   },
   {
     "id": 3070380,
     "title": "スペースウィル",
-    "price": 440,
-    "ja": true
-  },
-  {
-    "id": 3215170,
-    "title": "NEEDY GIRL OVERDOSE タイピング オブ ザ ネット",
     "price": 440,
     "ja": true
   },
@@ -4950,10 +5148,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1088790,
-    "title": "Rebel Inc: Escalation レーベル・インク：エスカレーション",
+    "id": 2477010,
+    "title": "Ticket to Ride®",
     "price": 444,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2506480,
@@ -4998,20 +5196,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5518840,
-    "title": "Little St. Files Mayhem",
-    "price": 448,
-    "ja": true
-  },
-  {
     "id": 4992770,
     "title": "Infinite Loop: Incremental",
     "price": 449,
     "ja": true
   },
   {
-    "id": 2666510,
-    "title": "Rusty's Retirement",
+    "id": 922050,
+    "title": "DOOMBLADE",
+    "price": 450,
+    "ja": false
+  },
+  {
+    "id": 1681430,
+    "title": "RoboCop: Rogue City",
     "price": 450,
     "ja": true
   },
@@ -5082,12 +5280,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3767740,
-    "title": "Outhold",
-    "price": 454,
-    "ja": true
-  },
-  {
     "id": 2683150,
     "title": "Ale & Tale Tavern",
     "price": 455,
@@ -5106,14 +5298,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 427680,
-    "title": "ツヴァイ！！",
+    "id": 312560,
+    "title": "Xanadu Next",
     "price": 456,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1768280,
-    "title": "Ozymandias: Bronze Age Empire Sim",
+    "id": 427680,
+    "title": "ツヴァイ！！",
     "price": 456,
     "ja": true
   },
@@ -5122,6 +5314,12 @@ const STEAM_GAMES = [
     "title": "Mushroom Nook",
     "price": 458,
     "ja": true
+  },
+  {
+    "id": 12360,
+    "title": "FlatOut: Ultimate Carnage Collector's Edition",
+    "price": 460,
+    "ja": false
   },
   {
     "id": 57300,
@@ -5136,22 +5334,16 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 359510,
-    "title": "Tangle Tower",
+    "id": 386260,
+    "title": "Microcosmum: survival of cells",
     "price": 460,
     "ja": true
   },
   {
-    "id": 517710,
-    "title": "Redout: Enhanced Edition",
+    "id": 678900,
+    "title": "Farmer's Dynasty - Final Harvest Edition",
     "price": 460,
     "ja": true
-  },
-  {
-    "id": 633460,
-    "title": "Tannenberg",
-    "price": 460,
-    "ja": false
   },
   {
     "id": 701160,
@@ -5172,6 +5364,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1330560,
+    "title": "Hairdresser Simulator",
+    "price": 460,
+    "ja": true
+  },
+  {
     "id": 1581800,
     "title": "Slow living with Princess",
     "price": 460,
@@ -5187,19 +5385,13 @@ const STEAM_GAMES = [
     "id": 1815230,
     "title": "Summum Aeterna",
     "price": 460,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1823710,
     "title": "ゆけむり温泉郷",
     "price": 460,
     "ja": true
-  },
-  {
-    "id": 1831700,
-    "title": "Tin Hearts",
-    "price": 460,
-    "ja": false
   },
   {
     "id": 1865960,
@@ -5211,7 +5403,7 @@ const STEAM_GAMES = [
     "id": 1891620,
     "title": "Lempo",
     "price": 460,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1918040,
@@ -5222,12 +5414,6 @@ const STEAM_GAMES = [
   {
     "id": 1918540,
     "title": "こだわりラーメン館",
-    "price": 460,
-    "ja": true
-  },
-  {
-    "id": 1948280,
-    "title": "Stacklands",
     "price": 460,
     "ja": true
   },
@@ -5244,22 +5430,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2315400,
-    "title": "Knights in Tight Spaces",
+    "id": 2229350,
+    "title": "Someday You'll Return: Director's Cut",
     "price": 460,
     "ja": true
   },
   {
-    "id": 2917350,
-    "title": "Spin Hero",
+    "id": 3957050,
+    "title": "Ballatory",
     "price": 460,
     "ja": true
-  },
-  {
-    "id": 4384880,
-    "title": "Horse Riding Classic",
-    "price": 460,
-    "ja": false
   },
   {
     "id": 428660,
@@ -5272,12 +5452,6 @@ const STEAM_GAMES = [
     "title": "MXGP 2021 - The Official Motocross Videogame",
     "price": 462,
     "ja": false
-  },
-  {
-    "id": 2262240,
-    "title": "ロジカル真王",
-    "price": 462,
-    "ja": true
   },
   {
     "id": 3745250,
@@ -5298,6 +5472,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 3029570,
+    "title": "戦車兄弟",
+    "price": 464,
+    "ja": true
+  },
+  {
     "id": 3872000,
     "title": "Deadline Escape",
     "price": 464,
@@ -5314,6 +5494,12 @@ const STEAM_GAMES = [
     "title": "Dino Run DX",
     "price": 469,
     "ja": false
+  },
+  {
+    "id": 1351210,
+    "title": "Gord",
+    "price": 469,
+    "ja": true
   },
   {
     "id": 272040,
@@ -5370,6 +5556,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1232130,
+    "title": "BEAR, VODKA, STALINGRAD!🐻",
+    "price": 470,
+    "ja": true
+  },
+  {
     "id": 1377360,
     "title": "Vampires' Melody",
     "price": 470,
@@ -5378,6 +5570,12 @@ const STEAM_GAMES = [
   {
     "id": 1382730,
     "title": "Midnight Scenes: The Goodbye Note",
+    "price": 470,
+    "ja": true
+  },
+  {
+    "id": 1722020,
+    "title": "古銭プッシャーフレンズ",
     "price": 470,
     "ja": true
   },
@@ -5428,6 +5626,12 @@ const STEAM_GAMES = [
     "title": "Hidden Cats in Rome",
     "price": 470,
     "ja": false
+  },
+  {
+    "id": 2591520,
+    "title": "Drunken way to Home",
+    "price": 470,
+    "ja": true
   },
   {
     "id": 2638180,
@@ -5532,6 +5736,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3376250,
+    "title": "Nine-Ball Roulette",
+    "price": 470,
+    "ja": true
+  },
+  {
     "id": 3376290,
     "title": "海蓝星之梦",
     "price": 470,
@@ -5616,18 +5826,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4083190,
-    "title": "トルービズの秘薬師",
-    "price": 470,
-    "ja": true
-  },
-  {
-    "id": 4084120,
-    "title": "CODEX MORTIS",
-    "price": 470,
-    "ja": true
-  },
-  {
     "id": 4124880,
     "title": "Hidden Cats in Christmas",
     "price": 470,
@@ -5636,6 +5834,18 @@ const STEAM_GAMES = [
   {
     "id": 4327530,
     "title": "ギルド探求団へようこそ！",
+    "price": 470,
+    "ja": true
+  },
+  {
+    "id": 4485850,
+    "title": "古銭プッシャー外伝",
+    "price": 470,
+    "ja": true
+  },
+  {
+    "id": 4575860,
+    "title": "Musical Slime",
     "price": 470,
     "ja": true
   },
@@ -5682,12 +5892,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 582980,
-    "title": "式神の城",
-    "price": 480,
-    "ja": true
-  },
-  {
     "id": 1222060,
     "title": "千里の棋譜 ～現代将棋ミステリー～",
     "price": 480,
@@ -5700,32 +5904,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1965390,
-    "title": "オンライン線香花火",
-    "price": 480,
-    "ja": true
-  },
-  {
-    "id": 2015240,
-    "title": "Dwarven Realms",
-    "price": 480,
-    "ja": true
-  },
-  {
-    "id": 2273850,
-    "title": "Beacon Patrol",
-    "price": 480,
-    "ja": true
-  },
-  {
     "id": 2330960,
     "title": "SMOKY WHITE",
     "price": 480,
     "ja": true
   },
   {
-    "id": 2591410,
-    "title": "Moose Miners",
+    "id": 2331070,
+    "title": "Vasilisa and Baba Yaga",
     "price": 480,
     "ja": true
   },
@@ -5790,28 +5976,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1582410,
-    "title": "Manafinder",
-    "price": 482,
-    "ja": true
-  },
-  {
     "id": 4074010,
     "title": "Dig, Dig, Die",
     "price": 484,
     "ja": true
   },
   {
-    "id": 5144560,
-    "title": "Yukinite Depths",
-    "price": 487,
-    "ja": true
-  },
-  {
-    "id": 3907940,
-    "title": "MMO98",
-    "price": 489,
-    "ja": true
+    "id": 826940,
+    "title": "Maid of Sker",
+    "price": 488,
+    "ja": false
   },
   {
     "id": 400170,
@@ -5830,18 +6004,6 @@ const STEAM_GAMES = [
     "title": "Kukoro: Stream chat games",
     "price": 490,
     "ja": false
-  },
-  {
-    "id": 1681430,
-    "title": "RoboCop: Rogue City",
-    "price": 490,
-    "ja": true
-  },
-  {
-    "id": 1790340,
-    "title": "みんなで空気読み。オンライン",
-    "price": 490,
-    "ja": true
   },
   {
     "id": 1851280,
@@ -5874,12 +6036,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2988300,
-    "title": "Bugtopia ムシのハビタット",
-    "price": 490,
-    "ja": true
-  },
-  {
     "id": 3345950,
     "title": "Capote",
     "price": 490,
@@ -5906,6 +6062,12 @@ const STEAM_GAMES = [
   {
     "id": 4753960,
     "title": "キャプテン・ホイスカーズ：成長の海獣",
+    "price": 490,
+    "ja": true
+  },
+  {
+    "id": 5047730,
+    "title": "パソコン電気女ちゃんチェッカー",
     "price": 490,
     "ja": true
   },
@@ -5958,10 +6120,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5329820,
-    "title": "南国荘園の物語：お片づけ隊",
-    "price": 494,
+    "id": 5029630,
+    "title": "今日も冒険者ギルドは平和です。",
+    "price": 493,
     "ja": true
+  },
+  {
+    "id": 207350,
+    "title": "Ys Origin",
+    "price": 495,
+    "ja": false
   },
   {
     "id": 312540,
@@ -5988,14 +6156,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 683900,
+    "title": "RollerCoaster Tycoon® Classic",
+    "price": 495,
+    "ja": false
+  },
+  {
     "id": 1043260,
     "title": "Gladiator Guild Manager",
     "price": 495,
     "ja": true
   },
   {
-    "id": 2319790,
-    "title": "Captain Wayne - Vacation Desperation",
+    "id": 1519090,
+    "title": "Welcome to ParadiZe",
     "price": 495,
     "ja": true
   },
@@ -6003,6 +6177,12 @@ const STEAM_GAMES = [
     "id": 3048760,
     "title": "Slay the Alice",
     "price": 495,
+    "ja": true
+  },
+  {
+    "id": 580200,
+    "title": "Yonder: The Cloud Catcher Chronicles",
+    "price": 496,
     "ja": true
   },
   {
@@ -6060,8 +6240,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5417420,
-    "title": "やさ死くシて",
+    "id": 4216180,
+    "title": "禁断転生",
     "price": 497,
     "ja": true
   },
@@ -6174,12 +6354,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1034910,
-    "title": "Blaster Master Zero 2",
-    "price": 498,
-    "ja": true
-  },
-  {
     "id": 205610,
     "title": "Port Royale 3",
     "price": 499,
@@ -6204,26 +6378,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2398170,
-    "title": "BORE BLASTERS",
-    "price": 499,
-    "ja": true
-  },
-  {
     "id": 2693930,
     "title": "サイコロ勇者と魔王の城",
     "price": 499,
     "ja": true
   },
   {
-    "id": 3645890,
-    "title": "GONE Fishing",
+    "id": 3570070,
+    "title": "パドルパドルパドる",
     "price": 499,
     "ja": true
   },
   {
-    "id": 3863090,
-    "title": "血の百合：殺人鬼は百合に挟まるな",
+    "id": 3645890,
+    "title": "GONE Fishing",
     "price": 499,
     "ja": true
   },
@@ -6246,14 +6414,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 557600,
-    "title": "Gorogoa",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 638230,
-    "title": "Journey",
+    "id": 945360,
+    "title": "Among Us",
     "price": 500,
     "ja": true
   },
@@ -6266,12 +6428,6 @@ const STEAM_GAMES = [
   {
     "id": 1217830,
     "title": "Khimera: Puzzle Island",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 1475300,
-    "title": "Barbarian",
     "price": 500,
     "ja": true
   },
@@ -6302,18 +6458,6 @@ const STEAM_GAMES = [
   {
     "id": 2088670,
     "title": "Puzzline -パズライン-",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 2113850,
-    "title": "Spirit City: Lofi Sessions",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 2138100,
-    "title": "ギシンアンキ ～二人用人狼～",
     "price": 500,
     "ja": true
   },
@@ -6366,6 +6510,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3642370,
+    "title": "桃香（を）ワッショイ",
+    "price": 500,
+    "ja": true
+  },
+  {
     "id": 3774440,
     "title": "帝国幻想乡~TOHOTOPIA",
     "price": 500,
@@ -6374,12 +6524,6 @@ const STEAM_GAMES = [
   {
     "id": 3946740,
     "title": "Syrup and the Ultimate Sweet",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 4064810,
-    "title": "ウッドマン",
     "price": 500,
     "ja": true
   },
@@ -6426,14 +6570,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4575390,
-    "title": "ワンワンバトル",
-    "price": 500,
-    "ja": true
-  },
-  {
-    "id": 4811080,
-    "title": "No Visitors Allowed",
+    "id": 4484100,
+    "title": "とららの麻雀教室",
     "price": 500,
     "ja": true
   },
@@ -6477,25 +6615,13 @@ const STEAM_GAMES = [
     "id": 858820,
     "title": "トライブス オブ ミッドガルド",
     "price": 512,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1424330,
     "title": "Wobbledogs",
     "price": 512,
     "ja": true
-  },
-  {
-    "id": 590380,
-    "title": "Into the Breach",
-    "price": 516,
-    "ja": true
-  },
-  {
-    "id": 12200,
-    "title": "Bully: Scholarship Edition",
-    "price": 518,
-    "ja": false
   },
   {
     "id": 584640,
@@ -6534,6 +6660,18 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1509960,
+    "title": "PICO PARK",
+    "price": 520,
+    "ja": false
+  },
+  {
+    "id": 1560060,
+    "title": "封神外传",
+    "price": 520,
+    "ja": false
+  },
+  {
     "id": 1935660,
     "title": "Chop Goblins",
     "price": 520,
@@ -6546,15 +6684,45 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2060480,
+    "title": "PomoFarm",
+    "price": 520,
+    "ja": false
+  },
+  {
+    "id": 3198540,
+    "title": "Dungeon Antiqua",
+    "price": 520,
+    "ja": true
+  },
+  {
+    "id": 4286550,
+    "title": "Keep on Mining! - Worlds",
+    "price": 520,
+    "ja": true
+  },
+  {
     "id": 5544560,
     "title": "Midnight Yakiniku | 深夜焼肉",
     "price": 522,
     "ja": true
   },
   {
+    "id": 4149040,
+    "title": "掘りまくれ！ギガドリル会社",
+    "price": 524,
+    "ja": true
+  },
+  {
     "id": 1104380,
     "title": "The Room VR: A Dark Matter",
     "price": 525,
+    "ja": true
+  },
+  {
+    "id": 470220,
+    "title": "UNO",
+    "price": 528,
     "ja": true
   },
   {
@@ -6600,12 +6768,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4835870,
-    "title": "Table Of Truth",
-    "price": 540,
-    "ja": true
-  },
-  {
     "id": 5207980,
     "title": "OUTLIER",
     "price": 545,
@@ -6618,10 +6780,28 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 527430,
+    "title": "Warhammer 40,000: Inquisitor - Martyr",
+    "price": 550,
+    "ja": true
+  },
+  {
+    "id": 674940,
+    "title": "Stick Fight: The Game",
+    "price": 550,
+    "ja": false
+  },
+  {
     "id": 1599880,
     "title": "Cats in Time",
     "price": 550,
     "ja": false
+  },
+  {
+    "id": 2377970,
+    "title": "Travellin Cats Around the World",
+    "price": 550,
+    "ja": true
   },
   {
     "id": 2644610,
@@ -6657,7 +6837,7 @@ const STEAM_GAMES = [
     "id": 3399960,
     "title": "Fish to Dish: Idle Sushi",
     "price": 560,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4197610,
@@ -6666,33 +6846,21 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4279120,
-    "title": "Budgie's Bug Shop",
-    "price": 560,
-    "ja": false
-  },
-  {
     "id": 4634560,
     "title": "絨毯を洗うゲーム",
     "price": 560,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5219900,
     "title": "デスクトップ特異点",
     "price": 560,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2218750,
     "title": "Halls of Torment",
     "price": 561,
-    "ja": false
-  },
-  {
-    "id": 4703230,
-    "title": "While 1",
-    "price": 564,
     "ja": true
   },
   {
@@ -6708,15 +6876,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2881650,
-    "title": "Content Warning",
-    "price": 570,
-    "ja": true
-  },
-  {
     "id": 4412320,
     "title": "Dumb Ways to Build",
     "price": 571,
+    "ja": false
+  },
+  {
+    "id": 1321440,
+    "title": "Cassette Beasts カセット ビースト",
+    "price": 574,
     "ja": true
   },
   {
@@ -6744,10 +6912,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1599600,
-    "title": "プレートアップ！",
+    "id": 1509510,
+    "title": "Settlement Survival",
     "price": 575,
-    "ja": false
+    "ja": true
   },
   {
     "id": 70300,
@@ -6915,13 +7083,19 @@ const STEAM_GAMES = [
     "id": 1942280,
     "title": "Brotato",
     "price": 580,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1944570,
     "title": "Boneraiser Minions",
     "price": 580,
     "ja": false
+  },
+  {
+    "id": 2154230,
+    "title": "AIアートインポスター",
+    "price": 580,
+    "ja": true
   },
   {
     "id": 2182400,
@@ -7053,12 +7227,6 @@ const STEAM_GAMES = [
     "id": 5142810,
     "title": "えかきうた大合戦",
     "price": 580,
-    "ja": false
-  },
-  {
-    "id": 5472200,
-    "title": "Bee Shrimp Aquarium",
-    "price": 580,
     "ja": true
   },
   {
@@ -7071,17 +7239,11 @@ const STEAM_GAMES = [
     "id": 431240,
     "title": "Golf With Your Friends",
     "price": 589,
-    "ja": false
+    "ja": true
   },
   {
     "id": 460920,
     "title": "Steep™",
-    "price": 594,
-    "ja": true
-  },
-  {
-    "id": 3821860,
-    "title": "STRANGER SAGA -流れ者バッチとイスキエルドの野望-",
     "price": 594,
     "ja": true
   },
@@ -7092,22 +7254,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4982840,
-    "title": "タイディ・ウィザード：お皿はあるべき場所へ",
-    "price": 595,
-    "ja": true
-  },
-  {
     "id": 5062970,
     "title": "インクリメンタル・パチンコヘブン",
     "price": 595,
-    "ja": true
-  },
-  {
-    "id": 1336490,
-    "title": "Against the Storm アゲインスト・ザ・ストーム",
-    "price": 596,
-    "ja": true
+    "ja": false
   },
   {
     "id": 578330,
@@ -7134,12 +7284,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1522870,
-    "title": "Supraland Six Inches Under",
-    "price": 599,
-    "ja": false
-  },
-  {
     "id": 4753760,
     "title": "君の姉",
     "price": 599,
@@ -7156,12 +7300,6 @@ const STEAM_GAMES = [
     "title": "島の民: 新たな海岸線",
     "price": 600,
     "ja": false
-  },
-  {
-    "id": 2521630,
-    "title": "Mini Settlers",
-    "price": 600,
-    "ja": true
   },
   {
     "id": 2698780,
@@ -7203,7 +7341,7 @@ const STEAM_GAMES = [
     "id": 5040220,
     "title": "HoloCozy",
     "price": 600,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1390350,
@@ -7218,22 +7356,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 543460,
-    "title": "Dead Rising 4",
-    "price": 609,
-    "ja": true
-  },
-  {
-    "id": 2854740,
-    "title": "Nunholy",
-    "price": 616,
-    "ja": true
-  },
-  {
     "id": 4174310,
     "title": "地獄でいらっしゃいませ～",
     "price": 617,
     "ja": false
+  },
+  {
+    "id": 790740,
+    "title": "チックタック：二人のための物語（Tick Tock: A Tale for Two)",
+    "price": 620,
+    "ja": true
   },
   {
     "id": 965820,
@@ -7245,7 +7377,7 @@ const STEAM_GAMES = [
     "id": 977950,
     "title": "A Dance of Fire and Ice",
     "price": 620,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1545450,
@@ -7275,13 +7407,13 @@ const STEAM_GAMES = [
     "id": 4294490,
     "title": "KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000",
     "price": 633,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4833220,
     "title": "ダンジョン金策隊",
     "price": 633,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5450560,
@@ -7293,13 +7425,13 @@ const STEAM_GAMES = [
     "id": 2400160,
     "title": "Glyphica: Typing Survival",
     "price": 637,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 1089980,
-    "title": "The Henry Stickmin Collection",
+    "id": 5002300,
+    "title": "僕と両想いのオタク女子",
     "price": 640,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2514960,
@@ -7344,10 +7476,16 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 4775410,
+    "title": "Jeffrey Eggstein",
+    "price": 655,
+    "ja": false
+  },
+  {
     "id": 4800590,
     "title": "Supermarket Chaos",
     "price": 655,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5020310,
@@ -7356,46 +7494,34 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 5130480,
+    "title": "カピバラを整理しよう！",
+    "price": 655,
+    "ja": true
+  },
+  {
     "id": 2950340,
     "title": "LEGO® Harry Potter™ Collection",
     "price": 657,
     "ja": true
   },
   {
-    "id": 2943180,
-    "title": "Virtual Cottage 2",
-    "price": 660,
-    "ja": true
-  },
-  {
-    "id": 3168600,
-    "title": "Among Us 3D",
-    "price": 660,
-    "ja": true
-  },
-  {
     "id": 3405340,
     "title": "Megabonk",
     "price": 660,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4244510,
     "title": "Pratfall",
     "price": 660,
-    "ja": false
-  },
-  {
-    "id": 501300,
-    "title": "What Remains of Edith Finch",
-    "price": 662,
     "ja": true
   },
   {
     "id": 1963370,
     "title": "No One Survived",
     "price": 665,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3108510,
@@ -7404,10 +7530,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1557740,
+    "title": "ROUNDS",
+    "price": 670,
+    "ja": false
+  },
+  {
     "id": 870780,
     "title": "Control Ultimate Edition",
     "price": 675,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2904000,
@@ -7434,10 +7566,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 576770,
-    "title": "Low Magic Age",
+    "id": 282140,
+    "title": "SOMA",
     "price": 680,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1517970,
@@ -7452,20 +7584,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2854440,
+    "title": "絶対ロケット防衛主義",
+    "price": 687,
+    "ja": true
+  },
+  {
     "id": 5191120,
     "title": "PERI.CO",
     "price": 689,
-    "ja": true
+    "ja": false
   },
   {
     "id": 726840,
     "title": "ゲームスタジオタイクーン (City Game Studio)",
-    "price": 690,
-    "ja": true
-  },
-  {
-    "id": 1218210,
-    "title": "Coromon",
     "price": 690,
     "ja": true
   },
@@ -7476,14 +7608,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2020710,
-    "title": "Havendock",
-    "price": 690,
-    "ja": true
-  },
-  {
-    "id": 3530820,
-    "title": "Puzzling Places - 3D Jigsaw Sim",
+    "id": 1574820,
+    "title": "Until Then",
     "price": 690,
     "ja": true
   },
@@ -7554,6 +7680,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3767740,
+    "title": "Outhold",
+    "price": 699,
+    "ja": true
+  },
+  {
     "id": 5531790,
     "title": "Desert Cleaner",
     "price": 699,
@@ -7620,10 +7752,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1515210,
+    "title": "The Past Within",
+    "price": 700,
+    "ja": true
+  },
+  {
     "id": 1591290,
     "title": "Tree Simulator 2022",
     "price": 700,
     "ja": false
+  },
+  {
+    "id": 1843090,
+    "title": "[Chilla's Art] The Closing Shift | 閉店事件",
+    "price": 700,
+    "ja": true
   },
   {
     "id": 2291760,
@@ -7650,12 +7794,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2922410,
-    "title": "Achilles: Survivor",
-    "price": 700,
-    "ja": true
-  },
-  {
     "id": 3259470,
     "title": "Papa's Pizzeria Deluxe",
     "price": 700,
@@ -7672,12 +7810,6 @@ const STEAM_GAMES = [
     "title": "Jacksmith: Weapons and Warriors",
     "price": 700,
     "ja": false
-  },
-  {
-    "id": 3726250,
-    "title": "ミッドナイトカフェ",
-    "price": 700,
-    "ja": true
   },
   {
     "id": 3981100,
@@ -7698,10 +7830,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4279120,
+    "title": "Budgie's Bug Shop",
+    "price": 700,
+    "ja": false
+  },
+  {
     "id": 3948120,
     "title": "Scritchy Scratchy",
     "price": 704,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1567440,
@@ -7712,6 +7850,12 @@ const STEAM_GAMES = [
   {
     "id": 5181520,
     "title": "Mycelarium",
+    "price": 705,
+    "ja": true
+  },
+  {
+    "id": 5418640,
+    "title": "Chopstick Together",
     "price": 705,
     "ja": true
   },
@@ -7731,13 +7875,19 @@ const STEAM_GAMES = [
     "id": 1801110,
     "title": "違う冬のぼくら(BOKURA)",
     "price": 710,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5123310,
     "title": "Trash to Trees: Tidy up the forest!",
     "price": 711,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 4108000,
+    "title": "Machine Party",
+    "price": 712,
+    "ja": true
   },
   {
     "id": 5152560,
@@ -7758,12 +7908,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1360000,
-    "title": "The Infected",
-    "price": 720,
-    "ja": true
-  },
-  {
     "id": 2331280,
     "title": "大鍛冶師",
     "price": 720,
@@ -7776,8 +7920,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3324650,
-    "title": "Judenki Kashite",
+    "id": 3406850,
+    "title": "デバッグヒーロー (Debugging Hero)",
     "price": 720,
     "ja": true
   },
@@ -7791,13 +7935,13 @@ const STEAM_GAMES = [
     "id": 3844970,
     "title": "どろぼうノーム",
     "price": 720,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5557210,
     "title": "Mandatory Overtime | 強制残業",
     "price": 720,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4421010,
@@ -7818,12 +7962,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 521710,
-    "title": "三國志III",
-    "price": 740,
-    "ja": true
-  },
-  {
     "id": 521730,
     "title": "三國志IV with パワーアップキット",
     "price": 740,
@@ -7833,19 +7971,13 @@ const STEAM_GAMES = [
     "id": 521750,
     "title": "三國志V with パワーアップキット",
     "price": 740,
-    "ja": false
-  },
-  {
-    "id": 628020,
-    "title": "三國志VI with パワーアップキット",
-    "price": 740,
     "ja": true
   },
   {
     "id": 628030,
     "title": "三國志VII with パワーアップキット",
     "price": 740,
-    "ja": false
+    "ja": true
   },
   {
     "id": 628040,
@@ -7878,20 +8010,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 508440,
-    "title": "Totally Accurate Battle Simulator",
-    "price": 748,
-    "ja": true
-  },
-  {
     "id": 1094820,
     "title": "徒花異譚",
     "price": 748,
     "ja": false
   },
   {
+    "id": 503940,
+    "title": "Railway Empire",
+    "price": 749,
+    "ja": true
+  },
+  {
     "id": 2663530,
     "title": "POOLS",
+    "price": 750,
+    "ja": true
+  },
+  {
+    "id": 2666510,
+    "title": "Rusty's Retirement",
     "price": 750,
     "ja": true
   },
@@ -7926,12 +8064,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2051120,
-    "title": "HOT WHEELS UNLEASHED™ 2 - Turbocharged",
-    "price": 775,
-    "ja": true
-  },
-  {
     "id": 582010,
     "title": "モンスターハンター：ワールド",
     "price": 777,
@@ -7956,16 +8088,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3237920,
-    "title": "Mech Havoc",
-    "price": 780,
-    "ja": false
-  },
-  {
     "id": 3808690,
     "title": "Pathogenic",
     "price": 780,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5069990,
@@ -7977,7 +8103,7 @@ const STEAM_GAMES = [
     "id": 5460910,
     "title": "Mayday Airways",
     "price": 783,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3601810,
@@ -7988,6 +8114,12 @@ const STEAM_GAMES = [
   {
     "id": 4350100,
     "title": "Orbrix",
+    "price": 788,
+    "ja": true
+  },
+  {
+    "id": 4580330,
+    "title": "Spy Carnival",
     "price": 788,
     "ja": true
   },
@@ -8019,13 +8151,13 @@ const STEAM_GAMES = [
     "id": 2608350,
     "title": "救国のスネジンカ:Sentinel Girls2",
     "price": 790,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3396010,
     "title": "Black Friday Janitor: Clean the Whole Mall",
     "price": 790,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3764940,
@@ -8064,12 +8196,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4992070,
-    "title": "Sort Them Ducks",
-    "price": 790,
-    "ja": true
-  },
-  {
     "id": 5027520,
     "title": "Megastore: Tidy Up Together",
     "price": 790,
@@ -8094,6 +8220,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5313470,
+    "title": "Figure Me Out",
+    "price": 790,
+    "ja": true
+  },
+  {
     "id": 5335850,
     "title": "Idle Abyss Princesses",
     "price": 790,
@@ -8102,6 +8234,12 @@ const STEAM_GAMES = [
   {
     "id": 365590,
     "title": "Tom Clancy’s The Division™",
+    "price": 792,
+    "ja": true
+  },
+  {
+    "id": 1772830,
+    "title": "ラスティッド・モス",
     "price": 792,
     "ja": true
   },
@@ -8121,11 +8259,11 @@ const STEAM_GAMES = [
     "id": 530940,
     "title": "BIOHAZARD 7 resident evil グロテスクVer.",
     "price": 796,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1545560,
-    "title": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い",
+    "id": 761600,
+    "title": "鬼武者",
     "price": 796,
     "ja": true
   },
@@ -8178,6 +8316,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1983970,
+    "title": "アフォガート",
+    "price": 798,
+    "ja": true
+  },
+  {
     "id": 4304900,
     "title": "超大発掘",
     "price": 799,
@@ -8220,6 +8364,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1768650,
+    "title": "Path of the Abyss",
+    "price": 800,
+    "ja": true
+  },
+  {
     "id": 1865060,
     "title": "14種類のマインスイーパーバリエーション",
     "price": 800,
@@ -8247,7 +8397,7 @@ const STEAM_GAMES = [
     "id": 2186320,
     "title": "Ages of Conflict: World War Simulator",
     "price": 800,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2676840,
@@ -8304,12 +8454,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1135230,
-    "title": "Ember Knights",
-    "price": 805,
-    "ja": true
-  },
-  {
     "id": 1488200,
     "title": "Symphony of War: The Nephilim Saga",
     "price": 805,
@@ -8326,6 +8470,12 @@ const STEAM_GAMES = [
     "title": "The Last Clockwinder",
     "price": 809,
     "ja": false
+  },
+  {
+    "id": 4059620,
+    "title": "ピクセルヒーロースクランブル プラス",
+    "price": 810,
+    "ja": true
   },
   {
     "id": 2794590,
@@ -8364,6 +8514,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1306750,
+    "title": "黑色花与红山羊 / Black Datura & Red Goat",
+    "price": 820,
+    "ja": false
+  },
+  {
     "id": 1740930,
     "title": "JellyCar Worlds",
     "price": 820,
@@ -8379,11 +8535,11 @@ const STEAM_GAMES = [
     "id": 1150640,
     "title": "遊戯王デュエルモンスターズ レガシー・オブ・ザ・デュエリスト：リンク・エボリューション",
     "price": 825,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1105670,
-    "title": "The Last Spell",
+    "id": 687800,
+    "title": "Heads Will Roll: Reforged",
     "price": 840,
     "ja": true
   },
@@ -8412,12 +8568,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2602230,
-    "title": "MotionRec",
-    "price": 840,
-    "ja": true
-  },
-  {
     "id": 3111080,
     "title": "Secret Agent Wizard Boy",
     "price": 840,
@@ -8433,13 +8583,13 @@ const STEAM_GAMES = [
     "id": 3357960,
     "title": "KuloNiku: Bowl Up!",
     "price": 840,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3744430,
     "title": "トゥギャザー ：ムーンエスケープ",
     "price": 840,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3834090,
@@ -8466,38 +8616,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 453090,
-    "title": "Parkitect",
-    "price": 850,
-    "ja": true
-  },
-  {
-    "id": 919370,
-    "title": "Overdungeon | オーバーダンジョン",
-    "price": 850,
-    "ja": true
-  },
-  {
     "id": 1049280,
     "title": "Pilgrims (ピルグリム)",
     "price": 850,
     "ja": false
   },
   {
-    "id": 2084000,
-    "title": "将軍 対決",
-    "price": 850,
-    "ja": true
-  },
-  {
     "id": 2321470,
     "title": "Deep Rock Galactic: Survivor",
-    "price": 850,
-    "ja": true
-  },
-  {
-    "id": 3585800,
-    "title": "Keep Digging / キープディギング",
     "price": 850,
     "ja": true
   },
@@ -8508,20 +8634,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2488340,
-    "title": "創造タウンズ島",
-    "price": 855,
-    "ja": true
-  },
-  {
     "id": 924970,
     "title": "Back 4 Blood",
     "price": 858,
     "ja": true
   },
   {
-    "id": 5617520,
-    "title": "REAL GO 囲碁",
+    "id": 5588570,
+    "title": "My Cat Cafe Simulator",
     "price": 862,
     "ja": true
   },
@@ -8538,38 +8658,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1097200,
-    "title": "Twelve Minutes",
-    "price": 870,
-    "ja": true
-  },
-  {
     "id": 1701560,
     "title": "ルインズメイガス",
     "price": 872,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2114740,
     "title": "ブラスフェマス 2",
     "price": 874,
-    "ja": true
-  },
-  {
-    "id": 1122720,
-    "title": "Sayonara Wild Hearts",
-    "price": 875,
     "ja": false
   },
   {
     "id": 990080,
     "title": "ホグワーツ・レガシー",
-    "price": 877,
-    "ja": true
-  },
-  {
-    "id": 2772990,
-    "title": "Ghost Janitors",
     "price": 877,
     "ja": true
   },
@@ -8583,17 +8685,35 @@ const STEAM_GAMES = [
     "id": 1577120,
     "title": "クアリー～悪夢のサマーキャンプ",
     "price": 880,
+    "ja": false
+  },
+  {
+    "id": 1582510,
+    "title": "Mercenaries Blaze",
+    "price": 880,
     "ja": true
   },
   {
     "id": 1789030,
     "title": "電気街の喫茶店",
     "price": 880,
+    "ja": false
+  },
+  {
+    "id": 2943180,
+    "title": "Virtual Cottage 2",
+    "price": 880,
     "ja": true
   },
   {
     "id": 3023190,
     "title": "みんなで推理",
+    "price": 880,
+    "ja": false
+  },
+  {
+    "id": 3386650,
+    "title": "みんなでウミガメのスープ",
     "price": 880,
     "ja": true
   },
@@ -8610,16 +8730,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4611990,
-    "title": "日本事故物件監視協会3 -Japan Stigmatized Property-",
+    "id": 4315040,
+    "title": "小さな領地の繫盛記",
     "price": 880,
     "ja": true
   },
   {
-    "id": 4922070,
-    "title": "查无此人",
-    "price": 882,
-    "ja": false
+    "id": 4553880,
+    "title": "ミリオンキューブ",
+    "price": 880,
+    "ja": true
+  },
+  {
+    "id": 4611990,
+    "title": "日本事故物件監視協会3 -Japan Stigmatized Property-",
+    "price": 880,
+    "ja": true
   },
   {
     "id": 5057800,
@@ -8631,18 +8757,6 @@ const STEAM_GAMES = [
     "id": 1970220,
     "title": "Walk Hero",
     "price": 892,
-    "ja": false
-  },
-  {
-    "id": 365360,
-    "title": "Battle Brothers",
-    "price": 894,
-    "ja": false
-  },
-  {
-    "id": 1422440,
-    "title": "Cataclismo カタクリズモ",
-    "price": 894,
     "ja": false
   },
   {
@@ -8658,6 +8772,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2800080,
+    "title": "Thief VR: Legacy of Shadow",
+    "price": 896,
+    "ja": true
+  },
+  {
     "id": 571740,
     "title": "Golf It!",
     "price": 898,
@@ -8667,7 +8787,7 @@ const STEAM_GAMES = [
     "id": 636450,
     "title": "Rez Infinite",
     "price": 899,
-    "ja": false
+    "ja": true
   },
   {
     "id": 880950,
@@ -8694,14 +8814,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2142260,
-    "title": "マーセナリーズウィングス 偽りの不死鳥",
+    "id": 2475490,
+    "title": "Mouthwashing",
     "price": 900,
     "ja": true
   },
   {
-    "id": 2475490,
-    "title": "Mouthwashing",
+    "id": 3324650,
+    "title": "Judenki Kashite",
     "price": 900,
     "ja": true
   },
@@ -8718,8 +8838,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4130120,
-    "title": "Genome Guardian 2",
+    "id": 4408560,
+    "title": "Split Happens",
     "price": 900,
     "ja": true
   },
@@ -8733,7 +8853,7 @@ const STEAM_GAMES = [
     "id": 4832970,
     "title": "What the Buck?!",
     "price": 905,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5037510,
@@ -8745,7 +8865,7 @@ const STEAM_GAMES = [
     "id": 5053820,
     "title": "Mimic Party",
     "price": 905,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3334660,
@@ -8763,12 +8883,6 @@ const STEAM_GAMES = [
     "id": 493340,
     "title": "プラネットコースター",
     "price": 916,
-    "ja": true
-  },
-  {
-    "id": 285900,
-    "title": "Gang Beasts",
-    "price": 920,
     "ja": true
   },
   {
@@ -8793,7 +8907,7 @@ const STEAM_GAMES = [
     "id": 1049410,
     "title": "Superliminal",
     "price": 920,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1082710,
@@ -8802,14 +8916,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1428100,
-    "title": "Instruments of Destruction",
+    "id": 1927720,
+    "title": "Monument Valley",
     "price": 920,
     "ja": true
   },
   {
-    "id": 1927720,
-    "title": "Monument Valley",
+    "id": 1948280,
+    "title": "Stacklands",
     "price": 920,
     "ja": true
   },
@@ -8850,10 +8964,28 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2854740,
+    "title": "Nunholy",
+    "price": 920,
+    "ja": true
+  },
+  {
+    "id": 2881650,
+    "title": "Content Warning",
+    "price": 920,
+    "ja": true
+  },
+  {
     "id": 2943280,
     "title": "Dustland Delivery",
     "price": 920,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 3059070,
+    "title": "The Headliners",
+    "price": 920,
+    "ja": true
   },
   {
     "id": 3097300,
@@ -8883,7 +9015,7 @@ const STEAM_GAMES = [
     "id": 3994120,
     "title": "AIドット絵バトル",
     "price": 920,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4285320,
@@ -8895,7 +9027,7 @@ const STEAM_GAMES = [
     "id": 5165390,
     "title": "HOOD",
     "price": 920,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5279840,
@@ -8907,7 +9039,7 @@ const STEAM_GAMES = [
     "id": 5357170,
     "title": "We Are The Horde",
     "price": 920,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5427110,
@@ -8955,7 +9087,7 @@ const STEAM_GAMES = [
     "id": 5041530,
     "title": "みんなでおもちゃ屋おかたづけ！",
     "price": 930,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2026820,
@@ -8968,12 +9100,6 @@ const STEAM_GAMES = [
     "title": "Gatekeeper",
     "price": 935,
     "ja": true
-  },
-  {
-    "id": 2163330,
-    "title": "Yet Another Zombie Survivors - またまたゾンビサバイバーズ",
-    "price": 935,
-    "ja": false
   },
   {
     "id": 3099000,
@@ -9000,6 +9126,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3002740,
+    "title": "プロジェクト・ソラリス (Project Solaris)",
+    "price": 945,
+    "ja": true
+  },
+  {
     "id": 3755350,
     "title": "アリスと彼岸",
     "price": 945,
@@ -9009,19 +9141,13 @@ const STEAM_GAMES = [
     "id": 867210,
     "title": "Songs of Conquest",
     "price": 947,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4066520,
     "title": "直感を信じろ",
     "price": 950,
-    "ja": true
-  },
-  {
-    "id": 4108000,
-    "title": "Machine Party",
-    "price": 950,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1151340,
@@ -9033,7 +9159,7 @@ const STEAM_GAMES = [
     "id": 1970030,
     "title": "東方華心伝 - Touhou Blooming Soul",
     "price": 960,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2747330,
@@ -9045,7 +9171,7 @@ const STEAM_GAMES = [
     "id": 3558600,
     "title": "Leafy Corner",
     "price": 960,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5450460,
@@ -9072,8 +9198,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2356780,
-    "title": "ダンジョンクロウラー幸運ウサギと魔法の爪",
+    "id": 2455610,
+    "title": "ボクセル築城ずんだもんキャッスル",
     "price": 975,
     "ja": true
   },
@@ -9090,10 +9216,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5156290,
-    "title": "Chief? About That File...",
-    "price": 977,
-    "ja": false
+    "id": 4064510,
+    "title": "MOLE",
+    "price": 975,
+    "ja": true
   },
   {
     "id": 5575420,
@@ -9110,6 +9236,12 @@ const STEAM_GAMES = [
   {
     "id": 8800,
     "title": "Civilization IV: Beyond the Sword",
+    "price": 980,
+    "ja": false
+  },
+  {
+    "id": 80360,
+    "title": "Blackwell Deception",
     "price": 980,
     "ja": false
   },
@@ -9228,12 +9360,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2879980,
-    "title": "ざこのあひる",
-    "price": 980,
-    "ja": true
-  },
-  {
     "id": 2972990,
     "title": "ホロライブお宝マウンテン",
     "price": 980,
@@ -9252,12 +9378,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4178790,
-    "title": "Clicky Islands / クリッキーアイランド",
-    "price": 980,
-    "ja": true
-  },
-  {
     "id": 4304060,
     "title": "SONIC PICO PARK",
     "price": 980,
@@ -9267,11 +9387,23 @@ const STEAM_GAMES = [
     "id": 5175310,
     "title": "Worst Class Ever",
     "price": 985,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5378110,
     "title": "One More Lawn",
+    "price": 985,
+    "ja": true
+  },
+  {
+    "id": 5399320,
+    "title": "Bamboo Ronin: The Last Cut",
+    "price": 985,
+    "ja": false
+  },
+  {
+    "id": 5462360,
+    "title": "牛丼店シミュレーター",
     "price": 985,
     "ja": true
   },
@@ -9300,32 +9432,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3636060,
-    "title": "RogueDiceR",
-    "price": 986,
-    "ja": true
-  },
-  {
     "id": 821880,
     "title": "アイドルマネージャー",
     "price": 990,
     "ja": true
   },
   {
-    "id": 2289750,
-    "title": "Super Fantasy Kingdom スーパー・ファンタジー・キングダム",
-    "price": 990,
-    "ja": true
-  },
-  {
     "id": 2470300,
     "title": "Hookah Haze",
-    "price": 990,
-    "ja": true
-  },
-  {
-    "id": 2764460,
-    "title": "Sandustry サンダストリー",
     "price": 990,
     "ja": true
   },
@@ -9354,6 +9468,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 333980,
+    "title": "AKIBA’S TRIP2",
+    "price": 992,
+    "ja": true
+  },
+  {
     "id": 4995880,
     "title": "カタルシス～最後のアトリエ～",
     "price": 992,
@@ -9363,7 +9483,7 @@ const STEAM_GAMES = [
     "id": 784150,
     "title": "Workers & Resources: Soviet Republic ワーカー&リソース：ソビエト リパブリック",
     "price": 995,
-    "ja": false
+    "ja": true
   },
   {
     "id": 743890,
@@ -9399,7 +9519,7 @@ const STEAM_GAMES = [
     "id": 1277400,
     "title": "モンスターハンターストーリーズ2　～破滅の翼～",
     "price": 997,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1798010,
@@ -9441,7 +9561,7 @@ const STEAM_GAMES = [
     "id": 617830,
     "title": "SUPERHOT VR",
     "price": 999,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2607060,
@@ -9465,7 +9585,7 @@ const STEAM_GAMES = [
     "id": 4594150,
     "title": "司令官、オークの大群です！",
     "price": 999,
-    "ja": true
+    "ja": false
   },
   {
     "id": 422970,
@@ -9474,22 +9594,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1160330,
-    "title": "Fight of Animals",
-    "price": 1000,
-    "ja": true
-  },
-  {
-    "id": 1373180,
-    "title": "海洋ホテル☆海猫亭",
-    "price": 1000,
-    "ja": true
-  },
-  {
     "id": 1426490,
     "title": "LOST EPIC",
     "price": 1000,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1710100,
@@ -9502,6 +9610,12 @@ const STEAM_GAMES = [
     "title": "Slice & Dice",
     "price": 1000,
     "ja": false
+  },
+  {
+    "id": 1869270,
+    "title": "多砲塔神教",
+    "price": 1000,
+    "ja": true
   },
   {
     "id": 1988540,
@@ -9528,12 +9642,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2410590,
-    "title": "Dunk Dunk",
-    "price": 1000,
-    "ja": true
-  },
-  {
     "id": 2454890,
     "title": "DEATH IN UNISON",
     "price": 1000,
@@ -9544,12 +9652,6 @@ const STEAM_GAMES = [
     "title": "Parking Garage Rally Circuit",
     "price": 1000,
     "ja": false
-  },
-  {
-    "id": 2845140,
-    "title": "アパシー小学校であった怖い話 月曜日",
-    "price": 1000,
-    "ja": true
   },
   {
     "id": 3083300,
@@ -9566,12 +9668,6 @@ const STEAM_GAMES = [
   {
     "id": 3265230,
     "title": "Cursed Companions",
-    "price": 1000,
-    "ja": true
-  },
-  {
-    "id": 3382070,
-    "title": "Queen of treasure isle",
     "price": 1000,
     "ja": true
   },
@@ -9594,22 +9690,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4486440,
-    "title": "Posthumors",
+    "id": 4665590,
+    "title": "Apotheosis Engine",
     "price": 1000,
     "ja": true
-  },
-  {
-    "id": 4582650,
-    "title": "Amazing Slot Survivor (A.S.S.)",
-    "price": 1000,
-    "ja": true
-  },
-  {
-    "id": 2880730,
-    "title": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女",
-    "price": 1003,
-    "ja": false
   },
   {
     "id": 1527950,
@@ -9678,12 +9762,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 673750,
-    "title": "スーパーバニーマン",
-    "price": 1020,
-    "ja": true
-  },
-  {
     "id": 2207440,
     "title": "LOK Digital",
     "price": 1020,
@@ -9706,12 +9784,6 @@ const STEAM_GAMES = [
     "title": "三國志X with パワーアップキット",
     "price": 1047,
     "ja": true
-  },
-  {
-    "id": 1858720,
-    "title": "Message From Aliens",
-    "price": 1050,
-    "ja": false
   },
   {
     "id": 2933200,
@@ -9780,12 +9852,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1614550,
-    "title": "Astro Colony",
-    "price": 1099,
-    "ja": false
-  },
-  {
     "id": 205100,
     "title": "Dishonored",
     "price": 1100,
@@ -9822,32 +9888,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 833360,
-    "title": "Star Valor",
-    "price": 1120,
-    "ja": false
-  },
-  {
-    "id": 1253920,
-    "title": "Rogue Legacy 2",
-    "price": 1120,
-    "ja": false
-  },
-  {
-    "id": 1540210,
-    "title": "Arizona Sunshine® VR 2",
+    "id": 1562430,
+    "title": "DREDGE",
     "price": 1120,
     "ja": false
   },
   {
     "id": 1765350,
     "title": "候鸟",
-    "price": 1120,
-    "ja": false
-  },
-  {
-    "id": 2071280,
-    "title": "Ravenswatch",
     "price": 1120,
     "ja": false
   },
@@ -9906,18 +9954,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4183130,
-    "title": "WE'RE ALL IN!",
-    "price": 1150,
-    "ja": true
-  },
-  {
-    "id": 4715160,
-    "title": "Finals Week ✍🏻",
-    "price": 1150,
-    "ja": true
-  },
-  {
     "id": 5037200,
     "title": "just volleyball",
     "price": 1150,
@@ -9927,18 +9963,12 @@ const STEAM_GAMES = [
     "id": 5101960,
     "title": "Dungeons & Dynasties",
     "price": 1150,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5335510,
     "title": "Moon Sweepers",
     "price": 1150,
-    "ja": true
-  },
-  {
-    "id": 1533420,
-    "title": "Neon White",
-    "price": 1160,
     "ja": true
   },
   {
@@ -9951,7 +9981,7 @@ const STEAM_GAMES = [
     "id": 1950570,
     "title": "イハナシの魔女",
     "price": 1188,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1955830,
@@ -9981,12 +10011,6 @@ const STEAM_GAMES = [
     "id": 5541730,
     "title": "Night Lab",
     "price": 1190,
-    "ja": false
-  },
-  {
-    "id": 1562430,
-    "title": "DREDGE",
-    "price": 1199,
     "ja": false
   },
   {
@@ -10080,6 +10104,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1966720,
+    "title": "Lethal Company",
+    "price": 1200,
+    "ja": false
+  },
+  {
     "id": 1970460,
     "title": "Garden Galaxy",
     "price": 1200,
@@ -10095,7 +10125,7 @@ const STEAM_GAMES = [
     "id": 2141730,
     "title": "Backrooms: Escape Together",
     "price": 1200,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2262610,
@@ -10188,6 +10218,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3498700,
+    "title": "Appulse",
+    "price": 1200,
+    "ja": false
+  },
+  {
     "id": 3548580,
     "title": "Chill with You : Lo-Fi Story",
     "price": 1200,
@@ -10206,6 +10242,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 4096830,
+    "title": "S.O.N.A.R. - 潜水艦クルー、準備不足！",
+    "price": 1200,
+    "ja": false
+  },
+  {
     "id": 3509380,
     "title": "グリムキープ",
     "price": 1235,
@@ -10215,7 +10257,7 @@ const STEAM_GAMES = [
     "id": 4005220,
     "title": "Deep Blue Sushi",
     "price": 1235,
-    "ja": true
+    "ja": false
   },
   {
     "id": 588650,
@@ -10246,6 +10288,12 @@ const STEAM_GAMES = [
     "title": "Monster Prom 3: Monster Roadtrip",
     "price": 1250,
     "ja": false
+  },
+  {
+    "id": 2113850,
+    "title": "Spirit City: Lofi Sessions",
+    "price": 1250,
+    "ja": true
   },
   {
     "id": 3330250,
@@ -10296,22 +10344,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 821250,
-    "title": "Flotsam 漂流ガラクタウン",
-    "price": 1285,
-    "ja": false
-  },
-  {
     "id": 2701720,
     "title": "Wagotabi: A Japanese Journey",
     "price": 1299,
     "ja": true
-  },
-  {
-    "id": 303310,
-    "title": "The House in Fata Morgana",
-    "price": 1300,
-    "ja": false
   },
   {
     "id": 1115050,
@@ -10380,6 +10416,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1018020,
+    "title": "魂斗羅 アニバーサリーコレクション",
+    "price": 1320,
+    "ja": false
+  },
+  {
     "id": 1240210,
     "title": "There Is No Game: Wrong Dimension",
     "price": 1320,
@@ -10389,6 +10431,12 @@ const STEAM_GAMES = [
     "id": 1545990,
     "title": "Deadeye Deepfake Simulacrum",
     "price": 1320,
+    "ja": false
+  },
+  {
+    "id": 1101120,
+    "title": "鉄砲鍛冶シミュレーター",
+    "price": 1344,
     "ja": false
   },
   {
@@ -10419,7 +10467,7 @@ const STEAM_GAMES = [
     "id": 3722330,
     "title": "Shift At Midnight",
     "price": 1350,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4111370,
@@ -10431,13 +10479,13 @@ const STEAM_GAMES = [
     "id": 3193990,
     "title": "Trading Kingdom",
     "price": 1359,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 1079800,
-    "title": "Pistol Whip",
+    "id": 2527500,
+    "title": "MiSide : ミサイド",
     "price": 1360,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3846120,
@@ -10458,26 +10506,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 686810,
+    "title": "Hell Let Loose",
+    "price": 1375,
+    "ja": false
+  },
+  {
     "id": 1043340,
     "title": "No Time",
     "price": 1375,
     "ja": false
   },
   {
-    "id": 266410,
-    "title": "iRacing",
-    "price": 1380,
-    "ja": false
-  },
-  {
     "id": 1621690,
     "title": "Core Keeper",
-    "price": 1380,
-    "ja": true
-  },
-  {
-    "id": 3213850,
-    "title": "gogh: Focus with Your Avatar",
     "price": 1380,
     "ja": true
   },
@@ -10491,7 +10533,19 @@ const STEAM_GAMES = [
     "id": 1601280,
     "title": "両手いっぱいに芋の花を",
     "price": 1383,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 2239550,
+    "title": "Watch Dogs®: Legion",
+    "price": 1386,
+    "ja": false
+  },
+  {
+    "id": 2395770,
+    "title": "Never Grave: The Witch and The Curse",
+    "price": 1386,
+    "ja": false
   },
   {
     "id": 359550,
@@ -10539,7 +10593,7 @@ const STEAM_GAMES = [
     "id": 233860,
     "title": "Kenshi",
     "price": 1400,
-    "ja": false
+    "ja": true
   },
   {
     "id": 790060,
@@ -10560,20 +10614,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1996390,
+    "title": "さよならエバーアフター（Escape from Ever After）",
+    "price": 1400,
+    "ja": false
+  },
+  {
     "id": 2162800,
     "title": "shapez 2",
     "price": 1400,
     "ja": true
   },
   {
-    "id": 2701700,
-    "title": "Maestro",
-    "price": 1400,
-    "ja": false
-  },
-  {
-    "id": 2840190,
-    "title": "Great God Grove",
+    "id": 2976870,
+    "title": "台湾ラブストーリー⁵",
     "price": 1400,
     "ja": false
   },
@@ -10617,7 +10671,13 @@ const STEAM_GAMES = [
     "id": 4933500,
     "title": "Me and You",
     "price": 1400,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 5066090,
+    "title": "Piece and Quiet: A Stained Glass Restoration",
+    "price": 1400,
+    "ja": true
   },
   {
     "id": 5113760,
@@ -10638,10 +10698,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5475960,
+    "title": "Incremental Traffic",
+    "price": 1400,
+    "ja": true
+  },
+  {
     "id": 848450,
     "title": "サブノーティカ：ビロウゼロ",
     "price": 1419,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1455840,
@@ -10695,7 +10761,7 @@ const STEAM_GAMES = [
     "id": 5551730,
     "title": "Titan Crew",
     "price": 1470,
-    "ja": true
+    "ja": false
   },
   {
     "id": 204360,
@@ -10785,7 +10851,13 @@ const STEAM_GAMES = [
     "id": 3419520,
     "title": "クォランティン・ゾーン：ザ・ラスト・チェック",
     "price": 1495,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 4071450,
+    "title": "Pink Light",
+    "price": 1496,
+    "ja": true
   },
   {
     "id": 265610,
@@ -10818,16 +10890,16 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3509160,
-    "title": "BAIONLENJA",
+    "id": 3103620,
+    "title": "Witch the Showdown",
     "price": 1500,
     "ja": false
   },
   {
-    "id": 3522640,
-    "title": "Saga & Seeker",
+    "id": 3509160,
+    "title": "BAIONLENJA",
     "price": 1500,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3551190,
@@ -10836,10 +10908,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4064510,
-    "title": "MOLE",
-    "price": 1500,
-    "ja": true
+    "id": 2980270,
+    "title": "HackHub - Ultimate Hacker Simulator",
+    "price": 1505,
+    "ja": false
   },
   {
     "id": 250320,
@@ -10886,12 +10958,6 @@ const STEAM_GAMES = [
   {
     "id": 2594620,
     "title": "Figure Drawing Garden",
-    "price": 1530,
-    "ja": true
-  },
-  {
-    "id": 3917700,
-    "title": "Dicevaders",
     "price": 1530,
     "ja": true
   },
@@ -10956,10 +11022,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 386940,
+    "title": "Ultimate Chicken Horse",
+    "price": 1600,
+    "ja": true
+  },
+  {
     "id": 852090,
     "title": "Penko Park",
     "price": 1600,
     "ja": true
+  },
+  {
+    "id": 1089980,
+    "title": "The Henry Stickmin Collection",
+    "price": 1600,
+    "ja": false
   },
   {
     "id": 1520370,
@@ -10992,21 +11070,9 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3196440,
-    "title": "Vacation Cafe Simulator",
-    "price": 1610,
-    "ja": false
-  },
-  {
     "id": 4966990,
     "title": "Arcane Abyss（アーケイン・アビス）",
     "price": 1615,
-    "ja": true
-  },
-  {
-    "id": 753640,
-    "title": "Outer Wilds",
-    "price": 1625,
     "ja": true
   },
   {
@@ -11052,12 +11118,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2585830,
-    "title": "プロミス・マスコットエージェンシー",
-    "price": 1680,
-    "ja": false
-  },
-  {
     "id": 3103780,
     "title": "DRAPLINE",
     "price": 1680,
@@ -11072,12 +11132,6 @@ const STEAM_GAMES = [
   {
     "id": 4504970,
     "title": "AetherCycle",
-    "price": 1680,
-    "ja": false
-  },
-  {
-    "id": 4700550,
-    "title": "Handwalk",
     "price": 1680,
     "ja": false
   },
@@ -11121,7 +11175,7 @@ const STEAM_GAMES = [
     "id": 346110,
     "title": "ARK: Survival Evolved",
     "price": 1700,
-    "ja": true
+    "ja": false
   },
   {
     "id": 367520,
@@ -11154,16 +11208,16 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 683320,
-    "title": "GRIS",
+    "id": 673750,
+    "title": "スーパーバニーマン",
     "price": 1700,
     "ja": true
   },
   {
-    "id": 843390,
-    "title": "Vertigo 2",
+    "id": 683320,
+    "title": "GRIS",
     "price": 1700,
-    "ja": false
+    "ja": true
   },
   {
     "id": 880940,
@@ -11182,12 +11236,6 @@ const STEAM_GAMES = [
     "title": "Kindergarten 2",
     "price": 1700,
     "ja": false
-  },
-  {
-    "id": 1121640,
-    "title": "The Wandering Village～さまよえる村",
-    "price": 1700,
-    "ja": true
   },
   {
     "id": 1286710,
@@ -11220,8 +11268,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2062430,
+    "title": "BALL x PIT",
+    "price": 1700,
+    "ja": true
+  },
+  {
     "id": 2132850,
     "title": "Rabbit and Steel",
+    "price": 1700,
+    "ja": true
+  },
+  {
+    "id": 2163330,
+    "title": "Yet Another Zombie Survivors - またまたゾンビサバイバーズ",
     "price": 1700,
     "ja": true
   },
@@ -11240,12 +11300,6 @@ const STEAM_GAMES = [
   {
     "id": 2434600,
     "title": "ShantyTown",
-    "price": 1700,
-    "ja": true
-  },
-  {
-    "id": 2527500,
-    "title": "MiSide : ミサイド",
     "price": 1700,
     "ja": true
   },
@@ -11280,6 +11334,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3247750,
+    "title": "Mycopunk: 俺たちキノコバスターズ",
+    "price": 1700,
+    "ja": true
+  },
+  {
     "id": 3693650,
     "title": "Thrifty Business ヴィンテージショップへようこそ",
     "price": 1700,
@@ -11307,13 +11367,13 @@ const STEAM_GAMES = [
     "id": 3067930,
     "title": "東方の迷宮Tri 夢見る乙女と神秘の宝珠",
     "price": 1736,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 1332010,
-    "title": "Stray",
-    "price": 1750,
-    "ja": true
+    "id": 1161580,
+    "title": "Hardspace: Shipbreaker",
+    "price": 1740,
+    "ja": false
   },
   {
     "id": 450540,
@@ -11334,16 +11394,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5406740,
-    "title": "Corner Cutters",
-    "price": 1785,
-    "ja": false
-  },
-  {
     "id": 1129580,
     "title": "Medieval Dynasty",
     "price": 1789,
     "ja": true
+  },
+  {
+    "id": 802890,
+    "title": "マブラヴ オルタネイティヴ",
+    "price": 1791,
+    "ja": false
+  },
+  {
+    "id": 2057760,
+    "title": "Esoteric Ebb",
+    "price": 1792,
+    "ja": false
   },
   {
     "id": 1702010,
@@ -11356,6 +11422,12 @@ const STEAM_GAMES = [
     "title": "ツユチル・レター～海と栞に雨音を～",
     "price": 1800,
     "ja": true
+  },
+  {
+    "id": 1733690,
+    "title": "マンデート オーダー",
+    "price": 1800,
+    "ja": false
   },
   {
     "id": 2572040,
@@ -11378,6 +11450,18 @@ const STEAM_GAMES = [
   {
     "id": 3167020,
     "title": "エスケープ フロム ダッコフ",
+    "price": 1800,
+    "ja": false
+  },
+  {
+    "id": 3419080,
+    "title": "The Regreening",
+    "price": 1800,
+    "ja": true
+  },
+  {
+    "id": 4088520,
+    "title": "ニャーファクトリー",
     "price": 1800,
     "ja": false
   },
@@ -11478,16 +11562,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2427700,
-    "title": "バックパック・バトル",
-    "price": 1900,
-    "ja": true
-  },
-  {
     "id": 3119540,
     "title": "Scriptorium: Master of Manuscripts",
     "price": 1900,
     "ja": true
+  },
+  {
+    "id": 3581230,
+    "title": "Cozy Game Restoration",
+    "price": 1900,
+    "ja": false
   },
   {
     "id": 3743260,
@@ -11496,16 +11580,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4697880,
-    "title": "Rock Band Simulator",
+    "id": 3985950,
+    "title": "転生保険株式会社 R.I.P.",
     "price": 1900,
     "ja": true
   },
   {
-    "id": 4740930,
-    "title": "要塞英雄伝",
+    "id": 4557380,
+    "title": "バトモン対決",
     "price": 1900,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 4697880,
+    "title": "Rock Band Simulator",
+    "price": 1900,
+    "ja": true
   },
   {
     "id": 4968640,
@@ -11526,27 +11616,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2426530,
-    "title": "Nova Roma ノヴァ・ローマ",
-    "price": 1937,
-    "ja": false
-  },
-  {
     "id": 1430190,
     "title": "Killing Floor 3",
     "price": 1940,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1796580,
     "title": "Sorry We're Closed",
     "price": 1960,
-    "ja": true
-  },
-  {
-    "id": 1620730,
-    "title": "Hell is Us",
-    "price": 1974,
     "ja": true
   },
   {
@@ -11564,6 +11642,12 @@ const STEAM_GAMES = [
   {
     "id": 615120,
     "title": "COMPOUND",
+    "price": 1980,
+    "ja": false
+  },
+  {
+    "id": 641990,
+    "title": "The Escapists 2",
     "price": 1980,
     "ja": false
   },
@@ -11586,12 +11670,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2089600,
-    "title": "都市伝説解体センター",
-    "price": 1980,
-    "ja": true
-  },
-  {
     "id": 2105910,
     "title": "Garbanzo Quest",
     "price": 1980,
@@ -11602,6 +11680,12 @@ const STEAM_GAMES = [
     "title": "Pizza Tower",
     "price": 1980,
     "ja": true
+  },
+  {
+    "id": 2289750,
+    "title": "Super Fantasy Kingdom スーパー・ファンタジー・キングダム",
+    "price": 1980,
+    "ja": false
   },
   {
     "id": 2436940,
@@ -11622,16 +11706,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2950790,
-    "title": "IRON NEST: Heavy Turret Simulator",
+    "id": 2764460,
+    "title": "Sandustry サンダストリー",
     "price": 1980,
     "ja": true
   },
   {
-    "id": 748490,
-    "title": "英雄伝説 閃の軌跡II",
-    "price": 1990,
-    "ja": false
+    "id": 2950790,
+    "title": "IRON NEST: Heavy Turret Simulator",
+    "price": 1980,
+    "ja": true
   },
   {
     "id": 1158850,
@@ -11652,6 +11736,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2483700,
+    "title": "HARMA 亡国のエデン",
+    "price": 1999,
+    "ja": true
+  },
+  {
     "id": 3812600,
     "title": "リ・ストーリー: 思い出修理屋",
     "price": 1999,
@@ -11668,6 +11758,12 @@ const STEAM_GAMES = [
     "title": "SCUM",
     "price": 2000,
     "ja": false
+  },
+  {
+    "id": 557600,
+    "title": "Gorogoa",
+    "price": 2000,
+    "ja": true
   },
   {
     "id": 558990,
@@ -11716,6 +11812,12 @@ const STEAM_GAMES = [
     "title": "井戸の鳥 (Well Dweller)",
     "price": 2000,
     "ja": true
+  },
+  {
+    "id": 2385530,
+    "title": "『ゴルフ PGAツアー 2K25』",
+    "price": 2023,
+    "ja": false
   },
   {
     "id": 2686630,
@@ -11768,6 +11870,12 @@ const STEAM_GAMES = [
   {
     "id": 1092790,
     "title": "Inscryption",
+    "price": 2050,
+    "ja": true
+  },
+  {
+    "id": 1217060,
+    "title": "Gunfire Reborn",
     "price": 2050,
     "ja": true
   },
@@ -11832,12 +11940,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 368260,
-    "title": "マーベル ミッドナイト・サンズ",
-    "price": 2090,
-    "ja": false
-  },
-  {
     "id": 2111190,
     "title": "MULLET MADJACK",
     "price": 2095,
@@ -11868,6 +11970,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1911610,
+    "title": "Windblown",
+    "price": 2100,
+    "ja": false
+  },
+  {
     "id": 1989270,
     "title": "Slay the Princess — The Pristine Cut",
     "price": 2100,
@@ -11892,18 +12000,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3024130,
-    "title": "どうぶつの町の食堂物語",
-    "price": 2100,
-    "ja": false
-  },
-  {
-    "id": 3454650,
-    "title": "BitCraft Online",
-    "price": 2100,
-    "ja": false
-  },
-  {
     "id": 5160800,
     "title": "Find The Needle",
     "price": 2100,
@@ -11913,6 +12009,12 @@ const STEAM_GAMES = [
     "id": 546560,
     "title": "Half-Life: Alyx",
     "price": 2112,
+    "ja": true
+  },
+  {
+    "id": 1660080,
+    "title": "Aloft",
+    "price": 2128,
     "ja": true
   },
   {
@@ -11946,6 +12048,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 508440,
+    "title": "Totally Accurate Battle Simulator",
+    "price": 2200,
+    "ja": true
+  },
+  {
     "id": 602960,
     "title": "Barotrauma",
     "price": 2200,
@@ -11954,12 +12062,6 @@ const STEAM_GAMES = [
   {
     "id": 2495450,
     "title": "あまえんぼ冬",
-    "price": 2200,
-    "ja": true
-  },
-  {
-    "id": 2717010,
-    "title": "カルパ: コズミック シンフォニー(KALPA: Cosmic Symphony)",
     "price": 2200,
     "ja": true
   },
@@ -12021,11 +12123,23 @@ const STEAM_GAMES = [
     "id": 1812450,
     "title": "Bellwright",
     "price": 2244,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 2070270,
+    "title": "クラウドハイム",
+    "price": 2244,
+    "ja": true
   },
   {
     "id": 306130,
     "title": "The Elder Scrolls® Online",
+    "price": 2246,
+    "ja": true
+  },
+  {
+    "id": 377160,
+    "title": "Fallout 4",
     "price": 2246,
     "ja": true
   },
@@ -12042,12 +12156,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 335070,
-    "title": "VRC PRO",
-    "price": 2290,
-    "ja": false
-  },
-  {
     "id": 3224600,
     "title": "Am I Nima",
     "price": 2295,
@@ -12058,6 +12166,12 @@ const STEAM_GAMES = [
     "title": "STAR WARS™ Empire at War - Gold Pack",
     "price": 2300,
     "ja": false
+  },
+  {
+    "id": 285900,
+    "title": "Gang Beasts",
+    "price": 2300,
+    "ja": true
   },
   {
     "id": 337320,
@@ -12100,6 +12214,12 @@ const STEAM_GAMES = [
     "title": "Tactical Breach Wizards",
     "price": 2300,
     "ja": false
+  },
+  {
+    "id": 1062520,
+    "title": "Dinkum(ディンカム)",
+    "price": 2300,
+    "ja": true
   },
   {
     "id": 1104280,
@@ -12150,16 +12270,16 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1574820,
-    "title": "Until Then",
-    "price": 2300,
-    "ja": true
-  },
-  {
     "id": 1586800,
     "title": "Lil Gator Game",
     "price": 2300,
     "ja": true
+  },
+  {
+    "id": 1599600,
+    "title": "プレートアップ！",
+    "price": 2300,
+    "ja": false
   },
   {
     "id": 1740300,
@@ -12170,6 +12290,12 @@ const STEAM_GAMES = [
   {
     "id": 2147950,
     "title": "4D Golf",
+    "price": 2300,
+    "ja": true
+  },
+  {
+    "id": 2670630,
+    "title": "Supermarket Simulator",
     "price": 2300,
     "ja": true
   },
@@ -12186,9 +12312,21 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 3845070,
+    "title": "虚言審判",
+    "price": 2300,
+    "ja": true
+  },
+  {
     "id": 1465460,
     "title": "Infection Free Zone",
     "price": 2309,
+    "ja": true
+  },
+  {
+    "id": 2071280,
+    "title": "Ravenswatch",
+    "price": 2310,
     "ja": false
   },
   {
@@ -12198,9 +12336,21 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 690830,
+    "title": "Foundation",
+    "price": 2340,
+    "ja": false
+  },
+  {
     "id": 570940,
     "title": "DARK SOULS™: REMASTERED",
     "price": 2365,
+    "ja": true
+  },
+  {
+    "id": 686060,
+    "title": "Mewgenics",
+    "price": 2380,
     "ja": true
   },
   {
@@ -12258,21 +12408,15 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1947910,
-    "title": "OPUS: Prism Peak",
-    "price": 2436,
-    "ja": false
-  },
-  {
-    "id": 1040200,
-    "title": "Crime Scene Cleaner",
-    "price": 2449,
-    "ja": true
-  },
-  {
     "id": 1466060,
     "title": "Tainted Grail: The Fall of Avalon",
     "price": 2450,
+    "ja": true
+  },
+  {
+    "id": 2116120,
+    "title": "Incursion Red River",
+    "price": 2464,
     "ja": true
   },
   {
@@ -12285,12 +12429,6 @@ const STEAM_GAMES = [
     "id": 1864950,
     "title": "Beastieball",
     "price": 2480,
-    "ja": true
-  },
-  {
-    "id": 3407390,
-    "title": "ENDLESS Legend™ 2 エンドレス・レジェンド 2",
-    "price": 2490,
     "ja": true
   },
   {
@@ -12312,12 +12450,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3204330,
-    "title": "カウンティ・オブ・フォーチュン",
-    "price": 2499,
-    "ja": false
-  },
-  {
     "id": 432350,
     "title": "Epic Battle Fantasy 5",
     "price": 2500,
@@ -12328,6 +12460,12 @@ const STEAM_GAMES = [
     "title": "Loddlenaut",
     "price": 2500,
     "ja": true
+  },
+  {
+    "id": 2244130,
+    "title": "ラットピア",
+    "price": 2500,
+    "ja": false
   },
   {
     "id": 1913120,
@@ -12360,8 +12498,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3867170,
+    "title": "戦国ランス",
+    "price": 2530,
+    "ja": true
+  },
+  {
     "id": 488860,
     "title": "MADNESS: Project Nexus",
+    "price": 2570,
+    "ja": false
+  },
+  {
+    "id": 568220,
+    "title": "Lobotomy Corporation | Monster Management Simulation",
     "price": 2570,
     "ja": false
   },
@@ -12404,12 +12554,6 @@ const STEAM_GAMES = [
   {
     "id": 1363080,
     "title": "Manor Lords マナー・ロード",
-    "price": 2587,
-    "ja": false
-  },
-  {
-    "id": 2928330,
-    "title": "MASH VP! Re:VISION",
     "price": 2587,
     "ja": true
   },
@@ -12456,6 +12600,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1857950,
+    "title": "VEIN",
+    "price": 2600,
+    "ja": false
+  },
+  {
     "id": 3070070,
     "title": "TCG Card Shop Simulator",
     "price": 2600,
@@ -12486,6 +12636,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1712350,
+    "title": "Riven",
+    "price": 2640,
+    "ja": false
+  },
+  {
     "id": 2190220,
     "title": "東方ダンマクカグラ ファンタジア・ロスト",
     "price": 2650,
@@ -12495,7 +12651,7 @@ const STEAM_GAMES = [
     "id": 1602000,
     "title": "Hotel Architect",
     "price": 2695,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3446770,
@@ -12525,7 +12681,7 @@ const STEAM_GAMES = [
     "id": 2495100,
     "title": "Hello Kitty Island Adventure",
     "price": 2739,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1932640,
@@ -12543,7 +12699,13 @@ const STEAM_GAMES = [
     "id": 2492660,
     "title": "METAL GEAR SOLID PEACE WALKER (MASTER COLLECTION版)",
     "price": 2750,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 1620730,
+    "title": "Hell is Us",
+    "price": 2767,
+    "ja": false
   },
   {
     "id": 2752470,
@@ -12555,7 +12717,7 @@ const STEAM_GAMES = [
     "id": 1368140,
     "title": "Corsair Cove コルセア・コーヴ",
     "price": 2786,
-    "ja": true
+    "ja": false
   },
   {
     "id": 221100,
@@ -12630,8 +12792,8 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2742830,
-    "title": "Monster Train 2",
+    "id": 2840190,
+    "title": "Great God Grove",
     "price": 2800,
     "ja": false
   },
@@ -12666,12 +12828,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3818160,
-    "title": "奇兽杂货铺",
-    "price": 2800,
-    "ja": false
-  },
-  {
     "id": 4013270,
     "title": "偽りのアリス -Retold Tale-",
     "price": 2800,
@@ -12680,6 +12836,12 @@ const STEAM_GAMES = [
   {
     "id": 4088360,
     "title": "Funeral for the Sun",
+    "price": 2800,
+    "ja": false
+  },
+  {
+    "id": 4358690,
+    "title": "Graveyard Keeper 2",
     "price": 2800,
     "ja": false
   },
@@ -12720,15 +12882,21 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2343610,
-    "title": "文字遊戯(日本語版)",
+    "id": 2920390,
+    "title": "北海道連鎖殺人　オホーツクに消ゆ　 ～追憶の流氷・涙のニポポ人形～",
     "price": 2880,
     "ja": true
   },
   {
-    "id": 2920390,
-    "title": "北海道連鎖殺人　オホーツクに消ゆ　 ～追憶の流氷・涙のニポポ人形～",
-    "price": 2880,
+    "id": 1805110,
+    "title": "Solarpunk ソーラーパンク：天空の島",
+    "price": 2898,
+    "ja": false
+  },
+  {
+    "id": 1533420,
+    "title": "Neon White",
+    "price": 2900,
     "ja": true
   },
   {
@@ -12744,12 +12912,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2432860,
-    "title": "MENACE メナス",
-    "price": 2945,
-    "ja": true
-  },
-  {
     "id": 3105440,
     "title": "Heroes of Might and Magic: Olden Era ヒーローズ・オブ・マイト・アンド・マジック：オルデン・エラ",
     "price": 2945,
@@ -12762,6 +12924,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 851850,
+    "title": "ドラゴンボールZ KAKAROT",
+    "price": 2970,
+    "ja": false
+  },
+  {
     "id": 1290000,
     "title": "PowerWash Simulator",
     "price": 2970,
@@ -12771,7 +12939,7 @@ const STEAM_GAMES = [
     "id": 2157560,
     "title": "Granblue Fantasy Versus: Rising",
     "price": 2970,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2417610,
@@ -12786,6 +12954,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 365360,
+    "title": "Battle Brothers",
+    "price": 2980,
+    "ja": false
+  },
+  {
     "id": 412830,
     "title": "STEINS;GATE",
     "price": 2980,
@@ -12794,6 +12968,12 @@ const STEAM_GAMES = [
   {
     "id": 667970,
     "title": "VTOL VR",
+    "price": 2980,
+    "ja": true
+  },
+  {
+    "id": 1336490,
+    "title": "Against the Storm アゲインスト・ザ・ストーム",
     "price": 2980,
     "ja": true
   },
@@ -12812,6 +12992,12 @@ const STEAM_GAMES = [
   {
     "id": 2492040,
     "title": "餓狼伝説 City of the Wolves",
+    "price": 2980,
+    "ja": true
+  },
+  {
+    "id": 3333850,
+    "title": "Arkheron (アーケロン)",
     "price": 2980,
     "ja": true
   },
@@ -12885,7 +13071,7 @@ const STEAM_GAMES = [
     "id": 2696050,
     "title": "ヤリモノ",
     "price": 3049,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1229490,
@@ -12900,15 +13086,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2407270,
-    "title": "AI LIMIT 無限機兵",
-    "price": 3074,
+    "id": 4459420,
+    "title": "月紅神姫コーネリア",
+    "price": 3069,
     "ja": true
   },
   {
-    "id": 1256670,
-    "title": "Library Of Ruina",
-    "price": 3090,
+    "id": 2407270,
+    "title": "AI LIMIT 無限機兵",
+    "price": 3074,
     "ja": true
   },
   {
@@ -12954,6 +13140,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1488490,
+    "title": "Nivalis Nights",
+    "price": 3150,
+    "ja": true
+  },
+  {
     "id": 2097570,
     "title": "StarVaders",
     "price": 3150,
@@ -12970,6 +13162,12 @@ const STEAM_GAMES = [
     "title": "Gunman Contracts - Stand Alone",
     "price": 3150,
     "ja": false
+  },
+  {
+    "id": 2929250,
+    "title": "over the hill",
+    "price": 3150,
+    "ja": true
   },
   {
     "id": 3788110,
@@ -13023,6 +13221,12 @@ const STEAM_GAMES = [
     "id": 2399420,
     "title": "Le Mans Ultimate",
     "price": 3245,
+    "ja": true
+  },
+  {
+    "id": 753640,
+    "title": "Outer Wilds",
+    "price": 3250,
     "ja": true
   },
   {
@@ -13110,14 +13314,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1140150,
-    "title": "東方光耀夜 〜 Lost Branch of Legend",
+    "id": 4570720,
+    "title": "ドラゴンソード:アウェイクニング",
+    "price": 3480,
+    "ja": true
+  },
+  {
+    "id": 1040200,
+    "title": "Crime Scene Cleaner",
+    "price": 3499,
+    "ja": true
+  },
+  {
+    "id": 361420,
+    "title": "ASTRONEER",
     "price": 3500,
     "ja": true
   },
   {
-    "id": 1272080,
-    "title": "PAYDAY 3",
+    "id": 1332010,
+    "title": "Stray",
     "price": 3500,
     "ja": true
   },
@@ -13126,6 +13342,18 @@ const STEAM_GAMES = [
     "title": "Scarlet Hollow",
     "price": 3500,
     "ja": false
+  },
+  {
+    "id": 1676840,
+    "title": "For The King II",
+    "price": 3500,
+    "ja": true
+  },
+  {
+    "id": 2396980,
+    "title": "Fate/stay night REMASTERED",
+    "price": 3500,
+    "ja": true
   },
   {
     "id": 2710920,
@@ -13143,6 +13371,12 @@ const STEAM_GAMES = [
     "id": 3101040,
     "title": "魔法少女ノ魔女裁判",
     "price": 3500,
+    "ja": true
+  },
+  {
+    "id": 4027450,
+    "title": "トルネコの大冒険 不思議のダンジョン　ちょっとステキなリマスター",
+    "price": 3520,
     "ja": true
   },
   {
@@ -13248,20 +13482,8 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2185060,
-    "title": "ツーポイントミュージアム",
-    "price": 3888,
-    "ja": true
-  },
-  {
     "id": 294100,
     "title": "RimWorld",
-    "price": 3900,
-    "ja": true
-  },
-  {
-    "id": 427410,
-    "title": "Abiotic Factor",
     "price": 3900,
     "ja": true
   },
@@ -13272,20 +13494,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2738170,
-    "title": "Edge of Memories",
-    "price": 3960,
-    "ja": true
-  },
-  {
     "id": 3470960,
     "title": "テイルズ オブ エターニア リマスター",
     "price": 3960,
     "ja": true
   },
   {
-    "id": 979690,
-    "title": "The Ascent「アセント」",
+    "id": 597180,
+    "title": "Old World オールド・ワールド",
     "price": 3980,
     "ja": true
   },
@@ -13296,10 +13512,22 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1308700,
+    "title": "Wizardry外伝 五つの試練",
+    "price": 3980,
+    "ja": true
+  },
+  {
     "id": 1671210,
     "title": "DELTARUNE",
     "price": 3980,
     "ja": true
+  },
+  {
+    "id": 2863680,
+    "title": "ZERO PARADES: Director's Cut",
+    "price": 3984,
+    "ja": false
   },
   {
     "id": 255710,
@@ -13316,6 +13544,12 @@ const STEAM_GAMES = [
   {
     "id": 1985260,
     "title": "金色ラブリッチェ -Golden Time-",
+    "price": 3990,
+    "ja": true
+  },
+  {
+    "id": 2661300,
+    "title": "Grounded 2",
     "price": 3990,
     "ja": true
   },
@@ -13350,12 +13584,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 617290,
-    "title": "Remnant: From the Ashes",
-    "price": 4100,
-    "ja": false
-  },
-  {
     "id": 2001120,
     "title": "スプリット・フィクション",
     "price": 4140,
@@ -13380,6 +13608,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1426210,
+    "title": "It Takes Two",
+    "price": 4300,
+    "ja": true
+  },
+  {
     "id": 1817230,
     "title": "Hi-Fi RUSH",
     "price": 4355,
@@ -13398,6 +13632,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 489830,
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "price": 4399,
+    "ja": true
+  },
+  {
     "id": 3768760,
     "title": "007 ファーストライト",
     "price": 4455,
@@ -13410,20 +13650,26 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2456740,
+    "title": "inZOI (インゾイ)",
+    "price": 4480,
+    "ja": true
+  },
+  {
     "id": 1752080,
     "title": "HUNGER",
     "price": 4482,
     "ja": false
   },
   {
-    "id": 610370,
-    "title": "Desperados III",
-    "price": 4500,
-    "ja": true
+    "id": 2887580,
+    "title": "Active Matter",
+    "price": 4499,
+    "ja": false
   },
   {
-    "id": 1149460,
-    "title": "ICARUS サバイブイカルス",
+    "id": 610370,
+    "title": "Desperados III",
     "price": 4500,
     "ja": true
   },
@@ -13436,12 +13682,6 @@ const STEAM_GAMES = [
   {
     "id": 1353230,
     "title": "Bomb Rush Cyberfunk",
-    "price": 4500,
-    "ja": true
-  },
-  {
-    "id": 4200960,
-    "title": "Thief: The Dark Project Remastered",
     "price": 4500,
     "ja": true
   },
@@ -13462,12 +13702,6 @@ const STEAM_GAMES = [
     "title": "The Sinking City 2",
     "price": 4604,
     "ja": true
-  },
-  {
-    "id": 4678800,
-    "title": "Train Sim World® 7",
-    "price": 4650,
-    "ja": false
   },
   {
     "id": 1912410,
@@ -13497,12 +13731,6 @@ const STEAM_GAMES = [
     "id": 1643320,
     "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
     "price": 4770,
-    "ja": true
-  },
-  {
-    "id": 699130,
-    "title": "World War Z",
-    "price": 4800,
     "ja": true
   },
   {
@@ -13542,6 +13770,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4416300,
+    "title": "遊戯王 TAG FORCE GX",
+    "price": 4950,
+    "ja": true
+  },
+  {
     "id": 3219030,
     "title": "プラネット ズー 2",
     "price": 4960,
@@ -13554,15 +13788,15 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1465360,
-    "title": "SnowRunner",
+    "id": 1867240,
+    "title": "WARDOGS",
     "price": 4980,
     "ja": true
   },
   {
-    "id": 1867240,
-    "title": "WARDOGS",
-    "price": 4980,
+    "id": 2486820,
+    "title": "ソニックレーシング クロスワールド",
+    "price": 4990,
     "ja": true
   },
   {
