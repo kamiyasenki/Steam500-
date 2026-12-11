@@ -679,6 +679,54 @@ body {
     width: 100%;
     justify-content: space-between;
   }
+
+  .share-area {
+    flex-direction: column;
+  }
+}
+
+/* SNS共有エリア */
+.share-area {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.share-area[hidden] {
+  display: none;
+}
+
+.btn-share {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--text-main);
+}
+
+.btn-share:hover {
+  border-color: var(--card-hover-border);
+  background: rgba(102, 192, 244, 0.1);
+  transform: translateY(-1px);
+}
+
+.btn-share-copy.copied {
+  border-color: var(--price-border);
+  background: var(--price-bg);
+  color: var(--price-green);
 }
 
 /* ガチャ履歴セクション */

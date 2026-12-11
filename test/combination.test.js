@@ -80,6 +80,8 @@ function createAppContext(customGames = games, initialStorage = {}) {
     window: {},
     console: { warn: () => {}, log: () => {}, error: () => {} },
     setTimeout: () => {},
+    clearTimeout: () => {},
+    URLSearchParams,
     Math
   };
   vm.createContext(context);
@@ -106,7 +108,9 @@ test('組み合わせ探索テスト: 全予算(500/1000/3000/5000円) × 1〜4�
   const budgets = [500, 1000, 3000, 5000];
   for (const budget of budgets) {
     for (let count = 1; count <= 4; count++) {
-      for (let trial = 0; trial < 50; trial++) {
+      let totalSumAcrossTrials = 0;
+      const trials = 30;
+      for (let trial = 0; trial < trials; trial++) {
         const combo = findCombination(count, budget);
 
         // 本数の一致
@@ -116,11 +120,18 @@ test('組み合わせ探索テスト: 全予算(500/1000/3000/5000円) × 1〜4�
         const total = combo.reduce((sum, g) => sum + g.price, 0);
         assert.ok(total < budget, `合計金額が${budget}円未満であること: ${total}円 (試行: ${count}本-${trial})`);
         assert.ok(total > 0, `合計金額が0円より大きいこと: ${total}円`);
+        totalSumAcrossTrials += total;
 
         // ゲームIDの重複排除
         const ids = new Set(combo.map(g => g.id));
         assert.equal(ids.size, count, `同一ゲームが重複して選ばれていないこと: count=${count}, budget=${budget}`);
       }
+
+      const avgRatio = (totalSumAcrossTrials / trials) / budget;
+      assert.ok(
+        avgRatio >= 0.85,
+        `予算ギリギリを狙えていること (予算${budget}円, ${count}本: 平均達成率 ${(avgRatio * 100).toFixed(1)}%)`
+      );
     }
   }
 });
@@ -168,4 +179,30 @@ test('日本語対応フィルターテスト: 初期値OFF・設定保存・除
       }
     }
   }
+});
+
+test('SNS共有テスト: buildShareText と buildXShareUrl の出力検証', () => {
+  const { context } = createAppContext();
+  const { buildShareText, buildXShareUrl, truncateTitle } = context;
+
+  const sampleCombo = [
+    { id: 550, title: 'Left 4 Dead 2', price: 120 },
+    { id: 999999, title: 'とても長いタイトルのインディーゲーム名称サンプルテスト用', price: 2500 }
+  ];
+
+  const shortTitle = truncateTitle('とても長いタイトルのインディーゲーム名称サンプルテスト用', 22);
+  assert.ok(shortTitle.length <= 22 && shortTitle.endsWith('…'), '長いタイトルが22文字以内に省略されること');
+
+  const text = buildShareText(sampleCombo, 3000);
+  assert.ok(text.includes('3,000円ガチャ'), '予算が含まれること');
+  assert.ok(text.includes('2本引いた'), '本数が含まれること');
+  assert.ok(text.includes('¥2,620'), '合計金額が含まれること');
+  assert.ok(text.includes('Left 4 Dead 2 (¥120)'), 'ゲームタイトルと価格が含まれること');
+  assert.ok(text.includes('#Steamガチャ'), 'ハッシュタグが含まれること');
+  assert.ok(text.includes('https://steamrandompick.vercel.app/'), '共有文章内にサイトURLが含まれること');
+
+  const intentUrl = buildXShareUrl(text);
+  assert.ok(intentUrl.startsWith('https://twitter.com/intent/tweet?'), 'XのIntent URLであること');
+  assert.ok(intentUrl.includes('https%3A%2F%2Fsteamrandompick.vercel.app%2F'), 'textパラメータ内にURLがエンコードされて含まれること');
+  assert.ok(!intentUrl.includes('&url='), 'URLが二重にならないようurlパラメータが重複付与されないこと');
 });

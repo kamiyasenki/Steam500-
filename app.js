@@ -8,10 +8,13 @@ let isAnimating = false;
 let hasDrawn = false;
 let gachaHistory = [];
 let isHistoryOpen = false;
+let lastResult = null;
+let copyFeedbackTimer = null;
 
 const HISTORY_STORAGE_KEY = 'steam_gacha_history_v1';
 const JAPANESE_ONLY_STORAGE_KEY = 'steam_gacha_ja_only_v1';
 const MAX_HISTORY_ITEMS = 20;
+const SHARE_SITE_URL = 'https://steamrandompick.vercel.app/';
 
 // DOM要素
 const logoText = document.getElementById('logoText');
@@ -23,6 +26,10 @@ const summaryRem = document.getElementById('summaryRem');
 const cardArea = document.getElementById('cardArea');
 const drawButton = document.getElementById('drawButton');
 const drawButtonText = document.getElementById('drawButtonText');
+const shareArea = document.getElementById('shareArea');
+const shareXButton = document.getElementById('shareXButton');
+const copyResultButton = document.getElementById('copyResultButton');
+const copyResultText = document.getElementById('copyResultText');
 const historyToggleButton = document.getElementById('historyToggleButton');
 const historyToggleText = document.getElementById('historyToggleText');
 const historyPanel = document.getElementById('historyPanel');
@@ -217,6 +224,7 @@ function renderIdleState() {
   summaryTotal.textContent = '¥0';
   summaryTotal.classList.remove('pulse');
   summaryRem.textContent = `予算 ${selectedBudget.toLocaleString()}円未満`;
+  if (shareArea) shareArea.hidden = true;
 }
 
 // アニメーション短縮設定の判定
@@ -231,30 +239,30 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, actualMs));
 }
 
-// 指定された予算未満の組み合わせを探索
+// 指定された予算ギリギリ（上限未満）の組み合わせを探索
 function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanese) {
-  const eligible = games.filter(
-    g => g.price > 0 && g.price < maxBudget && (!jaOnly || g.ja === true)
-  );
+  const eligible = games
+    .filter(g => g.price > 0 && g.price < maxBudget && (!jaOnly || g.ja === true))
+    .sort((a, b) => a.price - b.price);
   if (eligible.length === 0) return [];
 
-  // 高額予算時は予算の45%以上を満たす組み合わせを優先し、満足度を高める
-  const preferredMinTotal = maxBudget >= 1000 ? Math.floor(maxBudget * 0.45) : 0;
-
+  // 1本の場合: 予算上限に近い価格帯（90% -> 80% -> 65% -> 45% -> 全体）からランダム選出
   if (count === 1) {
-    const richPool = preferredMinTotal > 0
-      ? eligible.filter(g => g.price >= preferredMinTotal)
-      : [];
-    const pool = richPool.length > 0 ? richPool : eligible;
-    const chosen = pool[Math.floor(Math.random() * pool.length)];
-    return [chosen];
+    const thresholds = [0.9, 0.8, 0.65, 0.45, 0];
+    for (const ratio of thresholds) {
+      const pool = eligible.filter(g => g.price >= maxBudget * ratio);
+      if (pool.length > 0) {
+        return [pool[Math.floor(Math.random() * pool.length)]];
+      }
+    }
   }
 
-  const minPriceInPool = Math.min(...eligible.map(g => g.price));
+  const minPriceInPool = eligible[0].price;
+  const validCombos = [];
+  const SAMPLE_TRIALS = 60;
 
-  // 複数本の場合：合計が予算未満になる組み合わせをランダム探索
-  for (let attempt = 0; attempt < 220; attempt++) {
-    const minTarget = attempt < 120 ? preferredMinTotal : 0;
+  // 複数本の場合: 序盤は均等付近、最終スロットは残り予算ギリギリを狙うマルチサンプリング
+  for (let attempt = 0; attempt < SAMPLE_TRIALS; attempt++) {
     const selected = [];
     const usedIds = new Set();
     let currentTotal = 0;
@@ -271,20 +279,58 @@ function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanes
         break;
       }
 
-      const pick = candidates[Math.floor(Math.random() * candidates.length)];
+      let pool;
+      if (i === count - 1) {
+        // 最終スロット: 残り予算の80%以上 -> 60%以上 -> 最大価格付近の上位候補から選出
+        const tight = candidates.filter(g => g.price >= remainingBudget * 0.8);
+        const mid = tight.length > 0 ? tight : candidates.filter(g => g.price >= remainingBudget * 0.6);
+        pool = mid.length > 0 ? mid : candidates.slice(-Math.min(8, candidates.length));
+      } else {
+        // 序盤スロット: 1本あたりの期待平均額の 0.5〜1.45倍 付近を優先してバランスを取る
+        const ideal = remainingBudget / remainingSlots;
+        const band = candidates.filter(g => g.price >= ideal * 0.5 && g.price <= ideal * 1.45);
+        pool = band.length > 0 ? band : candidates;
+      }
+
+      const pick = pool[Math.floor(Math.random() * pool.length)];
       selected.push(pick);
       usedIds.add(pick.id);
       currentTotal += pick.price;
     }
 
-    if (!failed && currentTotal < maxBudget && currentTotal >= minTarget && selected.length === count) {
-      return selected;
+    if (!failed && currentTotal < maxBudget && selected.length === count) {
+      validCombos.push({ combo: selected, total: currentTotal });
     }
   }
 
-  // フォールバック: 低価格順にソートして先頭から選択
-  const sorted = [...eligible].sort((a, b) => a.price - b.price);
-  return sorted.slice(0, count);
+  if (validCombos.length > 0) {
+    // 予算の90%以上に到達した組があればその中からランダムに1組（ギリギリ感と多様性を両立）
+    const nearBudget = validCombos.filter(c => c.total >= maxBudget * 0.9);
+    if (nearBudget.length > 0) {
+      return nearBudget[Math.floor(Math.random() * nearBudget.length)].combo;
+    }
+
+    const goodBudget = validCombos.filter(c => c.total >= maxBudget * 0.75);
+    if (goodBudget.length > 0) {
+      return goodBudget[Math.floor(Math.random() * goodBudget.length)].combo;
+    }
+
+    validCombos.sort((a, b) => b.total - a.total);
+    const topSlice = validCombos.slice(0, Math.min(3, validCombos.length));
+    return topSlice[Math.floor(Math.random() * topSlice.length)].combo;
+  }
+
+  // フォールバック: 低価格順に先頭から選択（合計が予算未満に収まる範囲）
+  const fallback = [];
+  let fallbackTotal = 0;
+  for (const g of eligible) {
+    if (fallback.length >= count) break;
+    if (fallbackTotal + g.price < maxBudget) {
+      fallback.push(g);
+      fallbackTotal += g.price;
+    }
+  }
+  return fallback;
 }
 
 // 個別ゲームカードDOM生成
@@ -334,6 +380,7 @@ async function drawGacha() {
   drawButton.disabled = true;
   drawButton.classList.add('animating');
   drawButtonText.textContent = '抽選中...';
+  if (shareArea) shareArea.hidden = true;
 
   const currentBudget = selectedBudget;
   const currentJaOnly = onlyJapanese;
@@ -379,6 +426,8 @@ async function drawGacha() {
   }
 
   hasDrawn = true;
+  lastResult = { combo, budget: currentBudget };
+  updateShareArea(combo, currentBudget);
   saveHistoryEntry(combo, currentBudget);
   renderHistory();
   updateButtonText();
@@ -550,10 +599,80 @@ function toggleHistoryPanel() {
   renderHistory();
 }
 
+// タイトルの短縮（SNS共有時の文字数超過防止）
+function truncateTitle(title, maxLength = 22) {
+  if (typeof title !== 'string') return '';
+  return title.length > maxLength ? `${title.slice(0, maxLength - 1)}…` : title;
+}
+
+// SNS共有用テキストの生成
+function buildShareText(combo, budget = selectedBudget) {
+  if (!Array.isArray(combo) || combo.length === 0) return '';
+  const total = combo.reduce((sum, g) => sum + g.price, 0);
+  const header = `Steam ${budget.toLocaleString()}円ガチャで${combo.length}本引いた！（合計 ¥${total.toLocaleString()}）`;
+  const lines = combo.map(g => `・${truncateTitle(g.title)} (¥${g.price.toLocaleString()})`);
+  return `${header}\n${lines.join('\n')}\n#Steamガチャ\n${SHARE_SITE_URL}`;
+}
+
+// X (Twitter) Web Intent URLの生成
+function buildXShareUrl(text) {
+  const params = new URLSearchParams({ text });
+  return `https://twitter.com/intent/tweet?${params.toString()}`;
+}
+
+// 共有ボタンエリアの表示更新
+function updateShareArea(combo, budget) {
+  if (!shareArea || !shareXButton) return;
+  const text = buildShareText(combo, budget);
+  shareXButton.href = buildXShareUrl(text);
+  shareArea.hidden = false;
+}
+
+// 結果をクリップボードにコピー
+async function copyResultToClipboard() {
+  if (!lastResult) return;
+  const payload = buildShareText(lastResult.combo, lastResult.budget);
+
+  let copied = false;
+  try {
+    if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(payload);
+      copied = true;
+    }
+  } catch (err) {
+    console.warn('Clipboard API でのコピーに失敗しました:', err);
+  }
+
+  if (!copied && typeof document !== 'undefined' && typeof document.execCommand === 'function') {
+    const textarea = document.createElement('textarea');
+    textarea.value = payload;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    copied = document.execCommand('copy');
+    document.body.removeChild(textarea);
+  }
+
+  if (copied && copyResultButton && copyResultText) {
+    copyResultButton.classList.add('copied');
+    copyResultText.textContent = 'コピーしました！';
+    if (copyFeedbackTimer) clearTimeout(copyFeedbackTimer);
+    copyFeedbackTimer = setTimeout(() => {
+      copyResultButton.classList.remove('copied');
+      copyResultText.textContent = '結果をコピー';
+    }, 2000);
+  }
+}
+
 // イベントリスナー
 drawButton.addEventListener('click', drawGacha);
 historyToggleButton.addEventListener('click', toggleHistoryPanel);
 clearHistoryButton.addEventListener('click', clearHistory);
+if (copyResultButton) {
+  copyResultButton.addEventListener('click', copyResultToClipboard);
+}
 
 // スペースキーでも引ける
 document.addEventListener('keydown', (e) => {
