@@ -10,6 +10,7 @@ let gachaHistory = [];
 let isHistoryOpen = false;
 let lastResult = null;
 let copyFeedbackTimer = null;
+const excludedGameIds = new Set();
 
 const HISTORY_STORAGE_KEY = 'steam_gacha_history_v1';
 const JAPANESE_ONLY_STORAGE_KEY = 'steam_gacha_ja_only_v1';
@@ -334,7 +335,7 @@ function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanes
 }
 
 // 個別ゲームカードDOM生成
-function createGameCardElement(game) {
+function createGameCardElement(game, slotIndex = 0) {
   const card = document.createElement('article');
   card.className = 'game-card revealing';
 
@@ -359,6 +360,13 @@ function createGameCardElement(game) {
           </svg>
         </a>
       </div>
+      <button type="button" class="btn-reroll" aria-label="${escapeHtml(game.title)}を所持済みとして引き直す">
+        <svg class="reroll-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="23 4 23 10 17 10"></polyline>
+          <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+        </svg>
+        <span class="btn-reroll-text">所持済みなので引き直す</span>
+      </button>
     </div>
   `;
 
@@ -369,7 +377,94 @@ function createGameCardElement(game) {
     img.classList.add('loaded');
   };
 
+  const rerollBtn = card.querySelector('.btn-reroll');
+  if (rerollBtn) {
+    rerollBtn.addEventListener('click', () => rerollSingleCard(slotIndex));
+  }
+
   return card;
+}
+
+// 1本だけ再抽選する代替ゲームを探索
+function findReplacementGame(combo, replaceIndex, maxBudget = selectedBudget, jaOnly = onlyJapanese, excludedIds = excludedGameIds) {
+  if (!Array.isArray(combo) || replaceIndex < 0 || replaceIndex >= combo.length) return null;
+
+  const othersTotal = combo.reduce((sum, g, idx) => (idx === replaceIndex ? sum : sum + g.price), 0);
+  const remainingBudget = maxBudget - othersTotal;
+  if (remainingBudget <= 0) return null;
+
+  const usedIds = new Set(combo.map(g => g.id));
+  const candidates = games
+    .filter(
+      g =>
+        g.price > 0 &&
+        g.price < remainingBudget &&
+        !usedIds.has(g.id) &&
+        !excludedIds.has(g.id) &&
+        (!jaOnly || g.ja === true)
+    )
+    .sort((a, b) => a.price - b.price);
+
+  if (candidates.length === 0) return null;
+
+  const tight = candidates.filter(g => g.price >= remainingBudget * 0.8);
+  const mid = tight.length > 0 ? tight : candidates.filter(g => g.price >= remainingBudget * 0.6);
+  const pool = mid.length > 0 ? mid : candidates.slice(-Math.min(8, candidates.length));
+
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+// 指定スロットの1本だけを引き直す
+async function rerollSingleCard(slotIndex) {
+  if (isAnimating || !lastResult || !lastResult.combo[slotIndex]) return;
+
+  const { combo, budget, jaOnly } = lastResult;
+  const oldGame = combo[slotIndex];
+  const nextExcluded = new Set(excludedGameIds);
+  nextExcluded.add(oldGame.id);
+
+  const replacement = findReplacementGame(combo, slotIndex, budget, jaOnly, nextExcluded);
+  const targetCard = cardArea.children[slotIndex];
+
+  if (!replacement) {
+    if (targetCard) {
+      const btn = targetCard.querySelector('.btn-reroll');
+      const label = targetCard.querySelector('.btn-reroll-text');
+      if (btn && label) {
+        btn.disabled = true;
+        label.textContent = '代替候補がありません';
+        setTimeout(() => {
+          btn.disabled = false;
+          label.textContent = '所持済みなので引き直す';
+        }, 1800);
+      }
+    }
+    return;
+  }
+
+  isAnimating = true;
+  drawButton.disabled = true;
+  excludedGameIds.add(oldGame.id);
+
+  const slot = createMysteryCardElement(slotIndex, true);
+  if (targetCard) {
+    cardArea.replaceChild(slot, targetCard);
+  }
+
+  await wait(280);
+
+  const updatedCombo = combo.map((g, idx) => (idx === slotIndex ? replacement : g));
+  const newCard = createGameCardElement(replacement, slotIndex);
+  if (slot.parentNode === cardArea) {
+    cardArea.replaceChild(newCard, slot);
+  }
+
+  lastResult = { combo: updatedCombo, budget, jaOnly };
+  updateSummary(updatedCombo, true, budget);
+  updateShareArea(updatedCombo, budget);
+  replaceLatestHistoryEntry(updatedCombo, budget);
+  renderHistory();
+  cleanup();
 }
 
 // ガチャ実行（抽選タメ → 1本ずつ時間差リビール）
@@ -414,7 +509,7 @@ async function drawGacha() {
   // 1本ずつ時間差でリビールし、合計金額も段階的に加算
   const revealedGames = [];
   for (let i = 0; i < combo.length; i++) {
-    const card = createGameCardElement(combo[i]);
+    const card = createGameCardElement(combo[i], i);
     cardArea.replaceChild(card, slots[i]);
 
     revealedGames.push(combo[i]);
@@ -426,7 +521,7 @@ async function drawGacha() {
   }
 
   hasDrawn = true;
-  lastResult = { combo, budget: currentBudget };
+  lastResult = { combo, budget: currentBudget, jaOnly: currentJaOnly };
   updateShareArea(combo, currentBudget);
   saveHistoryEntry(combo, currentBudget);
   renderHistory();
@@ -523,6 +618,36 @@ function saveHistoryEntry(combo, budget = selectedBudget) {
     }
   } catch (err) {
     console.warn('履歴の保存に失敗しました:', err);
+  }
+}
+
+// 最新の履歴エントリを引き直し結果で更新
+function replaceLatestHistoryEntry(combo, budget = selectedBudget) {
+  if (!Array.isArray(combo) || combo.length === 0) return;
+  if (gachaHistory.length === 0) {
+    saveHistoryEntry(combo, budget);
+    return;
+  }
+
+  const total = combo.reduce((sum, g) => sum + g.price, 0);
+  gachaHistory[0] = {
+    ...gachaHistory[0],
+    budget,
+    count: combo.length,
+    total,
+    games: combo.map(g => ({
+      id: g.id,
+      title: g.title,
+      price: g.price
+    }))
+  };
+
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(gachaHistory));
+    }
+  } catch (err) {
+    console.warn('履歴の更新に失敗しました:', err);
   }
 }
 

@@ -206,3 +206,41 @@ test('SNS共有テスト: buildShareText と buildXShareUrl の出力検証', ()
   assert.ok(intentUrl.includes('https%3A%2F%2Fsteamrandompick.vercel.app%2F'), 'textパラメータ内にURLがエンコードされて含まれること');
   assert.ok(!intentUrl.includes('&url='), 'URLが二重にならないようurlパラメータが重複付与されないこと');
 });
+
+test('1本再抽選テスト: findReplacementGame の予算・重複・除外・日本語フィルタ検証', () => {
+  const { context } = createAppContext();
+  const { findCombination, findReplacementGame } = context;
+
+  for (const budget of [500, 1000, 3000, 5000]) {
+    const combo = findCombination(3, budget, false);
+    const originalId = combo[1].id;
+    const excluded = new Set([originalId]);
+
+    const replacement = findReplacementGame(combo, 1, budget, false, excluded);
+    assert.ok(replacement !== null, `予算${budget}円で代替ゲームが見つかること`);
+    assert.notEqual(replacement.id, originalId, '元のゲーム自身は選ばれないこと');
+    assert.notEqual(replacement.id, combo[0].id, '他スロット0と重複しないこと');
+    assert.notEqual(replacement.id, combo[2].id, '他スロット2と重複しないこと');
+
+    const newTotal = combo[0].price + replacement.price + combo[2].price;
+    assert.ok(newTotal > 0 && newTotal < budget, `差し替え後の合計金額が予算未満であること: ${newTotal}円 < ${budget}円`);
+  }
+
+  // 日本語対応のみ指定時はja===trueのみが選ばれること
+  const jaCombo = findCombination(2, 1000, true);
+  const jaReplacement = findReplacementGame(jaCombo, 0, 1000, true, new Set([jaCombo[0].id]));
+  assert.ok(jaReplacement !== null && jaReplacement.ja === true, '日本語フィルタ時は日本語対応ゲームのみが選ばれること');
+
+  // 候補が存在しない極端なケースではnullを返すこと
+  const tinyPoolContext = createAppContext([
+    { id: 1, title: 'Only One', price: 100, ja: true }
+  ]);
+  const none = tinyPoolContext.context.findReplacementGame(
+    [{ id: 1, title: 'Only One', price: 100, ja: true }],
+    0,
+    500,
+    false,
+    new Set([1])
+  );
+  assert.equal(none, null, '候補が存在しない場合はnullを返すこと');
+});

@@ -559,6 +559,44 @@ body {
   color: #fff;
 }
 
+/* 所持済み・1本だけ引き直しボタン */
+.btn-reroll {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-sub);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.btn-reroll:hover:not(:disabled) {
+  background: rgba(102, 192, 244, 0.08);
+  border-color: var(--card-hover-border);
+  color: var(--text-main);
+}
+
+.btn-reroll .reroll-icon {
+  transition: transform 0.3s ease;
+}
+
+.btn-reroll:hover:not(:disabled) .reroll-icon {
+  transform: rotate(-45deg);
+}
+
+.btn-reroll:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
 /* コントロールエリア & ガチャボタン */
 .control-area {
   width: 100%;
