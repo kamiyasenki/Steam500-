@@ -58,6 +58,7 @@ function createAppContext(customGames = games, initialStorage = {}) {
     querySelectorAll: () => [],
     addEventListener: () => {},
     setAttribute: () => {},
+    contains: () => false,
     classList: { add: () => {}, remove: () => {} },
     appendChild: () => {},
     dataset: {},

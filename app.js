@@ -19,8 +19,14 @@ const SHARE_SITE_URL = 'https://steamrandompick.vercel.app/';
 
 // DOM要素
 const logoText = document.getElementById('logoText');
-const budgetSelector = document.getElementById('budgetSelector');
-const countSelector = document.getElementById('countSelector');
+const budgetDropdown = document.getElementById('budgetDropdown');
+const budgetDropdownBtn = document.getElementById('budgetDropdownBtn');
+const budgetDropdownLabel = document.getElementById('budgetDropdownLabel');
+const budgetMenu = document.getElementById('budgetMenu');
+const countDropdown = document.getElementById('countDropdown');
+const countDropdownBtn = document.getElementById('countDropdownBtn');
+const countDropdownLabel = document.getElementById('countDropdownLabel');
+const countMenu = document.getElementById('countMenu');
 const japaneseOnlyCheckbox = document.getElementById('japaneseOnlyCheckbox');
 const summaryTotal = document.getElementById('summaryTotal');
 const summaryRem = document.getElementById('summaryRem');
@@ -75,16 +81,16 @@ async function init() {
     }
   }
 
-  // 予算選択ボタンのイベント設定
-  const budgetButtons = budgetSelector.querySelectorAll('.budget-btn');
-  budgetButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      if (isAnimating) return;
+  // 予算選択ドロップダウンの設定
+  setupDropdown({
+    container: budgetDropdown,
+    triggerBtn: budgetDropdownBtn,
+    menu: budgetMenu,
+    labelEl: budgetDropdownLabel,
+    optionSelector: '.budget-btn',
+    onSelect: (btn) => {
       const budget = parseInt(btn.dataset.budget, 10);
       if (budget === selectedBudget) return;
-
-      budgetButtons.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
       selectedBudget = budget;
       updateLogoText();
       updateButtonText();
@@ -94,19 +100,19 @@ async function init() {
       } else {
         drawGacha();
       }
-    });
+    }
   });
 
-  // 本数選択ボタンのイベント設定
-  const countButtons = countSelector.querySelectorAll('.count-btn');
-  countButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      if (isAnimating) return;
+  // 本数選択ドロップダウンの設定
+  setupDropdown({
+    container: countDropdown,
+    triggerBtn: countDropdownBtn,
+    menu: countMenu,
+    labelEl: countDropdownLabel,
+    optionSelector: '.count-btn',
+    onSelect: (btn) => {
       const count = parseInt(btn.dataset.count, 10);
       if (count === selectedCount) return;
-
-      countButtons.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
       selectedCount = count;
       updateButtonText();
 
@@ -115,7 +121,7 @@ async function init() {
       } else {
         drawGacha();
       }
-    });
+    }
   });
 
   // 日本語対応フィルター設定の復元とイベント設定
@@ -168,6 +174,65 @@ function saveJapaneseFilterPreference(enabled) {
     console.warn('日本語フィルター設定の保存に失敗しました:', err);
   }
 }
+
+// 共通ドロップダウン制御
+const dropdownControllers = [];
+
+function closeAllDropdowns() {
+  dropdownControllers.forEach(({ setOpen }) => setOpen(false));
+}
+
+function setupDropdown({ container, triggerBtn, menu, labelEl, optionSelector, onSelect }) {
+  if (!container || !triggerBtn || !menu) return;
+
+  const setOpen = (open) => {
+    menu.hidden = !open;
+    triggerBtn.setAttribute('aria-expanded', String(open));
+  };
+
+  dropdownControllers.push({ container, setOpen });
+
+  triggerBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (isAnimating) return;
+    const willOpen = menu.hidden;
+    closeAllDropdowns();
+    setOpen(willOpen);
+  });
+
+  const options = menu.querySelectorAll(optionSelector);
+  options.forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (isAnimating) return;
+      options.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      if (labelEl) {
+        labelEl.textContent = btn.textContent.trim();
+      }
+      setOpen(false);
+      onSelect(btn);
+    });
+  });
+}
+
+document.addEventListener('click', (e) => {
+  dropdownControllers.forEach(({ container, setOpen }) => {
+    if (!container.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeAllDropdowns();
+  }
+});
 
 // ロゴタイトルの更新
 function updateLogoText() {
@@ -442,6 +507,7 @@ async function rerollSingleCard(slotIndex) {
     return;
   }
 
+  closeAllDropdowns();
   isAnimating = true;
   drawButton.disabled = true;
   excludedGameIds.add(oldGame.id);
@@ -471,6 +537,7 @@ async function rerollSingleCard(slotIndex) {
 async function drawGacha() {
   if (!games || games.length === 0 || isAnimating) return;
 
+  closeAllDropdowns();
   isAnimating = true;
   drawButton.disabled = true;
   drawButton.classList.add('animating');

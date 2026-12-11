@@ -33,20 +33,50 @@
       </div>
 
       <div class="header-controls">
-        <!-- 予算上限コントロール -->
-        <div class="selector-group budget-selector" id="budgetSelector" role="group" aria-label="予算上限">
-          <button class="selector-btn budget-btn active" data-budget="500" type="button">¥500</button>
-          <button class="selector-btn budget-btn" data-budget="1000" type="button">¥1,000</button>
-          <button class="selector-btn budget-btn" data-budget="3000" type="button">¥3,000</button>
-          <button class="selector-btn budget-btn" data-budget="5000" type="button">¥5,000</button>
+        <!-- 予算上限ドロップダウン -->
+        <div class="dropdown" id="budgetDropdown">
+          <button id="budgetDropdownBtn" class="dropdown-trigger dropdown-trigger-budget" type="button"
+            aria-haspopup="listbox" aria-expanded="false" aria-controls="budgetMenu" aria-label="予算上限を選択">
+            <span class="dropdown-caption">予算</span>
+            <span id="budgetDropdownLabel" class="dropdown-value">¥500</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="dropdown-menu" id="budgetMenu" role="listbox" aria-label="予算上限" hidden>
+            <button class="dropdown-option budget-btn active" data-budget="500" role="option" aria-selected="true"
+              type="button">¥500</button>
+            <button class="dropdown-option budget-btn" data-budget="1000" role="option" aria-selected="false"
+              type="button">¥1,000</button>
+            <button class="dropdown-option budget-btn" data-budget="3000" role="option" aria-selected="false"
+              type="button">¥3,000</button>
+            <button class="dropdown-option budget-btn" data-budget="5000" role="option" aria-selected="false"
+              type="button">¥5,000</button>
+          </div>
         </div>
 
-        <!-- 本数選択コントロール (1〜4本) -->
-        <div class="selector-group count-selector" id="countSelector" role="group" aria-label="組み合わせる本数">
-          <button class="selector-btn count-btn active" data-count="1" type="button">1本</button>
-          <button class="selector-btn count-btn" data-count="2" type="button">2本</button>
-          <button class="selector-btn count-btn" data-count="3" type="button">3本</button>
-          <button class="selector-btn count-btn" data-count="4" type="button">4本</button>
+        <!-- 本数選択ドロップダウン (1〜4本) -->
+        <div class="dropdown" id="countDropdown">
+          <button id="countDropdownBtn" class="dropdown-trigger dropdown-trigger-count" type="button"
+            aria-haspopup="listbox" aria-expanded="false" aria-controls="countMenu" aria-label="組み合わせる本数を選択">
+            <span class="dropdown-caption">本数</span>
+            <span id="countDropdownLabel" class="dropdown-value">1本</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="dropdown-menu" id="countMenu" role="listbox" aria-label="組み合わせる本数" hidden>
+            <button class="dropdown-option count-btn active" data-count="1" role="option" aria-selected="true"
+              type="button">1本</button>
+            <button class="dropdown-option count-btn" data-count="2" role="option" aria-selected="false"
+              type="button">2本</button>
+            <button class="dropdown-option count-btn" data-count="3" role="option" aria-selected="false"
+              type="button">3本</button>
+            <button class="dropdown-option count-btn" data-count="4" role="option" aria-selected="false"
+              type="button">4本</button>
+          </div>
         </div>
       </div>
     </header>

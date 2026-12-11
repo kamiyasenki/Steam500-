@@ -93,53 +93,142 @@ body {
   color: var(--steam-blue);
 }
 
-/* ヘッダーコントロール (予算・本数セレクター) */
+/* ヘッダーコントロール (予算・本数ドロップダウン) */
 .header-controls {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
   gap: 8px;
 }
 
-.selector-group {
-  display: flex;
-  background: rgba(20, 27, 36, 0.8);
-  border: 1px solid rgba(102, 192, 244, 0.18);
-  padding: 4px;
-  border-radius: 10px;
-  gap: 4px;
+.dropdown {
+  position: relative;
 }
 
-.selector-btn {
-  background: transparent;
-  border: none;
-  color: var(--text-sub);
-  padding: 6px 12px;
-  font-size: 0.83rem;
+.dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  background: rgba(20, 27, 36, 0.85);
+  border: 1px solid var(--card-border);
+  border-radius: 9px;
+  color: var(--text-main);
+  font-size: 0.82rem;
   font-weight: 600;
-  border-radius: 7px;
   cursor: pointer;
   transition: var(--transition);
   font-family: inherit;
   white-space: nowrap;
 }
 
-.selector-btn:hover {
-  color: var(--text-main);
-  background: rgba(102, 192, 244, 0.08);
+.dropdown-trigger:hover {
+  border-color: var(--card-hover-border);
+  background: rgba(102, 192, 244, 0.1);
 }
 
-.selector-btn.active {
-  background: var(--steam-blue);
-  color: var(--bg-color);
+.dropdown-trigger[aria-expanded="true"] {
+  border-color: var(--steam-blue);
+  background: rgba(102, 192, 244, 0.12);
+}
+
+.dropdown-caption {
+  font-size: 0.72rem;
+  color: var(--text-sub);
+  font-weight: 600;
+}
+
+.dropdown-value {
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(102, 192, 244, 0.35);
 }
 
-.budget-btn.active {
-  background: var(--price-green);
-  color: var(--bg-color);
-  box-shadow: 0 2px 8px rgba(164, 208, 7, 0.35);
+.dropdown-trigger-budget .dropdown-value {
+  color: var(--price-green);
+}
+
+.dropdown-trigger-count .dropdown-value {
+  color: var(--steam-blue);
+}
+
+.dropdown-chevron {
+  color: var(--text-sub);
+  transition: transform 0.2s ease;
+}
+
+.dropdown-trigger[aria-expanded="true"] .dropdown-chevron {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 124px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-hover-border);
+  border-radius: 10px;
+  padding: 4px;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 30;
+  animation: dropdownFadeIn 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dropdown-menu[hidden] {
+  display: none;
+}
+
+.dropdown-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  color: var(--text-sub);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+  text-align: left;
+}
+
+.dropdown-option:hover {
+  background: rgba(102, 192, 244, 0.1);
+  color: var(--text-main);
+}
+
+.dropdown-option.active {
+  background: rgba(102, 192, 244, 0.16);
+  color: var(--steam-blue);
+  font-weight: 700;
+}
+
+.dropdown-option.budget-btn.active {
+  background: var(--price-bg);
+  color: var(--price-green);
+}
+
+.dropdown-option.active::after {
+  content: '✓';
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* 合計金額サマリーバー */
@@ -682,18 +771,13 @@ body {
   }
 
   .header-controls {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .selector-group {
+    flex-direction: row;
     justify-content: center;
   }
 
-  .selector-btn {
-    flex: 1;
-    text-align: center;
-    padding: 6px 8px;
+  .dropdown-menu {
+    left: 0;
+    right: auto;
   }
 
   .card-area.count-2,
