@@ -44,6 +44,7 @@ function parseGamesFromHtml(html) {
     const idMatch = row.match(/^(\d+)/);
     const titleMatch = row.match(/<span class="title">([^<]+)<\/span>/);
     const priceFinalMatch = row.match(/data-price-final="(\d+)"/);
+    const imgMatch = row.match(/<div class="search_capsule">\s*<img[^>]+src="([^"]+)"/);
 
     if (!idMatch || !titleMatch || !priceFinalMatch) continue;
 
@@ -52,9 +53,10 @@ function parseGamesFromHtml(html) {
     const rawPrice = parseInt(priceFinalMatch[1], 10);
     // 日本円の場合: 100で割った値が円
     const price = Math.round(rawPrice / 100);
+    const img = imgMatch ? imgMatch[1].split('?')[0] : '';
 
     if (id && title && price > 0 && price < MAX_PRICE_LIMIT) {
-      parsed.push({ id, title, price });
+      parsed.push(img ? { id, title, price, img } : { id, title, price });
     }
   }
   return parsed;

@@ -399,17 +399,40 @@ function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanes
   return fallback;
 }
 
+// ゲーム画像のフォールバックURL候補リストを生成
+function getGameImageCandidates(game) {
+  const candidates = [];
+
+  if (typeof game.img === 'string' && game.img.startsWith('https://')) {
+    const hashMatch = game.img.match(/\/steam\/apps\/\d+\/([a-f0-9]{40})\//i);
+    if (hashMatch) {
+      candidates.push(`https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${game.id}/${hashMatch[1]}/header.jpg`);
+    }
+    candidates.push(game.img);
+  }
+
+  candidates.push(`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${game.id}/header.jpg`);
+  candidates.push(`https://cdn.akamai.steamstatic.com/steam/apps/${game.id}/capsule_616x353.jpg`);
+
+  // 重複排除
+  return [...new Set(candidates)];
+}
+
 // 個別ゲームカードDOM生成
 function createGameCardElement(game, slotIndex = 0) {
   const card = document.createElement('article');
   card.className = 'game-card revealing';
 
-  const imageUrl = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${game.id}/header.jpg`;
-  const fallbackUrl = `https://cdn.akamai.steamstatic.com/steam/apps/${game.id}/capsule_616x353.jpg`;
+  const imageCandidates = getGameImageCandidates(game);
+  const initialImageUrl = imageCandidates[0];
 
   card.innerHTML = `
     <div class="image-container">
-      <img src="${imageUrl}" alt="${escapeHtml(game.title)}" class="game-image" loading="lazy">
+      <img src="${escapeHtml(initialImageUrl)}" alt="${escapeHtml(game.title)}" class="game-image" loading="lazy">
+      <div class="image-placeholder" aria-hidden="true">
+        <span class="image-placeholder-badge">NO IMAGE</span>
+        <span class="image-placeholder-title">${escapeHtml(game.title)}</span>
+      </div>
       <div class="image-overlay"></div>
     </div>
     <div class="card-content">
@@ -435,12 +458,30 @@ function createGameCardElement(game, slotIndex = 0) {
     </div>
   `;
 
+  const imageContainer = card.querySelector('.image-container');
   const img = card.querySelector('.game-image');
-  img.onload = () => img.classList.add('loaded');
-  img.onerror = () => {
-    img.src = fallbackUrl;
+  let candidateIndex = 0;
+
+  img.onload = () => {
     img.classList.add('loaded');
+    if (imageContainer) imageContainer.classList.remove('no-image');
   };
+
+  img.onerror = () => {
+    candidateIndex += 1;
+    if (candidateIndex < imageCandidates.length) {
+      img.src = imageCandidates[candidateIndex];
+    } else {
+      img.onerror = null;
+      img.style.display = 'none';
+      if (imageContainer) imageContainer.classList.add('no-image');
+    }
+  };
+
+  // キャッシュヒット等で既に読み込み完了している場合の取りこぼし防止
+  if (img.complete && img.naturalWidth > 0) {
+    img.classList.add('loaded');
+  }
 
   const rerollBtn = card.querySelector('.btn-reroll');
   if (rerollBtn) {

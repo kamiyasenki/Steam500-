@@ -245,3 +245,28 @@ test('1本再抽選テスト: findReplacementGame の予算・重複・除外・
   );
   assert.equal(none, null, '候補が存在しない場合はnullを返すこと');
 });
+
+test('サムネイルURLフォールバックテスト: getGameImageCandidates の候補生成検証', () => {
+  const { context } = createAppContext();
+  const { getGameImageCandidates } = context;
+
+  const hashedGame = {
+    id: 4150720,
+    title: 'Test Hashed Game',
+    price: 300,
+    img: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/96c0c85ade0c4ea7236c2613f5520b05f351807f/capsule_231x87_japanese.jpg'
+  };
+
+  const candidates = getGameImageCandidates(hashedGame);
+  assert.equal(
+    candidates[0],
+    'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/96c0c85ade0c4ea7236c2613f5520b05f351807f/header.jpg',
+    '1番目にハッシュ付きheader.jpgが選ばれること'
+  );
+  assert.equal(candidates[1], hashedGame.img, '2番目に検索API取得のimg URLが選ばれること');
+  assert.ok(candidates.some(u => u.endsWith('/capsule_616x353.jpg')), 'capsule_616x353.jpgフォールバックが含まれること');
+
+  const legacyGame = { id: 550, title: 'Left 4 Dead 2', price: 120 };
+  const legacyCandidates = getGameImageCandidates(legacyGame);
+  assert.equal(legacyCandidates.length, 2, 'imgがない場合は従来の2パターンが生成されること');
+});
