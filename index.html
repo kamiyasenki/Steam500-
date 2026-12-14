@@ -90,13 +90,37 @@
       <div class="summary-rem" id="summaryRem">予算 500円未満</div>
     </div>
 
-    <!-- フィルターオプション -->
+    <!-- フィルター・アカウント連携バー -->
     <div class="options-bar">
-      <label class="checkbox-option" for="japaneseOnlyCheckbox">
-        <input type="checkbox" id="japaneseOnlyCheckbox" class="checkbox-input">
-        <span class="checkbox-custom" aria-hidden="true"></span>
-        <span class="checkbox-label">日本語対応ゲームのみ</span>
-      </label>
+      <div class="steam-auth-area" id="steamAuthArea" hidden>
+        <a href="/api/steam/login" id="steamLoginButton" class="btn-steam-login" hidden>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <path d="M11.979 0C5.678 0 .511 4.86.022 11.038l6.432 2.657a3.447 3.447 0 0 1 1.942-.593c.121 0 .24.007.359.02l2.97-4.305a4.34 4.34 0 0 1-.035-.555c0-2.4 1.949-4.35 4.352-4.35 2.403 0 4.352 1.95 4.352 4.35 0 2.404-1.949 4.352-4.352 4.352a4.37 4.37 0 0 1-2.02-.497l-4.24 3.013c.018.175.03.352.03.532 0 2.167-1.758 3.926-3.926 3.926-1.95 0-3.565-1.423-3.873-3.284L.278 14.86A12.007 12.007 0 0 0 11.979 24c6.627 0 12-5.373 12-12S18.606 0 11.979 0z" />
+          </svg>
+          <span>Steamでログイン</span>
+        </a>
+
+        <div id="steamProfileBox" class="steam-profile-box" hidden>
+          <img id="steamAvatar" class="steam-avatar" src="" alt="" hidden>
+          <span id="steamUserName" class="steam-user-name"></span>
+          <span id="steamOwnedBadge" class="steam-owned-badge"></span>
+          <button id="steamLogoutButton" class="btn-steam-logout" type="button" aria-label="Steamからログアウト">ログアウト</button>
+        </div>
+      </div>
+
+      <div class="filter-options-group">
+        <label class="checkbox-option" id="excludeOwnedOption" for="excludeOwnedCheckbox" hidden>
+          <input type="checkbox" id="excludeOwnedCheckbox" class="checkbox-input" checked>
+          <span class="checkbox-custom" aria-hidden="true"></span>
+          <span class="checkbox-label">所持ゲームを除外</span>
+        </label>
+
+        <label class="checkbox-option" for="japaneseOnlyCheckbox">
+          <input type="checkbox" id="japaneseOnlyCheckbox" class="checkbox-input">
+          <span class="checkbox-custom" aria-hidden="true"></span>
+          <span class="checkbox-label">日本語対応ゲームのみ</span>
+        </label>
+      </div>
     </div>
 
     <!-- ゲームカード表示エリア -->

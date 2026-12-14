@@ -12,7 +12,7 @@
   * 純粋な **HTML5 / CSS3 / Vanilla JS (ES6+)** によるゼロビルド構成を維持してください。
 * **常駐バックエンド/外部データベースの導入禁止**:
   * Express, FastAPI 等の常駐サーバーや、MySQL, PostgreSQL, Firebase 等のデータベースを前提としたコードを追加しないでください。
-  * アプリケーションは GitHub Pages や Cloudflare Pages などの静的ホスティングで完全に稼働する設計を保ってください。
+  * Steam OpenID 2.0 認証および API キー秘匿のためのステートレスな Vercel Serverless Functions（`api/steam/*`）のみを例外として許可し、それ以外の処理は静的配信＋クライアントサイドで完結させてください。
 
 ### 1-2. データとロジックの所在
 * ガチャの組み合わせ計算（`findCombination`）は、**クライアントサイド（ブラウザ内インメモリ）** で完結させます。

@@ -282,3 +282,37 @@ test('サムネイルURLフォールバックテスト: getGameImageCandidates �
   const legacyCandidates = getGameImageCandidates(legacyGame);
   assert.equal(legacyCandidates.length, 2, 'imgがない場合は従来の2パターンが生成されること');
 });
+
+test('Steam所持ゲーム自動除外テスト: ownedGameIds とセッション署名の検証', async () => {
+  const { context } = createAppContext([
+    { id: 101, title: 'Owned Game 1', price: 300, ja: true },
+    { id: 102, title: 'Owned Game 2', price: 400, ja: true },
+    { id: 103, title: 'Unowned Game', price: 350, ja: true }
+  ]);
+
+  // 所持ゲームを登録
+  vm.runInContext('ownedGameIds.add(101); ownedGameIds.add(102);', context);
+
+  // 除外ON時は未所持ゲーム(103)のみ選ばれること
+  const filteredCombo = context.findCombination(1, 500, false, true);
+  assert.equal(filteredCombo.length, 1);
+  assert.equal(filteredCombo[0].id, 103, '所持ゲームが除外され未所持ゲームのみ選ばれること');
+
+  // 1本再抽選でも所持ゲームは選ばれないこと
+  const replacement = context.findReplacementGame([{ id: 103, title: 'Unowned Game', price: 350, ja: true }], 0, 500, false, new Set([103]), true);
+  assert.equal(replacement, null, '未所持の代替候補がない場合はnullになること');
+
+  // セッション署名・検証ヘルパーの動作確認
+  const sessionMod = await import('../api/steam/_session.js');
+  const token = sessionMod.signSteamId('76561198000000000', 'test-secret-key-32-chars-minimum');
+  assert.equal(
+    sessionMod.verifySessionToken(token, 'test-secret-key-32-chars-minimum'),
+    '76561198000000000',
+    '正しいシークレットでSteamIDが復元されること'
+  );
+  assert.equal(
+    sessionMod.verifySessionToken(token, 'wrong-secret'),
+    null,
+    '不正なシークレットでは検証失敗になること'
+  );
+});

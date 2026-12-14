@@ -277,13 +277,112 @@ body {
   border: 1px solid rgba(102, 192, 244, 0.2);
 }
 
-/* フィルターオプションバー */
+/* フィルター・アカウント連携バー */
 .options-bar {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: -8px;
+}
+
+.filter-options-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.steam-auth-area[hidden],
+.btn-steam-login[hidden],
+.steam-profile-box[hidden],
+.checkbox-option[hidden] {
+  display: none;
+}
+
+.btn-steam-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(102, 192, 244, 0.12);
+  border: 1px solid rgba(102, 192, 244, 0.3);
+  color: var(--steam-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.btn-steam-login:hover {
+  background: rgba(102, 192, 244, 0.22);
+  border-color: var(--steam-blue);
+  color: var(--text-main);
+}
+
+.steam-profile-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(20, 27, 36, 0.75);
+  border: 1px solid var(--card-border);
+  font-size: 0.78rem;
+}
+
+.steam-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.steam-user-name {
+  color: var(--text-main);
+  font-weight: 700;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.steam-owned-badge {
+  color: var(--price-green);
+  background: var(--price-bg);
+  border: 1px solid var(--price-border);
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.steam-owned-badge.is-private {
+  color: var(--text-sub);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.btn-steam-logout {
+  background: transparent;
+  border: none;
+  color: var(--text-sub);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.btn-steam-logout:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .checkbox-option {

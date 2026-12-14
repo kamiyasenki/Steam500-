@@ -4,6 +4,7 @@ let games = [];
 let selectedCount = 1;
 let selectedBudget = 500;
 let onlyJapanese = false;
+let excludeOwned = true;
 let isAnimating = false;
 let hasDrawn = false;
 let gachaHistory = [];
@@ -11,6 +12,7 @@ let isHistoryOpen = false;
 let lastResult = null;
 let copyFeedbackTimer = null;
 const excludedGameIds = new Set();
+const ownedGameIds = new Set();
 
 const HISTORY_STORAGE_KEY = 'steam_gacha_history_v1';
 const JAPANESE_ONLY_STORAGE_KEY = 'steam_gacha_ja_only_v1';
@@ -28,6 +30,15 @@ const countDropdownBtn = document.getElementById('countDropdownBtn');
 const countDropdownLabel = document.getElementById('countDropdownLabel');
 const countMenu = document.getElementById('countMenu');
 const japaneseOnlyCheckbox = document.getElementById('japaneseOnlyCheckbox');
+const excludeOwnedOption = document.getElementById('excludeOwnedOption');
+const excludeOwnedCheckbox = document.getElementById('excludeOwnedCheckbox');
+const steamAuthArea = document.getElementById('steamAuthArea');
+const steamLoginButton = document.getElementById('steamLoginButton');
+const steamProfileBox = document.getElementById('steamProfileBox');
+const steamAvatar = document.getElementById('steamAvatar');
+const steamUserName = document.getElementById('steamUserName');
+const steamOwnedBadge = document.getElementById('steamOwnedBadge');
+const steamLogoutButton = document.getElementById('steamLogoutButton');
 const summaryTotal = document.getElementById('summaryTotal');
 const summaryRem = document.getElementById('summaryRem');
 const cardArea = document.getElementById('cardArea');
@@ -141,11 +152,105 @@ async function init() {
     });
   }
 
+  if (excludeOwnedCheckbox) {
+    excludeOwnedCheckbox.addEventListener('change', () => {
+      if (isAnimating) {
+        excludeOwnedCheckbox.checked = excludeOwned;
+        return;
+      }
+      excludeOwned = excludeOwnedCheckbox.checked;
+      if (hasDrawn) {
+        drawGacha();
+      }
+    });
+  }
+
+  if (steamLogoutButton) {
+    steamLogoutButton.addEventListener('click', logoutSteam);
+  }
+
   loadHistory();
   renderHistory();
   updateLogoText();
   updateButtonText();
   renderIdleState();
+  loadSteamSession();
+}
+
+// Steamログイン状態・所持ゲームの取得（静的環境でAPIがない場合は静かにスキップ）
+async function loadSteamSession() {
+  if (typeof window === 'undefined' || !window.location || !/^https?:$/.test(window.location.protocol)) {
+    return;
+  }
+
+  try {
+    const res = await fetch('/api/steam/me', { credentials: 'same-origin' });
+    if (!res.ok) return;
+
+    const data = await res.json();
+    if (!steamAuthArea) return;
+    steamAuthArea.hidden = false;
+
+    if (!data.loggedIn) {
+      if (steamLoginButton) steamLoginButton.hidden = false;
+      if (steamProfileBox) steamProfileBox.hidden = true;
+      if (excludeOwnedOption) excludeOwnedOption.hidden = true;
+      return;
+    }
+
+    if (steamLoginButton) steamLoginButton.hidden = true;
+    if (steamProfileBox) steamProfileBox.hidden = false;
+    if (steamUserName) {
+      steamUserName.textContent = data.personaName || 'Steam User';
+    }
+    if (steamAvatar && typeof data.avatar === 'string' && data.avatar.startsWith('https://')) {
+      steamAvatar.src = data.avatar;
+      steamAvatar.hidden = false;
+    }
+
+    ownedGameIds.clear();
+    if (Array.isArray(data.ownedAppIds)) {
+      data.ownedAppIds.forEach(id => {
+        if (typeof id === 'number') ownedGameIds.add(id);
+      });
+    }
+
+    if (steamOwnedBadge) {
+      if (data.isPrivate) {
+        steamOwnedBadge.textContent = 'ゲーム詳細が非公開';
+        steamOwnedBadge.classList.add('is-private');
+      } else {
+        steamOwnedBadge.textContent = `所持 ${ownedGameIds.size.toLocaleString()}本`;
+        steamOwnedBadge.classList.remove('is-private');
+      }
+    }
+
+    if (excludeOwnedOption) {
+      excludeOwnedOption.hidden = data.isPrivate || ownedGameIds.size === 0;
+    }
+  } catch (err) {
+    console.warn('Steamセッション確認をスキップしました:', err);
+  }
+}
+
+// Steamログアウト
+async function logoutSteam() {
+  try {
+    await fetch('/api/steam/logout', { method: 'POST', credentials: 'same-origin' });
+  } catch (err) {
+    console.warn('Steamログアウト通信エラー:', err);
+  }
+  ownedGameIds.clear();
+  if (steamLoginButton) steamLoginButton.hidden = false;
+  if (steamProfileBox) steamProfileBox.hidden = true;
+  if (steamAvatar) {
+    steamAvatar.hidden = true;
+    steamAvatar.src = '';
+  }
+  if (excludeOwnedOption) excludeOwnedOption.hidden = true;
+  if (hasDrawn) {
+    drawGacha();
+  }
 }
 
 // 日本語フィルター設定の読み込み・保存
@@ -367,12 +472,20 @@ function findPairInWindow(arr, minSum, maxSumExclusive, usedIds) {
   return pairs.length > 0 ? pairs[Math.floor(Math.random() * pairs.length)] : null;
 }
 
+// 抽選対象ゲームかどうかの共通判定
+function isEligibleGame(game, maxBudget, jaOnly, excludeOwnedFlag) {
+  if (game.price <= 0 || game.price >= maxBudget) return false;
+  if (jaOnly && game.ja !== true) return false;
+  if (excludeOwnedFlag && ownedGameIds.has(game.id)) return false;
+  return true;
+}
+
 // 指定された予算の99%以上（上限未満）の組み合わせを探索
-function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanese) {
+function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanese, excludeOwnedFlag = excludeOwned) {
   if (count <= 0) return [];
 
   const eligible = games
-    .filter(g => g.price > 0 && g.price < maxBudget && (!jaOnly || g.ja === true))
+    .filter(g => isEligibleGame(g, maxBudget, jaOnly, excludeOwnedFlag))
     .sort((a, b) => a.price - b.price);
   if (eligible.length === 0) return [];
 
@@ -624,7 +737,14 @@ function createGameCardElement(game, slotIndex = 0) {
 }
 
 // 1本だけ再抽選する代替ゲームを探索
-function findReplacementGame(combo, replaceIndex, maxBudget = selectedBudget, jaOnly = onlyJapanese, excludedIds = excludedGameIds) {
+function findReplacementGame(
+  combo,
+  replaceIndex,
+  maxBudget = selectedBudget,
+  jaOnly = onlyJapanese,
+  excludedIds = excludedGameIds,
+  excludeOwnedFlag = excludeOwned
+) {
   if (!Array.isArray(combo) || replaceIndex < 0 || replaceIndex >= combo.length) return null;
 
   const othersTotal = combo.reduce((sum, g, idx) => (idx === replaceIndex ? sum : sum + g.price), 0);
@@ -635,11 +755,9 @@ function findReplacementGame(combo, replaceIndex, maxBudget = selectedBudget, ja
   const candidates = games
     .filter(
       g =>
-        g.price > 0 &&
-        g.price < remainingBudget &&
+        isEligibleGame(g, remainingBudget, jaOnly, excludeOwnedFlag) &&
         !usedIds.has(g.id) &&
-        !excludedIds.has(g.id) &&
-        (!jaOnly || g.ja === true)
+        !excludedIds.has(g.id)
     )
     .sort((a, b) => a.price - b.price);
 
@@ -658,12 +776,12 @@ function findReplacementGame(combo, replaceIndex, maxBudget = selectedBudget, ja
 async function rerollSingleCard(slotIndex) {
   if (isAnimating || !lastResult || !lastResult.combo[slotIndex]) return;
 
-  const { combo, budget, jaOnly } = lastResult;
+  const { combo, budget, jaOnly, excludeOwnedFlag } = lastResult;
   const oldGame = combo[slotIndex];
   const nextExcluded = new Set(excludedGameIds);
   nextExcluded.add(oldGame.id);
 
-  const replacement = findReplacementGame(combo, slotIndex, budget, jaOnly, nextExcluded);
+  const replacement = findReplacementGame(combo, slotIndex, budget, jaOnly, nextExcluded, excludeOwnedFlag);
   const targetCard = cardArea.children[slotIndex];
 
   if (!replacement) {
@@ -700,7 +818,7 @@ async function rerollSingleCard(slotIndex) {
     cardArea.replaceChild(newCard, slot);
   }
 
-  lastResult = { combo: updatedCombo, budget, jaOnly };
+  lastResult = { combo: updatedCombo, budget, jaOnly, excludeOwnedFlag };
   updateSummary(updatedCombo, true, budget);
   updateShareArea(updatedCombo, budget);
   replaceLatestHistoryEntry(updatedCombo, budget);
@@ -721,7 +839,8 @@ async function drawGacha() {
 
   const currentBudget = selectedBudget;
   const currentJaOnly = onlyJapanese;
-  const combo = findCombination(selectedCount, currentBudget, currentJaOnly);
+  const currentExcludeOwned = excludeOwned;
+  const combo = findCombination(selectedCount, currentBudget, currentJaOnly, currentExcludeOwned);
 
   if (combo.length === 0) {
     summaryTotal.textContent = '¥0';
@@ -763,7 +882,7 @@ async function drawGacha() {
   }
 
   hasDrawn = true;
-  lastResult = { combo, budget: currentBudget, jaOnly: currentJaOnly };
+  lastResult = { combo, budget: currentBudget, jaOnly: currentJaOnly, excludeOwnedFlag: currentExcludeOwned };
   updateShareArea(combo, currentBudget);
   saveHistoryEntry(combo, currentBudget);
   renderHistory();
