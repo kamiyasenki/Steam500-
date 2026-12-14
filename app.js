@@ -305,29 +305,97 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, actualMs));
 }
 
-// 指定された予算ギリギリ（上限未満）の組み合わせを探索
+function lowerBoundPrice(arr, targetPrice) {
+  let lo = 0;
+  let hi = arr.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (arr[mid].price < targetPrice) lo = mid + 1;
+    else hi = mid;
+  }
+  return lo;
+}
+
+function pickRandomUnusedInRange(arr, lo, hi, usedIds) {
+  const len = hi - lo;
+  if (len <= 0) return null;
+  if (len <= 16) {
+    const pool = [];
+    for (let idx = lo; idx < hi; idx++) {
+      if (!usedIds.has(arr[idx].id)) pool.push(arr[idx]);
+    }
+    return pool.length > 0 ? pool[Math.floor(Math.random() * pool.length)] : null;
+  }
+  for (let t = 0; t < 12; t++) {
+    const candidate = arr[lo + Math.floor(Math.random() * len)];
+    if (!usedIds.has(candidate.id)) return candidate;
+  }
+  for (let idx = lo; idx < hi; idx++) {
+    if (!usedIds.has(arr[idx].id)) return arr[idx];
+  }
+  return null;
+}
+
+function findPairInWindow(arr, minSum, maxSumExclusive, usedIds) {
+  let left = 0;
+  let right = arr.length - 1;
+  const pairs = [];
+
+  while (left < right) {
+    if (usedIds.has(arr[left].id)) {
+      left++;
+      continue;
+    }
+    if (usedIds.has(arr[right].id)) {
+      right--;
+      continue;
+    }
+
+    const sum = arr[left].price + arr[right].price;
+    if (sum < minSum) {
+      left++;
+    } else if (sum >= maxSumExclusive) {
+      right--;
+    } else {
+      pairs.push([arr[left], arr[right]]);
+      if (pairs.length >= 24) break;
+      if (Math.random() < 0.5) left++;
+      else right--;
+    }
+  }
+
+  return pairs.length > 0 ? pairs[Math.floor(Math.random() * pairs.length)] : null;
+}
+
+// 指定された予算の99%以上（上限未満）の組み合わせを探索
 function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanese) {
+  if (count <= 0) return [];
+
   const eligible = games
     .filter(g => g.price > 0 && g.price < maxBudget && (!jaOnly || g.ja === true))
     .sort((a, b) => a.price - b.price);
   if (eligible.length === 0) return [];
 
-  // 1本の場合: 予算上限に近い価格帯（90% -> 80% -> 65% -> 45% -> 全体）からランダム選出
+  const minTarget = Math.ceil(maxBudget * 0.99 - 1e-9);
+
+  // 1本の場合: 予算上限99%以上を最優先（フォールバック: 90% -> 80% -> 65% -> 45% -> 全体）
   if (count === 1) {
-    const thresholds = [0.9, 0.8, 0.65, 0.45, 0];
+    const thresholds = [0.99, 0.9, 0.8, 0.65, 0.45, 0];
     for (const ratio of thresholds) {
-      const pool = eligible.filter(g => g.price >= maxBudget * ratio);
-      if (pool.length > 0) {
-        return [pool[Math.floor(Math.random() * pool.length)]];
+      const startIdx = lowerBoundPrice(eligible, Math.ceil(maxBudget * ratio - 1e-9));
+      if (startIdx < eligible.length) {
+        return [eligible[startIdx + Math.floor(Math.random() * (eligible.length - startIdx))]];
       }
     }
   }
 
   const minPriceInPool = eligible[0].price;
+  const maxPriceInPool = eligible[eligible.length - 1].price;
+  const near99Combos = [];
   const validCombos = [];
-  const SAMPLE_TRIALS = 60;
+  const SAMPLE_TRIALS = 80;
 
-  // 複数本の場合: 序盤は均等付近、最終スロットは残り予算ギリギリを狙うマルチサンプリング
+  // 複数本の場合: 序盤は均等付近、最終スロットは合計99%以上〜予算未満を狙うマルチサンプリング
   for (let attempt = 0; attempt < SAMPLE_TRIALS; attempt++) {
     const selected = [];
     const usedIds = new Set();
@@ -339,48 +407,112 @@ function findCombination(count, maxBudget = selectedBudget, jaOnly = onlyJapanes
       const remainingBudget = maxBudget - currentTotal;
       const maxForThis = remainingBudget - ((remainingSlots - 1) * minPriceInPool);
 
-      const candidates = eligible.filter(g => !usedIds.has(g.id) && g.price < maxForThis);
-      if (candidates.length === 0) {
-        failed = true;
-        break;
-      }
-
-      let pool;
       if (i === count - 1) {
-        // 最終スロット: 残り予算の80%以上 -> 60%以上 -> 最大価格付近の上位候補から選出
-        const tight = candidates.filter(g => g.price >= remainingBudget * 0.8);
-        const mid = tight.length > 0 ? tight : candidates.filter(g => g.price >= remainingBudget * 0.6);
-        pool = mid.length > 0 ? mid : candidates.slice(-Math.min(8, candidates.length));
+        const minNeeded = minTarget - currentTotal;
+        const hi = lowerBoundPrice(eligible, maxForThis);
+        const lo99 = Math.min(hi, lowerBoundPrice(eligible, minNeeded));
+        const exactPick = pickRandomUnusedInRange(eligible, lo99, hi, usedIds);
+        if (exactPick) {
+          selected.push(exactPick);
+          usedIds.add(exactPick.id);
+          currentTotal += exactPick.price;
+        } else {
+          const tightLo = Math.min(hi, lowerBoundPrice(eligible, Math.ceil(remainingBudget * 0.8)));
+          const fallbackPick =
+            pickRandomUnusedInRange(eligible, tightLo, hi, usedIds) ||
+            pickRandomUnusedInRange(eligible, 0, hi, usedIds);
+          if (!fallbackPick) {
+            failed = true;
+            break;
+          }
+          selected.push(fallbackPick);
+          usedIds.add(fallbackPick.id);
+          currentTotal += fallbackPick.price;
+        }
       } else {
-        // 序盤スロット: 1本あたりの期待平均額の 0.5〜1.45倍 付近を優先してバランスを取る
-        const ideal = remainingBudget / remainingSlots;
-        const band = candidates.filter(g => g.price >= ideal * 0.5 && g.price <= ideal * 1.45);
-        pool = band.length > 0 ? band : candidates;
-      }
+        const minForThis = Math.max(1, minTarget - currentTotal - ((remainingSlots - 1) * maxPriceInPool));
+        const lo = lowerBoundPrice(eligible, minForThis);
+        const hi = lowerBoundPrice(eligible, maxForThis);
+        if (lo >= hi) {
+          failed = true;
+          break;
+        }
 
-      const pick = pool[Math.floor(Math.random() * pool.length)];
-      selected.push(pick);
-      usedIds.add(pick.id);
-      currentTotal += pick.price;
+        const ideal = remainingBudget / remainingSlots;
+        const bandLo = Math.max(lo, lowerBoundPrice(eligible, Math.floor(ideal * 0.45)));
+        const bandHi = Math.min(hi, lowerBoundPrice(eligible, Math.ceil(ideal * 1.55) + 1));
+
+        const pick =
+          pickRandomUnusedInRange(eligible, bandLo, bandHi, usedIds) ||
+          pickRandomUnusedInRange(eligible, lo, hi, usedIds);
+        if (!pick) {
+          failed = true;
+          break;
+        }
+
+        selected.push(pick);
+        usedIds.add(pick.id);
+        currentTotal += pick.price;
+      }
     }
 
     if (!failed && currentTotal < maxBudget && selected.length === count) {
-      validCombos.push({ combo: selected, total: currentTotal });
+      if (currentTotal >= minTarget) {
+        near99Combos.push(selected);
+        if (near99Combos.length >= 10) {
+          return near99Combos[Math.floor(Math.random() * near99Combos.length)];
+        }
+      } else {
+        validCombos.push({ combo: selected, total: currentTotal });
+      }
+    }
+  }
+
+  if (near99Combos.length > 0) {
+    return near99Combos[Math.floor(Math.random() * near99Combos.length)];
+  }
+
+  // ランダムサンプリングで99%以上に届かなかった場合、2-sum探索で確実に99%以上を狙う
+  if (count >= 2) {
+    const pairTrials = count === 2 ? 1 : 60;
+    for (let attempt = 0; attempt < pairTrials; attempt++) {
+      const selected = [];
+      const usedIds = new Set();
+      let currentTotal = 0;
+      let failed = false;
+
+      for (let i = 0; i < count - 2; i++) {
+        const remainingSlots = count - i;
+        const remainingBudget = maxBudget - currentTotal;
+        const maxForThis = remainingBudget - ((remainingSlots - 1) * minPriceInPool);
+        const minForThis = Math.max(1, minTarget - currentTotal - ((remainingSlots - 1) * maxPriceInPool));
+        const lo = lowerBoundPrice(eligible, minForThis);
+        const hi = lowerBoundPrice(eligible, maxForThis);
+        const pick = pickRandomUnusedInRange(eligible, lo, hi, usedIds);
+        if (!pick) {
+          failed = true;
+          break;
+        }
+        selected.push(pick);
+        usedIds.add(pick.id);
+        currentTotal += pick.price;
+      }
+
+      if (!failed) {
+        const pair = findPairInWindow(
+          eligible,
+          minTarget - currentTotal,
+          maxBudget - currentTotal,
+          usedIds
+        );
+        if (pair) {
+          return [...selected, ...pair];
+        }
+      }
     }
   }
 
   if (validCombos.length > 0) {
-    // 予算の90%以上に到達した組があればその中からランダムに1組（ギリギリ感と多様性を両立）
-    const nearBudget = validCombos.filter(c => c.total >= maxBudget * 0.9);
-    if (nearBudget.length > 0) {
-      return nearBudget[Math.floor(Math.random() * nearBudget.length)].combo;
-    }
-
-    const goodBudget = validCombos.filter(c => c.total >= maxBudget * 0.75);
-    if (goodBudget.length > 0) {
-      return goodBudget[Math.floor(Math.random() * goodBudget.length)].combo;
-    }
-
     validCombos.sort((a, b) => b.total - a.total);
     const topSlice = validCombos.slice(0, Math.min(3, validCombos.length));
     return topSlice[Math.floor(Math.random() * topSlice.length)].combo;
@@ -513,7 +645,9 @@ function findReplacementGame(combo, replaceIndex, maxBudget = selectedBudget, ja
 
   if (candidates.length === 0) return null;
 
-  const tight = candidates.filter(g => g.price >= remainingBudget * 0.8);
+  const minTarget = Math.ceil(maxBudget * 0.99 - 1e-9);
+  const tight99 = candidates.filter(g => othersTotal + g.price >= minTarget);
+  const tight = tight99.length > 0 ? tight99 : candidates.filter(g => g.price >= remainingBudget * 0.8);
   const mid = tight.length > 0 ? tight : candidates.filter(g => g.price >= remainingBudget * 0.6);
   const pool = mid.length > 0 ? mid : candidates.slice(-Math.min(8, candidates.length));
 

@@ -117,9 +117,13 @@ test('組み合わせ探索テスト: 全予算(500/1000/3000/5000円) × 1〜4�
         // 本数の一致
         assert.equal(combo.length, count, `指定本数 (${count}本, 予算${budget}円) と選出数が一致すること`);
 
-        // 合計金額の制約（選択予算未満、0円超）
+        // 合計金額の制約（予算の99%以上〜予算未満）
         const total = combo.reduce((sum, g) => sum + g.price, 0);
         assert.ok(total < budget, `合計金額が${budget}円未満であること: ${total}円 (試行: ${count}本-${trial})`);
+        assert.ok(
+          total >= budget * 0.99,
+          `合計金額が予算の99%以上であること: ${total}円 / ${budget}円 (${((total / budget) * 100).toFixed(2)}%) (試行: ${count}本-${trial})`
+        );
         assert.ok(total > 0, `合計金額が0円より大きいこと: ${total}円`);
         totalSumAcrossTrials += total;
 
@@ -130,8 +134,8 @@ test('組み合わせ探索テスト: 全予算(500/1000/3000/5000円) × 1〜4�
 
       const avgRatio = (totalSumAcrossTrials / trials) / budget;
       assert.ok(
-        avgRatio >= 0.85,
-        `予算ギリギリを狙えていること (予算${budget}円, ${count}本: 平均達成率 ${(avgRatio * 100).toFixed(1)}%)`
+        avgRatio >= 0.99,
+        `予算99%以上を狙えていること (予算${budget}円, ${count}本: 平均達成率 ${(avgRatio * 100).toFixed(2)}%)`
       );
     }
   }
@@ -169,14 +173,22 @@ test('日本語対応フィルターテスト: 初期値OFF・設定保存・除
   const restored = createAppContext(games, { steam_gacha_ja_only_v1: 'true' });
   assert.equal(vm.runInContext('onlyJapanese', restored.context), true, '保存された設定が復元されること');
 
-  // onlyJapanese=true指定時、全予算・全本数でja===trueのみ選出されること
+  // onlyJapanese=true指定時、全予算・全本数でja===trueかつ合計99%以上が選出されること
   const { findCombination } = initial.context;
   for (const budget of [500, 1000, 3000, 5000]) {
     for (let count = 1; count <= 4; count++) {
-      const combo = findCombination(count, budget, true);
-      assert.equal(combo.length, count, `日本語のみフィルタでも${count}本選出できること (予算${budget}円)`);
-      for (const game of combo) {
-        assert.equal(game.ja, true, `選出されたゲームが日本語対応であること: ${game.title}`);
+      for (let trial = 0; trial < 10; trial++) {
+        const combo = findCombination(count, budget, true);
+        assert.equal(combo.length, count, `日本語のみフィルタでも${count}本選出できること (予算${budget}円)`);
+        const total = combo.reduce((sum, g) => sum + g.price, 0);
+        assert.ok(total < budget, `日本語のみフィルタでも予算未満であること: ${total}円 < ${budget}円`);
+        assert.ok(
+          total >= budget * 0.99,
+          `日本語のみフィルタでも予算の99%以上であること: ${total}円 / ${budget}円`
+        );
+        for (const game of combo) {
+          assert.equal(game.ja, true, `選出されたゲームが日本語対応であること: ${game.title}`);
+        }
       }
     }
   }
