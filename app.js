@@ -20,6 +20,7 @@ const MAX_HISTORY_ITEMS = 20;
 const SHARE_SITE_URL = 'https://steamrandompick.vercel.app/';
 
 // DOM要素
+const mainContainer = typeof document.querySelector === 'function' ? document.querySelector('.container') : null;
 const logoText = document.getElementById('logoText');
 const budgetDropdown = document.getElementById('budgetDropdown');
 const budgetDropdownBtn = document.getElementById('budgetDropdownBtn');
@@ -103,6 +104,7 @@ async function init() {
       const budget = parseInt(btn.dataset.budget, 10);
       if (budget === selectedBudget) return;
       selectedBudget = budget;
+      syncCountOptionsForBudget(selectedBudget);
       updateLogoText();
       updateButtonText();
 
@@ -169,6 +171,7 @@ async function init() {
     steamLogoutButton.addEventListener('click', logoutSteam);
   }
 
+  syncCountOptionsForBudget(selectedBudget);
   loadHistory();
   renderHistory();
   updateLogoText();
@@ -305,23 +308,23 @@ function setupDropdown({ container, triggerBtn, menu, labelEl, optionSelector, o
     setOpen(willOpen);
   });
 
-  const options = menu.querySelectorAll(optionSelector);
-  options.forEach(btn => {
-    btn.addEventListener('click', () => {
-      if (isAnimating) return;
-      options.forEach(b => {
-        b.classList.remove('active');
-        b.setAttribute('aria-selected', 'false');
-      });
-      btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
+  menu.addEventListener('click', (e) => {
+    const btn = typeof e.target?.closest === 'function' ? e.target.closest(optionSelector) : null;
+    if (!btn || !menu.contains(btn) || isAnimating) return;
 
-      if (labelEl) {
-        labelEl.textContent = btn.textContent.trim();
-      }
-      setOpen(false);
-      onSelect(btn);
+    const options = menu.querySelectorAll(optionSelector);
+    options.forEach(b => {
+      b.classList.remove('active');
+      b.setAttribute('aria-selected', 'false');
     });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected', 'true');
+
+    if (labelEl) {
+      labelEl.textContent = btn.textContent.trim();
+    }
+    setOpen(false);
+    onSelect(btn);
   });
 }
 
@@ -338,6 +341,46 @@ document.addEventListener('keydown', (e) => {
     closeAllDropdowns();
   }
 });
+
+// 予算に応じた本数範囲を返す
+function getCountRangeForBudget(budget) {
+  return budget === 10000 ? { min: 5, max: 20 } : { min: 1, max: 4 };
+}
+
+// 予算に応じて本数選択肢と選択中本数を同期
+function syncCountOptionsForBudget(budget) {
+  const { min, max } = getCountRangeForBudget(budget);
+  if (selectedCount < min) selectedCount = min;
+  if (selectedCount > max) selectedCount = max;
+
+  if (countDropdownLabel) {
+    countDropdownLabel.textContent = `${selectedCount}本`;
+  }
+
+  if (!countMenu) return;
+  const buttons = [];
+  for (let count = min; count <= max; count++) {
+    const isActive = count === selectedCount;
+    buttons.push(
+      `<button class="dropdown-option count-btn${isActive ? ' active' : ''}" data-count="${count}" role="option" aria-selected="${isActive}" type="button">${count}本</button>`
+    );
+  }
+  countMenu.innerHTML = buttons.join('');
+}
+
+// 本数に応じたカードエリア・コンテナのレイアウトクラスを適用
+function applyLayoutMode(count) {
+  if (cardArea) {
+    cardArea.className = `card-area count-${count}${count >= 5 ? ' count-many' : ''}`;
+  }
+  if (mainContainer && mainContainer.classList) {
+    if (count >= 5) {
+      mainContainer.classList.add('is-wide');
+    } else {
+      mainContainer.classList.remove('is-wide');
+    }
+  }
+}
 
 // ロゴタイトルの更新
 function updateLogoText() {
@@ -386,7 +429,7 @@ function createMysteryCardElement(index, isDrawing = false) {
 // 未抽選（待機）状態を描画
 function renderIdleState() {
   cardArea.innerHTML = '';
-  cardArea.className = `card-area count-${selectedCount}`;
+  applyLayoutMode(selectedCount);
 
   for (let i = 0; i < selectedCount; i++) {
     cardArea.appendChild(createMysteryCardElement(i, false));
@@ -852,7 +895,7 @@ async function drawGacha() {
 
   // 未開封スロットを並べてサマリーをリセット
   cardArea.innerHTML = '';
-  cardArea.className = `card-area count-${selectedCount}`;
+  applyLayoutMode(selectedCount);
   const slots = [];
   for (let i = 0; i < combo.length; i++) {
     const slot = createMysteryCardElement(i, true);
@@ -868,6 +911,7 @@ async function drawGacha() {
   await wait(suspenseDelay);
 
   // 1本ずつ時間差でリビールし、合計金額も段階的に加算
+  const revealDelay = combo.length >= 5 ? Math.max(70, Math.floor(1400 / combo.length)) : 420;
   const revealedGames = [];
   for (let i = 0; i < combo.length; i++) {
     const card = createGameCardElement(combo[i], i);
@@ -877,7 +921,7 @@ async function drawGacha() {
     updateSummary(revealedGames, true, currentBudget);
 
     if (i < combo.length - 1) {
-      await wait(420);
+      await wait(revealDelay);
     }
   }
 
@@ -1096,7 +1140,11 @@ function buildShareText(combo, budget = selectedBudget) {
   if (!Array.isArray(combo) || combo.length === 0) return '';
   const total = combo.reduce((sum, g) => sum + g.price, 0);
   const header = `Steam ${budget.toLocaleString()}円ガチャで${combo.length}本引いた！（合計 ¥${total.toLocaleString()}）`;
-  const lines = combo.map(g => `・${truncateTitle(g.title)} (¥${g.price.toLocaleString()})`);
+  const maxListed = combo.length >= 5 ? 4 : combo.length;
+  const lines = combo.slice(0, maxListed).map(g => `・${truncateTitle(g.title)} (¥${g.price.toLocaleString()})`);
+  if (combo.length > maxListed) {
+    lines.push(`…ほか${combo.length - maxListed}本`);
+  }
   return `${header}\n${lines.join('\n')}\n#Steamガチャ\n${SHARE_SITE_URL}`;
 }
 

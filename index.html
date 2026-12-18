@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Steam 500円ガチャ</title>
-  <meta name="description" content="予算（500円〜5,000円）未満になるSteamゲームの組み合わせをランダムに選出するガチャです。">
+  <meta name="description" content="予算（500円〜10,000円）未満になるSteamゲームの組み合わせをランダムに選出するガチャです。">
   <meta property="og:title" content="Steam 500円ガチャ">
-  <meta property="og:description" content="予算（500円〜5,000円）未満になるSteamゲームの組み合わせをランダムに選出するガチャです。">
+  <meta property="og:description" content="予算（500円〜10,000円）未満になるSteamゲームの組み合わせをランダムに選出するガチャです。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://steamrandompick.vercel.app/">
   <meta name="twitter:card" content="summary">
@@ -53,10 +53,12 @@
               type="button">¥3,000</button>
             <button class="dropdown-option budget-btn" data-budget="5000" role="option" aria-selected="false"
               type="button">¥5,000</button>
+            <button class="dropdown-option budget-btn" data-budget="10000" role="option" aria-selected="false"
+              type="button">¥10,000</button>
           </div>
         </div>
 
-        <!-- 本数選択ドロップダウン (1〜4本) -->
+        <!-- 本数選択ドロップダウン -->
         <div class="dropdown" id="countDropdown">
           <button id="countDropdownBtn" class="dropdown-trigger dropdown-trigger-count" type="button"
             aria-haspopup="listbox" aria-expanded="false" aria-controls="countMenu" aria-label="組み合わせる本数を選択">

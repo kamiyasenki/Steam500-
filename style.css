@@ -66,6 +66,11 @@ body {
   gap: 20px;
   position: relative;
   z-index: 1;
+  transition: max-width 0.25s ease;
+}
+
+.container.is-wide {
+  max-width: 1120px;
 }
 
 /* ヘッダー */
@@ -163,6 +168,8 @@ body {
   top: calc(100% + 6px);
   right: 0;
   min-width: 124px;
+  max-height: 280px;
+  overflow-y: auto;
   background: var(--card-bg);
   border: 1px solid var(--card-hover-border);
   border-radius: 10px;
@@ -473,6 +480,24 @@ body {
 .card-area.count-3,
 .card-area.count-4 {
   grid-template-columns: repeat(2, 1fr);
+}
+
+.card-area.count-many {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.card-area.count-many .mystery-card {
+  min-height: 185px;
+}
+
+.card-area.count-many .card-content {
+  padding: 12px;
+  gap: 10px;
+}
+
+.card-area.count-many .game-title {
+  font-size: 0.92rem;
 }
 
 .card-area.fade-out {
@@ -893,6 +918,18 @@ body {
 }
 
 /* レスポンシブ対応 */
+@media (max-width: 960px) {
+  .card-area.count-many {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .card-area.count-many {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 600px) {
   body {
     padding: 16px;
@@ -920,7 +957,8 @@ body {
 
   .card-area.count-2,
   .card-area.count-3,
-  .card-area.count-4 {
+  .card-area.count-4,
+  .card-area.count-many {
     grid-template-columns: 1fr;
   }
 

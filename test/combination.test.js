@@ -74,6 +74,7 @@ function createAppContext(customGames = games, initialStorage = {}) {
     localStorage: localStorageMock,
     document: {
       getElementById: () => mockElement,
+      querySelector: () => mockElement,
       createElement: () => mockElement,
       addEventListener: () => {},
       body: mockElement
@@ -256,6 +257,60 @@ test('1本再抽選テスト: findReplacementGame の予算・重複・除外・
     new Set([1])
   );
   assert.equal(none, null, '候補が存在しない場合はnullを返すこと');
+});
+
+test('10,000円モードテスト: 5〜20本の組み合わせ探索・日本語フィルタ・再抽選・共有テキスト検証', () => {
+  const { context } = createAppContext();
+  const { findCombination, findReplacementGame, buildShareText, syncCountOptionsForBudget } = context;
+
+  // 予算に応じた本数レンジの自動補正
+  vm.runInContext('selectedCount = 1;', context);
+  syncCountOptionsForBudget(10000);
+  assert.equal(vm.runInContext('selectedCount', context), 5, '10,000円選択時は最小5本に補正されること');
+
+  vm.runInContext('selectedCount = 12;', context);
+  syncCountOptionsForBudget(5000);
+  assert.equal(vm.runInContext('selectedCount', context), 4, '5,000円以下選択時は最大4本に補正されること');
+
+  // 5〜20本の全本数で通常・日本語のみの組み合わせ探索が成功すること
+  const budget = 10000;
+  for (let count = 5; count <= 20; count++) {
+    for (const jaOnly of [false, true]) {
+      const trials = 10;
+      for (let trial = 0; trial < trials; trial++) {
+        const combo = findCombination(count, budget, jaOnly);
+        assert.equal(combo.length, count, `10,000円(${jaOnly ? '日本語のみ' : '全体'})で${count}本選出できること`);
+
+        const total = combo.reduce((sum, g) => sum + g.price, 0);
+        assert.ok(total < budget, `合計金額が10,000円未満であること: ${total}円`);
+        assert.ok(
+          total >= budget * 0.99,
+          `合計金額が9,900円以上であること: ${total}円 (${count}本, jaOnly=${jaOnly})`
+        );
+
+        const ids = new Set(combo.map(g => g.id));
+        assert.equal(ids.size, count, `ID重複がないこと: ${count}本`);
+        if (jaOnly) {
+          for (const g of combo) {
+            assert.equal(g.ja, true, `日本語対応ゲームのみ選ばれること: ${g.title}`);
+          }
+        }
+      }
+    }
+  }
+
+  // 1本再抽選（10本選択時）
+  const combo10 = findCombination(10, budget, false);
+  const replaced = findReplacementGame(combo10, 5, budget, false, new Set([combo10[5].id]));
+  assert.ok(replaced !== null, '10,000円モード10本でも代替ゲームが見つかること');
+  const othersTotal = combo10.reduce((sum, g, idx) => (idx === 5 ? sum : sum + g.price), 0);
+  assert.ok(othersTotal + replaced.price < budget, '差し替え後の合計が10,000円未満であること');
+  assert.ok(!combo10.some(g => g.id === replaced.id), '既存スロットと重複しないこと');
+
+  // SNS共有テキスト（5本以上は省略表記になること）
+  const shareText = buildShareText(combo10, budget);
+  assert.ok(shareText.includes('10,000円ガチャで10本引いた！'), '予算と本数が含まれること');
+  assert.ok(shareText.includes('…ほか6本'), '5本以上の場合は先頭4本＋ほかN本に省略されること');
 });
 
 test('サムネイルURLフォールバックテスト: getGameImageCandidates の候補生成検証', () => {
