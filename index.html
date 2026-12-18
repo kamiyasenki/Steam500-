@@ -19,8 +19,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body data-season="default">
   <div class="background-glow"></div>
+  <div class="season-backdrop" id="seasonBackdrop" aria-hidden="true"></div>
 
   <main class="container">
     <header class="header">
@@ -82,6 +83,13 @@
         </div>
       </div>
     </header>
+
+    <!-- 季節セール雰囲気バッジ -->
+    <div id="seasonBanner" class="season-banner" hidden>
+      <span id="seasonBannerIcon" class="season-banner-icon" aria-hidden="true"></span>
+      <span id="seasonBannerTitle" class="season-banner-title"></span>
+      <span id="seasonBannerSub" class="season-banner-sub"></span>
+    </div>
 
     <!-- 合計金額バッジ -->
     <div class="summary-bar">

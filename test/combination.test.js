@@ -394,3 +394,27 @@ test('レアドロップ判定とカード強調生成: isOverwhelmingGame と c
   assert.ok(!normalCard.className.includes('is-rare'), '通常カードには is-rare クラスが付与されないこと');
   assert.ok(!normalCard.innerHTML.includes('rare-badge'), '通常カードには rare-badge が描画されないこと');
 });
+
+
+test('季節セールテーマ自動判定: getActiveSaleSeason / applySeasonTheme', () => {
+  const { context } = createAppContext();
+  const { getActiveSaleSeason, applySeasonTheme } = context;
+
+  // セール期間内の判定（2026冬・2027春夏秋冬）
+  assert.equal(getActiveSaleSeason('2026-12-20T12:00:00+09:00'), 'winter', '2026年ウィンターセール期間中は winter');
+  assert.equal(getActiveSaleSeason('2027-03-20T12:00:00+09:00'), 'spring', '2027年スプリングセール期間中は spring');
+  assert.equal(getActiveSaleSeason('2027-07-01T12:00:00+09:00'), 'summer', '2027年サマーセール期間中は summer');
+  assert.equal(getActiveSaleSeason('2027-11-26T12:00:00+09:00'), 'autumn', '2027年オータムセール期間中は autumn');
+
+  // 境界値・期間外の判定（期間外は必ず default）
+  assert.equal(getActiveSaleSeason('2026-12-18T02:59:59+09:00'), 'default', '開始直前は default');
+  assert.equal(getActiveSaleSeason('2027-01-05T03:00:00+09:00'), 'default', '終了時刻ちょうどは default');
+  assert.equal(getActiveSaleSeason('2027-05-01T12:00:00+09:00'), 'default', '大型セール期間外は default');
+
+  // 期間内と期間外で body.dataset.season が自動反映されること
+  assert.equal(applySeasonTheme('2027-05-01T12:00:00+09:00'), 'default');
+  assert.equal(context.document.body.dataset.season, 'default', 'セール期間外は body.dataset.season が default になること');
+
+  assert.equal(applySeasonTheme('2026-12-20T12:00:00+09:00'), 'winter');
+  assert.equal(context.document.body.dataset.season, 'winter', 'セール期間中は body.dataset.season が対象季節になること');
+});

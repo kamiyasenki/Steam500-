@@ -19,6 +19,34 @@ const JAPANESE_ONLY_STORAGE_KEY = 'steam_gacha_ja_only_v1';
 const MAX_HISTORY_ITEMS = 20;
 const SHARE_SITE_URL = 'https://steamrandompick.vercel.app/';
 
+const SEASON_CONFIG = {
+  spring: {
+    icon: '🌸',
+    title: 'SPRING SALE',
+  },
+  summer: {
+    icon: '☀️',
+    title: 'SUMMER SALE',
+  },
+  autumn: {
+    icon: '🍂',
+    title: 'AUTUMN SALE',
+  },
+  winter: {
+    icon: '❄️',
+    title: 'WINTER SALE',
+  }
+};
+
+// Steam大型セールスケジュール (JST基準)自動では更新されない
+const SEASONAL_SALE_SCHEDULES = [
+  { season: 'winter', start: '2026-12-18T03:00:00+09:00', end: '2027-01-05T03:00:00+09:00' },
+  { season: 'spring', start: '2027-03-19T02:00:00+09:00', end: '2027-03-26T02:00:00+09:00' },
+  { season: 'summer', start: '2027-06-25T02:00:00+09:00', end: '2027-07-09T02:00:00+09:00' },
+  { season: 'autumn', start: '2027-11-24T03:00:00+09:00', end: '2027-12-01T03:00:00+09:00' },
+  { season: 'winter', start: '2027-12-17T03:00:00+09:00', end: '2028-01-04T03:00:00+09:00' }
+];
+
 // DOM要素
 const mainContainer = typeof document.querySelector === 'function' ? document.querySelector('.container') : null;
 const logoText = document.getElementById('logoText');
@@ -30,6 +58,11 @@ const countDropdown = document.getElementById('countDropdown');
 const countDropdownBtn = document.getElementById('countDropdownBtn');
 const countDropdownLabel = document.getElementById('countDropdownLabel');
 const countMenu = document.getElementById('countMenu');
+const seasonBanner = document.getElementById('seasonBanner');
+const seasonBannerIcon = document.getElementById('seasonBannerIcon');
+const seasonBannerTitle = document.getElementById('seasonBannerTitle');
+const seasonBannerSub = document.getElementById('seasonBannerSub');
+const seasonBackdrop = document.getElementById('seasonBackdrop');
 const japaneseOnlyCheckbox = document.getElementById('japaneseOnlyCheckbox');
 const excludeOwnedOption = document.getElementById('excludeOwnedOption');
 const excludeOwnedCheckbox = document.getElementById('excludeOwnedCheckbox');
@@ -136,6 +169,9 @@ async function init() {
       }
     }
   });
+
+  // セール期間に応じた季節テーマの自動適用（期間外はdefault）
+  applySeasonTheme();
 
   // 日本語対応フィルター設定の復元とイベント設定
   loadJapaneseFilterPreference();
@@ -281,6 +317,81 @@ function saveJapaneseFilterPreference(enabled) {
   } catch (err) {
     console.warn('日本語フィルター設定の保存に失敗しました:', err);
   }
+}
+
+// 季節テーマ判定・制御（大型セール期間外は常に default）
+function getActiveSaleSeason(now = new Date()) {
+  const timestamp = now instanceof Date ? now.getTime() : new Date(now).getTime();
+  if (Number.isNaN(timestamp)) return 'default';
+
+  for (const entry of SEASONAL_SALE_SCHEDULES) {
+    const startMs = Date.parse(entry.start);
+    const endMs = Date.parse(entry.end);
+    if (!Number.isNaN(startMs) && !Number.isNaN(endMs) && timestamp >= startMs && timestamp < endMs) {
+      return entry.season;
+    }
+  }
+  return 'default';
+}
+
+function renderSeasonParticles(season) {
+  if (!seasonBackdrop || typeof document === 'undefined' || typeof document.createElement !== 'function') return;
+  if (seasonBackdrop.dataset && seasonBackdrop.dataset.renderedSeason === season) return;
+
+  if (seasonBackdrop.dataset) {
+    seasonBackdrop.dataset.renderedSeason = season;
+  }
+  seasonBackdrop.innerHTML = '';
+
+  if (season === 'default') return;
+
+  const particleCount = 24;
+  for (let i = 0; i < particleCount; i++) {
+    const particle = document.createElement('span');
+    particle.className = i % 3 === 0 ? 'season-particle is-alt' : 'season-particle';
+
+    // 決定論的かつ自然な散らばりになるよう計算
+    const left = ((i * 41 + 7) % 96) + 2;
+    const size = 7 + (i % 5) * 2.2;
+    const duration = 8.5 + (i % 6) * 1.4;
+    const delay = -((i * 1.37) % duration);
+    const drift = ((i % 2 === 0 ? 1 : -1) * (24 + (i % 5) * 14));
+    const alpha = (0.55 + (i % 4) * 0.1).toFixed(2);
+
+    if (particle.style && typeof particle.style.setProperty === 'function') {
+      particle.style.setProperty('--x', `${left}%`);
+      particle.style.setProperty('--size', `${size}px`);
+      particle.style.setProperty('--duration', `${duration.toFixed(2)}s`);
+      particle.style.setProperty('--delay', `${delay.toFixed(2)}s`);
+      particle.style.setProperty('--drift', `${drift}px`);
+      particle.style.setProperty('--alpha', alpha);
+    }
+
+    seasonBackdrop.appendChild(particle);
+  }
+}
+
+function applySeasonTheme(now = new Date()) {
+  const effectiveSeason = getActiveSaleSeason(now);
+
+  if (typeof document !== 'undefined' && document.body && document.body.dataset) {
+    document.body.dataset.season = effectiveSeason;
+  }
+
+  if (seasonBanner) {
+    const cfg = SEASON_CONFIG[effectiveSeason];
+    if (effectiveSeason === 'default' || !cfg) {
+      seasonBanner.hidden = true;
+    } else {
+      if (seasonBannerIcon) seasonBannerIcon.textContent = cfg.icon || '';
+      if (seasonBannerTitle) seasonBannerTitle.textContent = cfg.title || '';
+      if (seasonBannerSub) seasonBannerSub.textContent = cfg.sub || '';
+      seasonBanner.hidden = false;
+    }
+  }
+
+  renderSeasonParticles(effectiveSeason);
+  return effectiveSeason;
 }
 
 // 共通ドロップダウン制御
