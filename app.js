@@ -139,13 +139,7 @@ async function init() {
       selectedBudget = budget;
       syncCountOptionsForBudget(selectedBudget);
       updateLogoText();
-      updateButtonText();
-
-      if (!hasDrawn) {
-        renderIdleState();
-      } else {
-        drawGacha();
-      }
+      resetToIdleState();
     }
   });
 
@@ -160,13 +154,7 @@ async function init() {
       const count = parseInt(btn.dataset.count, 10);
       if (count === selectedCount) return;
       selectedCount = count;
-      updateButtonText();
-
-      if (!hasDrawn) {
-        renderIdleState();
-      } else {
-        drawGacha();
-      }
+      resetToIdleState();
     }
   });
 
@@ -185,7 +173,7 @@ async function init() {
       saveJapaneseFilterPreference(onlyJapanese);
 
       if (hasDrawn) {
-        drawGacha();
+        resetToIdleState();
       }
     });
   }
@@ -198,7 +186,7 @@ async function init() {
       }
       excludeOwned = excludeOwnedCheckbox.checked;
       if (hasDrawn) {
-        drawGacha();
+        resetToIdleState();
       }
     });
   }
@@ -288,7 +276,7 @@ async function logoutSteam() {
   }
   if (excludeOwnedOption) excludeOwnedOption.hidden = true;
   if (hasDrawn) {
-    drawGacha();
+    resetToIdleState();
   }
 }
 
@@ -550,6 +538,14 @@ function renderIdleState() {
   summaryTotal.classList.remove('pulse');
   summaryRem.textContent = `予算 ${selectedBudget.toLocaleString()}円未満`;
   if (shareArea) shareArea.hidden = true;
+}
+
+// 設定変更時などに抽選状態をリセットして待機状態へ戻す
+function resetToIdleState() {
+  hasDrawn = false;
+  lastResult = null;
+  updateButtonText();
+  renderIdleState();
 }
 
 // アニメーション短縮設定の判定
@@ -848,6 +844,17 @@ function createGameCardElement(game, slotIndex = 0) {
   const rareBadgeHtml = isRare
     ? '<div class="rare-badge" aria-label="評価: 圧倒的に好評"><span class="rare-badge-star" aria-hidden="true">★</span><span>圧倒的に好評</span></div>'
     : '';
+  const hasDesc = typeof game.desc === 'string' && game.desc.trim().length > 0;
+  const descOverlayHtml = hasDesc
+    ? `
+      <div class="game-desc-overlay" id="game-desc-${slotIndex}" aria-hidden="true">
+        <p class="game-desc-text">${escapeHtml(game.desc)}</p>
+      </div>
+      <button type="button" class="btn-desc-toggle" aria-label="${escapeHtml(game.title)}の説明文を表示" aria-expanded="false" aria-controls="game-desc-${slotIndex}" title="ゲームの説明文を表示/非表示">
+        <span class="btn-desc-toggle-icon" aria-hidden="true">i</span>
+      </button>
+    `
+    : '';
 
   card.innerHTML = `
     <div class="image-container">
@@ -858,6 +865,7 @@ function createGameCardElement(game, slotIndex = 0) {
       </div>
       <div class="image-overlay"></div>
       ${rareBadgeHtml}
+      ${descOverlayHtml}
     </div>
     <div class="card-content">
       <h2 class="game-title" title="${escapeHtml(game.title)}">${escapeHtml(game.title)}</h2>
@@ -910,6 +918,25 @@ function createGameCardElement(game, slotIndex = 0) {
   const rerollBtn = card.querySelector('.btn-reroll');
   if (rerollBtn) {
     rerollBtn.addEventListener('click', () => rerollSingleCard(slotIndex));
+  }
+
+  const descToggleBtn = card.querySelector('.btn-desc-toggle');
+  const descOverlay = card.querySelector('.game-desc-overlay');
+  if (descToggleBtn && descOverlay) {
+    descToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = card.classList.toggle('desc-open');
+      descToggleBtn.setAttribute('aria-expanded', String(isOpen));
+      descOverlay.setAttribute('aria-hidden', String(!isOpen));
+      descToggleBtn.setAttribute(
+        'aria-label',
+        `${game.title}の説明文を${isOpen ? '非表示' : '表示'}`
+      );
+      const iconEl = descToggleBtn.querySelector('.btn-desc-toggle-icon');
+      if (iconEl) {
+        iconEl.textContent = isOpen ? '×' : 'i';
+      }
+    });
   }
 
   return card;
@@ -1289,7 +1316,7 @@ function buildShareText(combo, budget = selectedBudget) {
   if (combo.length > maxListed) {
     lines.push(`…ほか${combo.length - maxListed}本`);
   }
-  return `${header}\n${lines.join('\n')}\n#Steamガチャ\n${SHARE_SITE_URL}`;
+  return `${header}\n${lines.join('\n')}\n#Steam500円ガチャ\n${SHARE_SITE_URL}`;
 }
 
 // X (Twitter) Web Intent URLの生成

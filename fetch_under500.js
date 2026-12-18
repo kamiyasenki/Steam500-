@@ -5,6 +5,104 @@ const REQUEST_TIMEOUT_MS = 10000;
 const MAX_RETRIES = 3;
 const MIN_EXPECTED_GAMES = 10; // 異常検知用の最小取得件数閾値
 const MAX_PRICE_LIMIT = 5000; // 収集する最大価格（5000円未満）
+const DEFAULT_DESC_LIMIT = 100; // 1回の実行で新規取得する説明文の上限件数
+
+function parseCliArgs(argv = process.argv.slice(2)) {
+  const descOnly = argv.includes('--desc-only');
+  const limitArg = argv.find(arg => arg.startsWith('--desc-limit='));
+  let descLimit = DEFAULT_DESC_LIMIT;
+  if (limitArg) {
+    const parsed = parseInt(limitArg.split('=')[1], 10);
+    if (!Number.isNaN(parsed) && parsed >= 0) {
+      descLimit = parsed;
+    }
+  }
+  return { descOnly, descLimit };
+}
+
+function cleanDescription(raw) {
+  if (typeof raw !== 'string') return '';
+  return raw
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function loadExistingDescriptions() {
+  const descMap = new Map();
+  if (!fs.existsSync('games.json')) return descMap;
+  try {
+    const existing = JSON.parse(fs.readFileSync('games.json', 'utf-8'));
+    if (Array.isArray(existing)) {
+      for (const item of existing) {
+        if (item && typeof item.id === 'number' && typeof item.desc === 'string') {
+          descMap.set(item.id, item.desc);
+        }
+      }
+    }
+  } catch (err) {
+    console.warn('Warning: Failed to read existing games.json for description cache:', err.message);
+  }
+  return descMap;
+}
+
+async function fetchAppDescription(appId) {
+  const url = `https://store.steampowered.com/api/appdetails?appids=${appId}&l=japanese&cc=jp`;
+  const data = await fetchWithRetry(url);
+  const entry = data && data[String(appId)];
+  if (!entry || !entry.success || !entry.data) {
+    return '';
+  }
+  return cleanDescription(entry.data.short_description || '');
+}
+
+async function populateDescriptions(list, existingDescriptions, descLimit) {
+  let fetchedCount = 0;
+  let attemptedCount = 0;
+  let consecutiveErrors = 0;
+  let reusedCount = 0;
+  const MAX_CONSECUTIVE_ERRORS = 5;
+
+  for (const game of list) {
+    if (existingDescriptions.has(game.id)) {
+      const cached = existingDescriptions.get(game.id);
+      game.desc = cached || '';
+      reusedCount += 1;
+      continue;
+    }
+
+    if (attemptedCount >= descLimit) {
+      break;
+    }
+
+    attemptedCount += 1;
+    try {
+      const desc = await fetchAppDescription(game.id);
+      game.desc = desc;
+      fetchedCount += 1;
+      consecutiveErrors = 0;
+      console.log(`  [${fetchedCount}/${descLimit}] desc fetched for ${game.id} (${game.title}): ${desc ? desc.slice(0, 40) + '...' : '(empty)'}`);
+    } catch (err) {
+      consecutiveErrors += 1;
+      console.warn(`  Warning: Failed to fetch description for ${game.id} (${game.title}): ${err.message}`);
+      if (consecutiveErrors >= MAX_CONSECUTIVE_ERRORS) {
+        console.warn(`  Stopping description fetch after ${MAX_CONSECUTIVE_ERRORS} consecutive errors.`);
+        break;
+      }
+    } finally {
+      await new Promise(r => setTimeout(r, REQUEST_DELAY_MS));
+    }
+  }
+
+  console.log(`Descriptions summary: reused=${reusedCount}, newlyFetched=${fetchedCount}, attempted=${attemptedCount}`);
+}
 
 async function fetchWithRetry(url, retries = MAX_RETRIES) {
   for (let attempt = 1; attempt <= retries; attempt++) {
@@ -65,7 +163,28 @@ function parseGamesFromHtml(html) {
   return parsed;
 }
 
+function saveGamesData(list) {
+  fs.writeFileSync('games.json', JSON.stringify(list, null, 2), 'utf-8');
+  fs.writeFileSync('games.js', `const STEAM_GAMES = ${JSON.stringify(list, null, 2)};`, 'utf-8');
+  console.log('Saved games.json and games.js successfully!');
+}
+
 async function fetchUnder500Games() {
+  const { descOnly, descLimit } = parseCliArgs();
+  const existingDescriptions = loadExistingDescriptions();
+
+  if (descOnly) {
+    if (!fs.existsSync('games.json')) {
+      console.error('Error: games.json does not exist. Run without --desc-only first.');
+      process.exit(1);
+    }
+    const list = JSON.parse(fs.readFileSync('games.json', 'utf-8'));
+    console.log(`Running in --desc-only mode (limit=${descLimit}, totalGames=${list.length})...`);
+    await populateDescriptions(list, existingDescriptions, descLimit);
+    saveGamesData(list);
+    return;
+  }
+
   const games = new Map();
   const japaneseAppIds = new Set();
   let yenDetected = false;
@@ -179,9 +298,11 @@ async function fetchUnder500Games() {
   console.log(`Japanese supported games: ${jaCount} / ${list.length}`);
   console.log(`Overwhelmingly positive games: ${overwhelmingCount} / ${list.length}`);
 
-  fs.writeFileSync('games.json', JSON.stringify(list, null, 2), 'utf-8');
-  fs.writeFileSync('games.js', `const STEAM_GAMES = ${JSON.stringify(list, null, 2)};`, 'utf-8');
-  console.log('Saved games.json and games.js successfully!');
+  if (descLimit > 0 || existingDescriptions.size > 0) {
+    await populateDescriptions(list, existingDescriptions, descLimit);
+  }
+
+  saveGamesData(list);
 }
 
 fetchUnder500Games();

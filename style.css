@@ -998,6 +998,93 @@ body {
   word-break: break-word;
 }
 
+/* ホバー・トグル説明文オーバーレイ */
+.game-desc-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  padding: 14px 42px 14px 14px;
+  background: rgba(var(--surface-rgb), 0.92);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-start;
+  overflow-y: auto;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+@media (hover: hover) {
+  .game-card:hover .game-desc-overlay {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+.game-card.desc-open .game-desc-overlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.game-desc-text {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--text-main);
+  word-break: break-word;
+}
+
+.card-area.count-many .game-desc-overlay {
+  padding: 10px 38px 10px 10px;
+}
+
+.card-area.count-many .game-desc-text {
+  font-size: 0.75rem;
+  line-height: 1.42;
+}
+
+.btn-desc-toggle {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  background: rgba(var(--surface-rgb), 0.84);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.btn-desc-toggle:hover,
+.btn-desc-toggle:focus-visible {
+  border-color: var(--steam-blue);
+  color: var(--steam-blue);
+  background: rgba(var(--surface-rgb), 0.96);
+  outline: none;
+}
+
+.game-card.desc-open .btn-desc-toggle {
+  border-color: var(--steam-blue);
+  background: rgba(var(--accent-rgb), 0.22);
+  color: var(--steam-blue);
+}
+
 /* カード内テキスト & アクション */
 .card-content {
   padding: 16px;

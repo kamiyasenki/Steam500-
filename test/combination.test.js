@@ -28,6 +28,9 @@ test('データ整合性テスト: games.json のスキーマと価格範囲', (
 
     assert.equal(typeof game.ja, 'boolean', `jaはbooleanであること: id=${game.id}`);
     assert.equal(typeof game.overwhelming, 'boolean', `overwhelmingはbooleanであること: id=${game.id}`);
+    if (game.desc !== undefined) {
+      assert.equal(typeof game.desc, 'string', `descが設定されている場合は文字列であること: id=${game.id}`);
+    }
 
     assert.ok(!idSet.has(game.id), `IDが重複していないこと: id=${game.id} (${game.title})`);
     idSet.add(game.id);
@@ -216,7 +219,7 @@ test('SNS共有テスト: buildShareText と buildXShareUrl の出力検証', ()
   assert.ok(text.includes('2本引いた'), '本数が含まれること');
   assert.ok(text.includes('¥2,620'), '合計金額が含まれること');
   assert.ok(text.includes('Left 4 Dead 2 (¥120)'), 'ゲームタイトルと価格が含まれること');
-  assert.ok(text.includes('#Steamガチャ'), 'ハッシュタグが含まれること');
+  assert.ok(text.includes('#Steam500円ガチャ'), 'ハッシュタグが含まれること');
   assert.ok(text.includes('https://steamrandompick.vercel.app/'), '共有文章内にサイトURLが含まれること');
 
   const intentUrl = buildXShareUrl(text);
@@ -393,6 +396,17 @@ test('レアドロップ判定とカード強調生成: isOverwhelmingGame と c
   const normalCard = createGameCardElement({ id: 999, title: 'Normal Game', price: 200, overwhelming: false }, 1);
   assert.ok(!normalCard.className.includes('is-rare'), '通常カードには is-rare クラスが付与されないこと');
   assert.ok(!normalCard.innerHTML.includes('rare-badge'), '通常カードには rare-badge が描画されないこと');
+  assert.ok(!normalCard.innerHTML.includes('game-desc-overlay'), 'descがない場合は説明文オーバーレイが描画されないこと');
+  assert.ok(!normalCard.innerHTML.includes('btn-desc-toggle'), 'descがない場合はトグルボタンが描画されないこと');
+
+  const descCard = createGameCardElement(
+    { id: 1234, title: 'Desc Game', price: 300, overwhelming: false, desc: 'これは<script>alert(1)</script>テスト説明文です' },
+    2
+  );
+  assert.ok(descCard.innerHTML.includes('game-desc-overlay'), 'descがある場合は説明文オーバーレイが描画されること');
+  assert.ok(descCard.innerHTML.includes('btn-desc-toggle'), 'descがある場合はトグルボタンが描画されること');
+  assert.ok(descCard.innerHTML.includes('&lt;script&gt;alert(1)&lt;/script&gt;'), 'desc内のHTMLタグがescapeHtmlでサニタイズされること');
+  assert.ok(!descCard.innerHTML.includes('<script>alert(1)</script>'), '生のscriptタグが出力されないこと');
 });
 
 
