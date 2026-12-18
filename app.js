@@ -57,22 +57,22 @@ const clearHistoryButton = document.getElementById('clearHistoryButton');
 
 // 初期フォールバック用ゲームリスト（万が一のデータ未ロード時）
 const fallbackGames = [
-  { id: 1794680, title: "Vampire Survivors", price: 374, ja: true },
-  { id: 945360, title: "Among Us", price: 300, ja: true },
-  { id: 2835570, title: "Buckshot Roulette", price: 350, ja: true },
-  { id: 774171, title: "Muse Dash", price: 360, ja: true },
-  { id: 1599600, title: "PlateUp!", price: 230, ja: true },
-  { id: 701160, title: "Kingdom Two Crowns", price: 230, ja: true },
-  { id: 262060, title: "Darkest Dungeon®", price: 435, ja: true },
-  { id: 2567870, title: "Chained Together", price: 464, ja: true },
-  { id: 242760, title: "The Forest", price: 210, ja: true },
-  { id: 387990, title: "Scrap Mechanic", price: 198, ja: true },
-  { id: 322330, title: "Don't Starve Together", price: 148, ja: true },
-  { id: 304650, title: "YOU HAVE TO WIN ONCE", price: 120, ja: true },
-  { id: 379720, title: "DOOM", price: 220, ja: true },
-  { id: 550, title: "Left 4 Dead 2", price: 120, ja: true },
-  { id: 620, title: "Portal 2", price: 120, ja: true },
-  { id: 400, title: "Portal", price: 120, ja: true }
+  { id: 1794680, title: "Vampire Survivors", price: 374, ja: true, overwhelming: true },
+  { id: 945360, title: "Among Us", price: 300, ja: true, overwhelming: false },
+  { id: 2835570, title: "Buckshot Roulette", price: 350, ja: true, overwhelming: false },
+  { id: 774171, title: "Muse Dash", price: 360, ja: true, overwhelming: false },
+  { id: 1599600, title: "PlateUp!", price: 230, ja: true, overwhelming: true },
+  { id: 701160, title: "Kingdom Two Crowns", price: 230, ja: true, overwhelming: false },
+  { id: 262060, title: "Darkest Dungeon®", price: 435, ja: true, overwhelming: false },
+  { id: 2567870, title: "Chained Together", price: 464, ja: true, overwhelming: false },
+  { id: 242760, title: "The Forest", price: 210, ja: true, overwhelming: true },
+  { id: 387990, title: "Scrap Mechanic", price: 198, ja: true, overwhelming: false },
+  { id: 322330, title: "Don't Starve Together", price: 148, ja: true, overwhelming: true },
+  { id: 304650, title: "YOU HAVE TO WIN ONCE", price: 120, ja: true, overwhelming: false },
+  { id: 379720, title: "DOOM", price: 220, ja: true, overwhelming: true },
+  { id: 550, title: "Left 4 Dead 2", price: 120, ja: true, overwhelming: true },
+  { id: 620, title: "Portal 2", price: 120, ja: true, overwhelming: true },
+  { id: 400, title: "Portal", price: 120, ja: true, overwhelming: true }
 ];
 
 // 初期化
@@ -706,13 +706,37 @@ function getGameImageCandidates(game) {
   return [...new Set(candidates)];
 }
 
+// 「圧倒的に好評」レアドロップ判定
+function isOverwhelmingGame(game) {
+  return Boolean(game && game.overwhelming === true);
+}
+
+// レアドロップ開封前の予兆演出
+async function triggerRareOmen(slot, durationMs = 420) {
+  if (!slot || prefersReducedMotion()) return;
+  slot.classList.add('is-rare-omen');
+  const label = slot.querySelector('.mystery-label');
+  if (label) {
+    label.textContent = '★ 圧倒的に好評の予兆…';
+  }
+  const mark = slot.querySelector('.mystery-mark');
+  if (mark) {
+    mark.textContent = '★';
+  }
+  await wait(durationMs);
+}
+
 // 個別ゲームカードDOM生成
 function createGameCardElement(game, slotIndex = 0) {
+  const isRare = isOverwhelmingGame(game);
   const card = document.createElement('article');
-  card.className = 'game-card revealing';
+  card.className = isRare ? 'game-card is-rare revealing revealing-rare' : 'game-card revealing';
 
   const imageCandidates = getGameImageCandidates(game);
   const initialImageUrl = imageCandidates[0];
+  const rareBadgeHtml = isRare
+    ? '<div class="rare-badge" aria-label="評価: 圧倒的に好評"><span class="rare-badge-star" aria-hidden="true">★</span><span>圧倒的に好評</span></div>'
+    : '';
 
   card.innerHTML = `
     <div class="image-container">
@@ -722,6 +746,7 @@ function createGameCardElement(game, slotIndex = 0) {
         <span class="image-placeholder-title">${escapeHtml(game.title)}</span>
       </div>
       <div class="image-overlay"></div>
+      ${rareBadgeHtml}
     </div>
     <div class="card-content">
       <h2 class="game-title" title="${escapeHtml(game.title)}">${escapeHtml(game.title)}</h2>
@@ -855,6 +880,10 @@ async function rerollSingleCard(slotIndex) {
 
   await wait(280);
 
+  if (isOverwhelmingGame(replacement)) {
+    await triggerRareOmen(slot, 380);
+  }
+
   const updatedCombo = combo.map((g, idx) => (idx === slotIndex ? replacement : g));
   const newCard = createGameCardElement(replacement, slotIndex);
   if (slot.parentNode === cardArea) {
@@ -912,8 +941,12 @@ async function drawGacha() {
 
   // 1本ずつ時間差でリビールし、合計金額も段階的に加算
   const revealDelay = combo.length >= 5 ? Math.max(70, Math.floor(1400 / combo.length)) : 420;
+  const omenDelay = combo.length >= 5 ? 240 : 420;
   const revealedGames = [];
   for (let i = 0; i < combo.length; i++) {
+    if (isOverwhelmingGame(combo[i])) {
+      await triggerRareOmen(slots[i], omenDelay);
+    }
     const card = createGameCardElement(combo[i], i);
     cardArea.replaceChild(card, slots[i]);
 

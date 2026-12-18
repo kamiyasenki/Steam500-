@@ -27,6 +27,7 @@ test('データ整合性テスト: games.json のスキーマと価格範囲', (
     );
 
     assert.equal(typeof game.ja, 'boolean', `jaはbooleanであること: id=${game.id}`);
+    assert.equal(typeof game.overwhelming, 'boolean', `overwhelmingはbooleanであること: id=${game.id}`);
 
     assert.ok(!idSet.has(game.id), `IDが重複していないこと: id=${game.id} (${game.title})`);
     idSet.add(game.id);
@@ -37,6 +38,9 @@ test('データ整合性テスト: games.json のスキーマと価格範囲', (
 
   const jaCount = games.filter(g => g.ja === true).length;
   assert.ok(jaCount >= 20, `日本語対応ゲームが十分に含まれていること: jaCount=${jaCount}`);
+
+  const overwhelmingCount = games.filter(g => g.overwhelming === true).length;
+  assert.ok(overwhelmingCount >= 20, `圧倒的に好評ゲームが十分に含まれていること: overwhelmingCount=${overwhelmingCount}`);
 
   const maxPrice = Math.max(...games.map(g => g.price));
   assert.ok(maxPrice >= 500, `最大価格が500円以上であること（通貨ズレ・高額帯収集検知: max=${maxPrice}）`);
@@ -370,4 +374,23 @@ test('Steam所持ゲーム自動除外テスト: ownedGameIds とセッション
     null,
     '不正なシークレットでは検証失敗になること'
   );
+});
+
+test('レアドロップ判定とカード強調生成: isOverwhelmingGame と createGameCardElement', () => {
+  const { context } = createAppContext();
+  const { isOverwhelmingGame, createGameCardElement } = context;
+
+  assert.equal(isOverwhelmingGame({ id: 1, title: 'Rare', price: 300, overwhelming: true }), true);
+  assert.equal(isOverwhelmingGame({ id: 2, title: 'Normal', price: 300, overwhelming: false }), false);
+  assert.equal(isOverwhelmingGame({ id: 3, title: 'Legacy', price: 300 }), false);
+
+  const rareCard = createGameCardElement({ id: 550, title: 'Left 4 Dead 2', price: 120, overwhelming: true }, 0);
+  assert.ok(rareCard.className.includes('is-rare'), '圧倒的に好評カードに is-rare クラスが付与されること');
+  assert.ok(rareCard.className.includes('revealing-rare'), '圧倒的に好評カードに revealing-rare クラスが付与されること');
+  assert.ok(rareCard.innerHTML.includes('rare-badge'), '圧倒的に好評バッジが描画されること');
+  assert.ok(rareCard.innerHTML.includes('圧倒的に好評'), '圧倒的に好評テキストが含まれること');
+
+  const normalCard = createGameCardElement({ id: 999, title: 'Normal Game', price: 200, overwhelming: false }, 1);
+  assert.ok(!normalCard.className.includes('is-rare'), '通常カードには is-rare クラスが付与されないこと');
+  assert.ok(!normalCard.innerHTML.includes('rare-badge'), '通常カードには rare-badge が描画されないこと');
 });

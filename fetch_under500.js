@@ -45,6 +45,7 @@ function parseGamesFromHtml(html) {
     const titleMatch = row.match(/<span class="title">([^<]+)<\/span>/);
     const priceFinalMatch = row.match(/data-price-final="(\d+)"/);
     const imgMatch = row.match(/<div class="search_capsule">\s*<img[^>]+src="([^"]+)"/);
+    const reviewMatch = row.match(/class="search_review_summary[^"]*"[^>]*data-tooltip-html="([^"]+)"/);
 
     if (!idMatch || !titleMatch || !priceFinalMatch) continue;
 
@@ -54,9 +55,11 @@ function parseGamesFromHtml(html) {
     // 日本円の場合: 100で割った値が円
     const price = Math.round(rawPrice / 100);
     const img = imgMatch ? imgMatch[1].split('?')[0] : '';
+    const reviewLabel = reviewMatch ? reviewMatch[1].split('&lt;br&gt;')[0].split('<br>')[0].trim() : '';
+    const overwhelming = reviewLabel === '圧倒的に好評';
 
     if (id && title && price > 0 && price < MAX_PRICE_LIMIT) {
-      parsed.push(img ? { id, title, price, img } : { id, title, price });
+      parsed.push(img ? { id, title, price, img, overwhelming } : { id, title, price, overwhelming });
     }
   }
   return parsed;
@@ -118,6 +121,8 @@ async function fetchUnder500Games() {
           for (const item of items) {
             if (!games.has(item.id)) {
               games.set(item.id, item);
+            } else if (item.overwhelming) {
+              games.get(item.id).overwhelming = true;
             }
             if (isJapaneseOnly) {
               japaneseAppIds.add(item.id);
@@ -159,6 +164,7 @@ async function fetchUnder500Games() {
   }
 
   const jaCount = list.filter(g => g.ja).length;
+  const overwhelmingCount = list.filter(g => g.overwhelming).length;
   if (jaCount < MIN_EXPECTED_GAMES) {
     console.error(`Error: Japanese-supported games count (${jaCount}) is below minimum threshold (${MIN_EXPECTED_GAMES}). Aborting file write.`);
     process.exit(1);
@@ -171,6 +177,7 @@ async function fetchUnder500Games() {
   const under5000 = list.filter(g => g.price >= 3000 && g.price < 5000).length;
   console.log(`Price distribution: <500円: ${under500}, 500-999円: ${under1000}, 1000-2999円: ${under3000}, 3000-4999円: ${under5000}`);
   console.log(`Japanese supported games: ${jaCount} / ${list.length}`);
+  console.log(`Overwhelmingly positive games: ${overwhelmingCount} / ${list.length}`);
 
   fs.writeFileSync('games.json', JSON.stringify(list, null, 2), 'utf-8');
   fs.writeFileSync('games.js', `const STEAM_GAMES = ${JSON.stringify(list, null, 2)};`, 'utf-8');
