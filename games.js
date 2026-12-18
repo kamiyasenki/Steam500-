@@ -12425,7 +12425,8 @@ const STEAM_GAMES = [
     "price": 975,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/5ac4284be1ef5d770585e861b1bbcb62b32c12ed/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1〜4人オンライン協力プレイのサバイバーゲーム。魔法使いと闇の大群に挑め。チーム目標達成、アップグレード解除、強力な呪文相乗効果。味方への攻撃ありの弾幕地獄で誰も安全ではない！ローグライト風の激しいアクション。"
   },
   {
     "id": 3509160,
@@ -12433,7 +12434,8 @@ const STEAM_GAMES = [
     "price": 975,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509160/8a0324b61453ed7124002c6b4f0152f6daff5cc6/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "First-Person Adventure that focuses on Source-Engine inspired movement physics. Explore an impossibly huge research facility using physics-breaking abilities granted by a mysterious fossil monolith. Evolve to reach new areas and fight strange machines roaming the laboratories."
   },
   {
     "id": 4064510,
@@ -12441,7 +12443,8 @@ const STEAM_GAMES = [
     "price": 975,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4064510/49a44315e2f4f5bf302fd564287039e4663dd3e1/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "戦後に生まれた超巨大掘削艇「モール」を操縦し、潜るはスラヴの地の底。機能不全に陥るシステムを修理し、死者の声に耳を澄まし、そして自らの無事を祈れ──この棺には、“何か”がいる…… 先にコワれるのは機体か、精神か。"
   },
   {
     "id": 4198660,
@@ -12449,7 +12452,8 @@ const STEAM_GAMES = [
     "price": 975,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4198660/2935d93b30327780a0947aecf2dbb6a6c058c295/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "世界最大のSNS「パロッター」から情報を集め怪事件の真相を解明する「ネット探偵」エルは、超能力者〈アクマ〉が引き起こす数々の怪事件〈パラドクス〉を調査してきた。エルは〈アクマ〉の１人である相棒、箱内にゃすてりあと共に、高度なハッキング能力や〈アクマ〉の超能力を駆使して、最後の〈パラドクス〉調査に挑む。"
   },
   {
     "id": 790060,
@@ -12457,7 +12461,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790060/319779f3457d6a124619f9e3f541cc2a3966f9d3/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Help her heart battle tough bosses in this Boss Rush, Bullet-hell with rogue-like elements. Fight through several randomly chosen boss battles leading up to a final battle. Each defeated monster will give her random gifts that power up her heart. Don't let her heart break!"
   },
   {
     "id": 1293180,
@@ -12465,7 +12470,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293180/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "リアルな絵の具の混色、物理演算、そしてたくさんの絵画用ツールを備えたユニークなアーティストシミュレーションゲームが登場！あなたのアトリエは自由にアップグレードやカスタマイズが可能。タスクをこなし、作品を売って、展示して、設備を買って、有名になろう！"
   },
   {
     "id": 3178350,
@@ -12473,7 +12479,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178350/413a0ca410682660905dcc483dd2e71f31b55786/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "歴史に名を残す一騎当千の英傑たちを駆使し、数多の敵に立ち向かえ。敗北と勝利を積み重ね、地獄の難関を突破せよ。"
   },
   {
     "id": 3216520,
@@ -12481,7 +12488,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/421f28e28397371dd256eeaebec7d39bc5f31968/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "太陽の光が降りそそぐ静かでトロピカルな海岸で、壮大な砂のお城を作ろう。 堀から始めて、壁を作って塔を建てたら、流木、小石、貝がらや海藻できれいに飾りつけ。ゆっくりとした潮の流れ、ゆるやかな波とやさしい色合いのパレットで、プレイのたびに穏やかでリラックスできる時間をお届け。"
   },
   {
     "id": 4618570,
@@ -12489,7 +12497,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618570/d9c79592eb622adc81f3d767c918a4a23f21bb1d/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ブースターパックを開けて、次のホイルヒーローを手に入れよう。『ブースターパックヒーロー』はインクリメンタルゲーム。1パックごとに、次の主力となるヒーローが眠っているかもしれない。果てしないモンスターの群れからタワーを守り、幾多のレルムを戦い抜け。"
   },
   {
     "id": 5475960,
@@ -12497,7 +12506,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475960/946f61a70df1f0306364a2721b2ebd3b9146fcc4/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "渋滞こそが最大の敵になる交通・物流ゲーム。畑や森、採石場から、自動生成された町を抜けて品物を運ぼう。配達するたびにお金が入り、トラックを買い足していくと、やがて自分のトラックで道路が大渋滞。そうなったら、交通ルールで流れを取り戻そう。"
   },
   {
     "id": 5643690,
@@ -12505,7 +12515,8 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/40e42ed40fecca2d096d3354cd6ba3757526f765/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "車の流れをすり抜ける高速レース。タイムアタックでも、最大12人のマルチプレイでも。ベストなラインを見つけ、走りを終わらせる接触を避けよう。即リトライでもう一度。"
   },
   {
     "id": 410320,
@@ -12513,7 +12524,8 @@ const STEAM_GAMES = [
     "price": 985,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410320/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "地球を襲う未知の侵略者と連合地球軍（Earth Defense Force）EDFの生存権をかけた戦いが繰り広げられるアクションシューティング。4つの兵科と800種にも及ぶ武器兵器を使いこなし、80種類以上のミッションに挑め。オンライン協力プレイ対応。"
   },
   {
     "id": 5472080,
@@ -12521,7 +12533,8 @@ const STEAM_GAMES = [
     "price": 985,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "SHRED A BILLION は、お金の山を舞台にした一人称視点のインクリメンタルゲーム！お札を素手でつかみ、バケツですくい、レベルアップして10億ドルをシュレッダーに食わせよう。残りのお札は、たったの9億9999万9999枚！"
   },
   {
     "id": 999020,
@@ -12529,7 +12542,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/999020/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「ロックマン ゼロ」「ロックマン ゼロ2」「ロックマン ゼロ3」「ロックマン ゼロ4」「ロックマン ゼクス」「ロックマン ゼクス アドベント」の6タイトルが、この1本で楽しめる！ さらには、今回のために新たに作られたゲームモード「Ｚチェイサー」も！"
   },
   {
     "id": 1462040,
@@ -12537,7 +12551,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "バスターソードを背負う元ソルジャー・クラウドが魔晄都市ミッドガルに降り立つ。 最先端技術が駆使されたグラフィック映像、戦略性と直感的アクションが融合するバトル―― 不朽の名作『FINAL FANTASY VII』の世界が「新たな物語」として生まれ変わる。"
   },
   {
     "id": 1967430,
@@ -12545,7 +12560,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967430/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "謎解きミステリーアドベンチャーの名作が復活！ 『逆転裁判』シリーズの生みの親・巧 舟が手掛けた『ゴースト トリック』がHDリマスター化。 『大逆転裁判』のBGMを担当する北川保昌による原曲完全同期アレンジに加え、 イラストアツメやBGMアツメなどの新規コンテンツも追加！"
   },
   {
     "id": 2356560,
@@ -12553,7 +12569,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356560/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「モンスターハンター ストーリーズ」は、モンスターと絆を結び、育て、共存する「ライダー」となり、さまざまな場所を訪れ、ストーリーやクエストを通じてモンスターハンターの世界を体験できるRPGです。 本作はシリーズ第1弾を日英フルボイス化、初公開を含むアートやBGMを視聴できるミュージアムを追加し、さらに世界感を楽しめる作品になっています。"
   },
   {
     "id": 2909400,
@@ -12561,7 +12578,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/61fda2e598f865ba6e985830661b98f3167e4ccc/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "魔晄都市ミッドガルを脱出したクラウドたちは広大な世界に旅立つ。 新たに語られるストーリー、広大な世界での自由な冒険、仲間との絆が深まるバトル―― 『FINAL FANTASY VII REMAKE』から、さらに進化したゲーム体験が再誕する。"
   },
   {
     "id": 3046600,
@@ -12569,7 +12587,8 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046600/be5c535bac298793ac60827dc1099f1406b207e8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "令和に甦る、愛と哀しみのバッサリ感。 高解像度化されたグラフィック、現行ハードにチューニングされた操作感。新たな「鬼武者2」が蘇る！ 爽快感抜群の必殺技「一閃」。重厚でハードボイルドなストーリー。戦国サバイバルアクションの新しい道を切り開いた「鬼武者2」を体感しよう！"
   },
   {
     "id": 1562700,
@@ -12577,7 +12596,8 @@ const STEAM_GAMES = [
     "price": 988,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『SANABI』は、腐敗した巨大複合企業に支配されたディストピアを舞台に、爽快かつスタイリッシュなチェーンアクションが 展開されるアクションプラットフォーマーだ。あなたは伝説の退役軍人として、特徴的な義手を駆使し、崖や高層ビルを跳び越え、 罠と銃弾をすり抜け、強敵を撃破していく。"
   },
   {
     "id": 289650,
@@ -12585,7 +12605,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1789年、パリ。このアクションアドベンチャーゲームで、アルノ・ドリアンの視点からフランス革命を体験しよう。アサシンとなり、国家の運命をかけて、革命の背後に潜む真の権力を暴け。"
   },
   {
     "id": 315810,
@@ -12593,7 +12614,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315810/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A tale of the planet's final love story told using the full force of minori's critically acclaimed illustrative style, engaging musical compositions, and the highly talented staff that has led fans coming back for more every single time!"
   },
   {
     "id": 613830,
@@ -12601,7 +12623,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "不朽の名作『クロノ・トリガー』がアップグレードされて登場！ 忘れられた過去へ、はるかなる未来へ、そして時の最果てへ…。 星の命を救うための大冒険が、幕を開ける。"
   },
   {
     "id": 1113000,
@@ -12609,7 +12632,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "この町に発生した連続殺人事件をきっかけに、主人公とその友人たちが成長してゆく物語が始まります。"
   },
   {
     "id": 1203630,
@@ -12617,7 +12641,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203630/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ファンタジー小説の金字塔『ロードス島戦記』の\"誓約の宝冠\"に至るディードリット空白の物語を原作の水野良氏監修の下、２Ｄ探索型アクションゲーム（メトロイドヴァニア）として描いた作品です。多彩な武器、そして精霊の力を借りて、この迷宮の謎を解き明かしましょう。"
   },
   {
     "id": 1730700,
@@ -12625,7 +12650,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730700/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「みんな大好き塊魂」がパワーアップして登場！ 2005年に発売された「塊魂」シリーズ二作目「みんな大好き塊魂」がリマスター版となって登場。 「塊魂」らしい表現はそのままに、きれいなビジュアルに向上しました。また、一部UIも改修し、より遊びやすくなっています。"
   },
   {
     "id": 1783360,
@@ -12633,7 +12659,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1783360/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "少女が泣くと世界が終わる ー 魔界に迷い込んだ人間の女の子「メグ」とそれを守る魔物「ロイ」の物語。 ロイはとても強く、ほぼ無敵の魔物ですが、彼はメグをかばいながら戦う必要があります。メグが泣かないようにおもちゃを使いながら、ひとクセもふたクセもあるモンスター達と戦い抜きましょう。"
   },
   {
     "id": 2055050,
@@ -12641,7 +12668,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055050/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "この爽快で刺激的なシューティングゲームでは、勇敢で恐れを知らない少女機兵を指導して敵と戦います。さまざまな種類のメカをカスタマイズし、スキルの異なる機兵を適切に配置してさまざまな敵を撃退し、砲火の中であなたの後ろの帝国を守ります。限られた補給の中で、あなたはリソースを適切に配置し、兵士を管理して攻勢がますます激しくなる戦場で生き残ることができるでしょうか？"
   },
   {
     "id": 2106840,
@@ -12649,7 +12677,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106840/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "本格謎解きホラーアドベンチャー パラノマサイト FILE23 本所七不思議 《蘇りの秘術》をめぐって”呪い合い”が始まる。"
   },
   {
     "id": 2231450,
@@ -12657,7 +12686,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Pizza Towerは移動、探索、そしてスコアアタックに重点を置いた、スピーディな2Dプラットフォーマーゲームです。90年代のアニメからインスピレーションを得た個性的なピクセルアートと、アップテンポでエネルギッシュなサウンドトラックを特徴としています。"
   },
   {
     "id": 2289750,
@@ -12665,7 +12695,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2289750/e42d886a0b0586a3ee39a4c2565b0e4e25cc3c1d/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "色鮮やかなファンタジー世界を探索し、王国の再建を目指すローグライト・シティビルダー。収穫、建設、採掘、調理、醸造、栽培を進めつつ、個性的な防衛チームと共にモンスターの大群を撃退せよ！守りを崩されたら、その全てが焼き尽くされる覚悟でな！"
   },
   {
     "id": 2392310,
@@ -12673,7 +12704,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2392310/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "クラシカルダンジョンＲＰＧの面白さを受け継いだ 人気タイトル「エルミナージュＯＲＩＧＩＮＡＬ」が 遂にSteamに登場。 冒険者たちの目的は世界に飛び散った５つの指輪を探し出すことです。 指輪の殆どはダンジョン内に配置されていますが、 ゲーム開始と共にランダムに配置されるのでコンパスの力が必要になります。"
   },
   {
     "id": 2429050,
@@ -12681,7 +12713,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429050/66fa7c50a0412ea2db8c81b15d0fd1e20bea739d/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "伝説的な楽器の数々を手に、力強いリフを刻んで攻撃だ！Rick Riffsonの手先どもや楽器ハイブリッドなモンスターたちを倒して世界を救え…前代未聞のターンベースRPG！"
   },
   {
     "id": 2470300,
@@ -12689,7 +12722,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470300/f01043daf09dd1774f58d275179f3ada3c69d65c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "2xxx年 秋葉原の寂れた郊外にオープンしたシーシャ屋『Hookah Haze（フーカーヘイズ）』新米店長を務める主人公・『炭木トオル』は、個性豊かな3人の女性と出会い、シーシャを提供しながら、少しずつ彼女たちの本心に触れていくことに。心を通わせた果てに、主人公と彼女たちが迎える結末とは――"
   },
   {
     "id": 2764460,
@@ -12697,7 +12731,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/5f237b3919bf73d388b970602712a58f778c0553/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "すべてを破壊できる世界を探索し、資源を採掘しよう。複雑さを増していく生産チェーンを自動化し、地中深くへ掘り進んで、古代文明が遺した大いなる秘密を解き明かせ。砂さえ愛おしくなる、あらゆるピクセルが貴重な資源となる工場自動化ゲーム！"
   },
   {
     "id": 4234750,
@@ -12705,7 +12740,8 @@ const STEAM_GAMES = [
     "price": 990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/e12a934371ffced2687c4a548a4f31a2054c2ed5/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "脱出を目指して意識空間を探索し、押し寄せる敵を蹴散らして生き残れ！ 多種多様な武器・能力・アイテムから、最適なスタイルを構築しよう。 ハイテンポ・ローグライク・サバイバルゲーム！"
   },
   {
     "id": 210970,
@@ -12713,7 +12749,8 @@ const STEAM_GAMES = [
     "price": 995,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "目が覚めてみると、あなたはたった独りで謎に満ちた奇妙な島にいます。驚きと挑戦が待ちうける島に。"
   },
   {
     "id": 2518960,
@@ -12721,7 +12758,8 @@ const STEAM_GAMES = [
     "price": 995,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518960/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Wizardry: Proving Grounds of the Mad Overlord』は、伝説のRPG「ウィザードリィ」第一作のフル3Dリメイク版です。"
   },
   {
     "id": 743890,
@@ -12729,7 +12767,8 @@ const STEAM_GAMES = [
     "price": 996,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743890/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ロックマン30周年とロックマンX25周年を記念し、名作アクションゲーム「ロックマンX」シリーズ8作品がコレクションとなって装いも新たに登場。 本作コレクション1にはシリーズ初期のロックマンX～X4までの移植版を収録。（別商品「コレクション2」にはX5～X8までを収録）"
   },
   {
     "id": 743900,
@@ -12737,7 +12776,8 @@ const STEAM_GAMES = [
     "price": 996,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743900/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ロックマン30周年とロックマンX25周年を記念し、名作アクションゲーム「ロックマンX」シリーズ8作品がコレクションとなって装いも新たに登場。 本作コレクション2にはシリーズ後期のロックマンX5～X8までの移植版を収録。（別商品「コレクション」にはX～X4までを収録）"
   },
   {
     "id": 493520,
@@ -12745,7 +12785,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/a90c1895f07c2ea0075f3295540701a17981a83a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "GTFOは、極限の緊迫から突然激しいアクションへと展開する、協力型ホラーFPSだ。ステルス、戦略、そしてチームワークを駆使し、危険な地底監獄から脱出せよ。共に生き延びろ、さもなくば全滅だ。"
   },
   {
     "id": 1196590,
@@ -12753,7 +12794,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "サバイバルホラーは次のステージへ。 『バイオハザード7 レジデント イービル』の悪夢から数年後。 主人公”イーサン・ウィンターズ”は妻子とともに、静かな生活を取り戻していた。 しかし彼の平穏は英雄”クリス・レッドフィールド”の手で破られ、ふたたび混沌へと投げ込まれる…。 熟成を重ねたゲームエンジン“RE ENGINE”が新たなサバイバル”アクション”ホラーを創造する、 ナンバリングシリーズの第8作。"
   },
   {
     "id": 1277400,
@@ -12761,7 +12803,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277400/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「モンスターハンターストーリーズ」は、モンスターと絆を結び、育て、共存する「ライダー」となり、「モンスターハンター」の世界を冒険できるRPGです。シリーズ第2弾となる本作では、新たな絆の物語が幕を開けます。"
   },
   {
     "id": 1798010,
@@ -12769,7 +12812,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1798010/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "アニメや漫画でも大活躍した「ロックマンエグゼ」がコレクション版として登場。本作Vol.1では「ロックマンエグゼ」から「ロックマンエグゼ3」までのバージョン違いを含む4作品を収録し、イラストやBGMを視聴可能なギャラリーなどの追加機能も搭載！さらに待望のオンライン通信にも対応！"
   },
   {
     "id": 1798020,
@@ -12777,7 +12821,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1798020/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "アニメや漫画でも大活躍した「ロックマンエグゼ」がコレクション版として登場。本作Vol.2では「ロックマンエグゼ4」から「ロックマンエグゼ6」までのバージョン違いを含む6作品を収録し、イラストやBGMを視聴可能なギャラリーなどの追加機能も搭載！さらに待望のオンライン通信にも対応！"
   },
   {
     "id": 2050650,
@@ -12785,7 +12830,8 @@ const STEAM_GAMES = [
     "price": 997,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "死を逸（かわ）し、倒す快感。 未曽有の生物災害“ラクーン事件”から 6年―。 エージェントとなったレオン・S・ケネディへ舞い込む誘拐された大統領令嬢の救出任務。 “狂気”に支配された地へ足を踏み入れたレオンの行く末とは…。 生と死、恐怖とカタルシスが交錯していく過酷な救出劇が、いま幕を開ける―。 直感的な操作と最新のグラフィック、再構成されたストーリーによって蘇る最新のサバイバルホラー体験。"
   },
   {
     "id": 2058190,
@@ -12793,7 +12839,8 @@ const STEAM_GAMES = [
     "price": 998,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058190/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "全世界が待っていた！木村拓哉主演、「ジャッジアイズ」シリーズ最新作！新たな舞台となる横浜で、元弁護士の探偵・八神隆之の活躍が描かれる。 平凡な裁判となるはずだった、とある事件から浮かび上がる謎に満ちた復讐劇。その物語は思わぬ方向に……。失われたのは真実。そして正義。“裁かれざる記憶”が八神に見せるものとは？ 前作を超える濃厚なリーガルサスペンス巨編をご堪能あれ！"
   },
   {
     "id": 381210,
@@ -12801,7 +12848,8 @@ const STEAM_GAMES = [
     "price": 999,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "恐怖に満ちた10年。ジャンプスケアに間一髪の回避、残酷な処刑に手に汗握る脱出劇…それは死と隣り合わせの10年。 不気味な悪が支配する領域に、永遠に閉じ込められた生存者たち…その死にさえ救済のない世界で、粘り強い生存者4人と血に飢えた殺人鬼1人が知恵と度胸の試される残酷なゲームに挑む。最高の非対称マルチプレイホラーゲームで生存者または殺人鬼となり、スリルと恐怖に満ちた世界を堪能しよう。"
   },
   {
     "id": 558990,
@@ -12809,7 +12857,8 @@ const STEAM_GAMES = [
     "price": 1000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/c2c8cce73d865f9c2a6f09328566e0c3f07ffde3/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Opus Magnum（オーパス・マグナム）』は、『SpaceChem』『Infinifactory』『SHENZHEN I/O』を手がけたZachtronicsが開発した、オープンエンド・パズルゲーム。鍵を握るのは錬金術工学における最先端ツール「変成機関」。機械を設計して組み立て、命を救うポーションや危険な毒を作り出そう。"
   },
   {
     "id": 949480,
@@ -12817,7 +12866,8 @@ const STEAM_GAMES = [
     "price": 1000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949480/8c8f7a4ee39048b5c80fe8eeac3cc1c67854763f/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "アクションと推理アドベンチャーの革新的なハイブリッド。 マルチエンディングシステムでやり応え満点。"
   },
   {
     "id": 3243190,
@@ -12825,7 +12875,8 @@ const STEAM_GAMES = [
     "price": 1000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243190/9f0ac6da83f7b4e96abc7a56251b72e527aa34ac/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Psychopomp が帰ってきた！ 地下墓地はかつてないほど深くへと広がった。今まで生きてきた人生は全部嘘だった。地底に潜り込み、多くの恐ろしい謎を解き明かそう。エリア、モード、秘密がさらに増えた。地球の中心から古代の声があなたを呼んでいる。さあ、答える？答えない？"
   },
   {
     "id": 4131730,
@@ -12833,7 +12884,8 @@ const STEAM_GAMES = [
     "price": 1000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131730/1eae8c678a24821f505ff8ab4f150697672ce092/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "VHOLUME は、一人称視点のパルクールアドベンチャーです。ディストピア的なブルータリズム都市を舞台に、官僚主義が単純な手続きをひとつのオデッセイへと変えていく、メランコリックな物語を描きます。"
   },
   {
     "id": 447530,
@@ -12841,7 +12893,8 @@ const STEAM_GAMES = [
     "price": 1005,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447530/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "美しくも儚い芸術的な世界観、独特のゲームシステムが融合したゲーム性、他のゲームに例を見ない、まったく新しいサイバーパンク・ストーリーを体験しよう！"
   },
   {
     "id": 1717770,
@@ -12849,7 +12902,8 @@ const STEAM_GAMES = [
     "price": 1010,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717770/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A frantic adventure. Welcome to the Upturned Inn: a grand hotel for the dead! You just want to find your room."
   },
   {
     "id": 3510740,
@@ -12857,7 +12911,8 @@ const STEAM_GAMES = [
     "price": 1012,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3510740/38b3add3aa9976b73001ef8371c12030d3b2e2e1/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A very normal golf simulator. Hit anything. Shoot from anywhere. But remember: you’re not leaving until Luke Muscat himself (Fruit Ninja, Jetpack Joyride) is satisfied."
   },
   {
     "id": 460950,
@@ -12865,7 +12920,8 @@ const STEAM_GAMES = [
     "price": 1020,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Katana ZERO』は、スタイリッシュなネオ・ノアールスタイルの2Dアクションゲームだ。目にも留まらぬアクション、命が一瞬の戦闘。美しくも残酷な景色の中で、斬りつけ、駆け抜け…そして、己の過去を知るために時間を操れ。"
   },
   {
     "id": 548430,
@@ -12873,7 +12929,8 @@ const STEAM_GAMES = [
     "price": 1020,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/1a881a724266fff7af201e18b1af3d2f4d6f4290/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「Deep Rock Galactic」は、協力プレイが何より求められるSF系FPSゲームだ。主役は大胆不敵なスペースドワーフども。周りに広がる世界はほぼ100パー破壊可能、洞窟は毎回異なるランダム生成、そして異世界モンスターどもが永遠に湧いてくる。"
   },
   {
     "id": 850190,
@@ -12881,7 +12938,8 @@ const STEAM_GAMES = [
     "price": 1020,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/42f74e08d243338024e7558d197ddab3b3bcb1e3/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ピルゴール神、再・降・臨！ 群れを率いて、『Goat Simulator 3』の世界に飛び込みましょう。その先には（少なくともSteamにおいては）全く新しい、リアルな農場がサンドボックス空間に広がっています。ローカルまたはオンラインの協力プレイで最大3人のフレンドを招待し、チームで大虐殺を繰り広げたり、ミニゲームで競い合ったりできます。皆さんの友情にヒビが入らないことを祈ります！"
   },
   {
     "id": 2207440,
@@ -12889,7 +12947,8 @@ const STEAM_GAMES = [
     "price": 1020,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207440/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "世界を変える言葉とその驚きの効果について学びましょう。この可愛らしいパズルアドベンチャーの世界で、LOKが繁栄するのを手助けしてあげてください。"
   },
   {
     "id": 553310,
@@ -12897,7 +12956,8 @@ const STEAM_GAMES = [
     "price": 1025,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Banging beats and mad style, Lethal League Blaze is the most intense ball game you can play online with up to 4 players."
   },
   {
     "id": 1243830,
@@ -12905,7 +12965,8 @@ const STEAM_GAMES = [
     "price": 1025,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "オニオン王国の全てを堪能しよう！ 『Overcooked! 1』＆『Overcooked! 2』が 4K の高画質と 60fps のスムーズな動作で味付けされました。完全にリマスターされ、ゼロから美味しく調理されています。200以上のステージ（新ステージ22つ）と80人以上のシェフ（新人3人）を楽しめる、究極の『Overcooked!』を召し上がってください！"
   },
   {
     "id": 1657740,
@@ -12913,7 +12974,8 @@ const STEAM_GAMES = [
     "price": 1025,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657740/3b79b9e31e519d96cbf739113b22493b17d50a40/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Mr. Sleepy Man is up way past his bedtime and out of control! Make a mess of everything you find and turn Bedtime Town against you! This sandbox adventure is filled with comical hijinks, outrageous characters, and platforming action!"
   },
   {
     "id": 1313140,
@@ -12921,7 +12983,8 @@ const STEAM_GAMES = [
     "price": 1028,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/1ac7c83bd1ce239a12d8e67b8ebc45765bb60319/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "偽りの司教の土地で教団を立ち上げ、信者たちによる忠実なコミュニティを作るためにさまざまな謎多き地域を探索し、自身の教えを広げながら真なる教団を築き上げよう。"
   },
   {
     "id": 4739500,
@@ -12929,7 +12992,8 @@ const STEAM_GAMES = [
     "price": 1040,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739500/e10e6458b4ff88002dcda514bff8e8f44adfaad3/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ジョン・グリープは、小さな宇宙人。しかし抱えている問題はとてつもなく大きい。 経営するカジノは大失敗、しかも宇宙マフィアに銀河ひとつ分の借金をしている。解決策は？ 惑星から惑星へ飛び回り、住民たちをさらうことで客を増やし、借金を返済し、そして破綻した結婚生活を立て直すこと。これが何でもありの銀河規模のアクション × ローグライクゲームの組み合わせ！"
   },
   {
     "id": 2221490,
@@ -12937,7 +13001,8 @@ const STEAM_GAMES = [
     "price": 1045,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/2fe228fd109dccc771e9c27ff0470ea4aff3b50e/capsule_231x87_alt_assets_15_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "このオープンワールド・タクティカルシューターで、ディビジョンに参加せよ。カバーを活用した緊迫の戦闘、フレンドとの協力プレイ、究極のエージェントを作り上げてワシントンDCを救え。"
   },
   {
     "id": 1256670,
@@ -12945,7 +13010,8 @@ const STEAM_GAMES = [
     "price": 1050,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「どうかあなたの本がここで見つかりますように。」 図書館の主人になってゲストを迎えしましょう。 司書は図書館のために戦います。 ゲストと司書の戦いが幕を開けます。 敗北したゲストは本になり、図書館は成長を遂げます。 良い本はもっと多くの秘密を握るゲストを招待します。 本を集めながら、都市の秘密を明かしましょう。 そして手に入れるのです。 たった1つの完璧な本を。"
   },
   {
     "id": 4045480,
@@ -12953,7 +13019,8 @@ const STEAM_GAMES = [
     "price": 1050,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045480/5aadcf24692f0391e15008c3f9347aec527ab267/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "自分で描いた魚たちと、ほっこり癒やされる小さな水槽を作ろう。アニメーションするデスクトップ壁紙にもできるよ！ 絵が動き出す様子を眺め、餌をあげて育てながら金のウロコを集め、新しい飾りを解放しよう。集中やリラックスに役立つ便利なツールもあるよ。"
   },
   {
     "id": 4160210,
@@ -12961,7 +13028,8 @@ const STEAM_GAMES = [
     "price": 1050,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/779d9257318407fe0014c5484f9c2fbe455a50f8/capsule_231x87_alt_assets_2_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『グリミスの職人』（The Artisan of Glimmith）は、ステンドグラスを彩り、雲の上の王国の美術品を修復する、ゆったりとした癒やしのパズルゲームです。意図を持って設計された、手作りのパズルの世界を探索しましょう。シンプルなルールが、驚きに満ちた素晴らしい発見へと導いてくれます。"
   },
   {
     "id": 413420,
@@ -12969,7 +13037,8 @@ const STEAM_GAMES = [
     "price": 1069,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ジャバウォック島でモノクマの陰謀によって絶望的なコロシアイを強いられる！ 生き残る手段は島の謎を解き明かすことだけだ。"
   },
   {
     "id": 264710,
@@ -12977,7 +13046,8 @@ const STEAM_GAMES = [
     "price": 1075,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "不思議と危険に満ちた未知の海洋世界へと潜りましょう。緑豊かな珊瑚礁や火山、洞窟などを探検するために機器をクラフトしたり、潜水艦を操縦したり、野生動物を出し抜いたりしましょう。全ては生き残るために必要なことです。"
   },
   {
     "id": 824270,
@@ -12985,7 +13055,8 @@ const STEAM_GAMES = [
     "price": 1080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824270/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Master your aim with KovaaK’s, the world’s best aim trainer. With over 200,000 scenarios, playlists and more! Embrace total customization, including a map editor and game physics. More than just a trainer, it’s a dynamic, community-driven platform that elevates your gameplay."
   },
   {
     "id": 2073910,
@@ -12993,7 +13064,8 @@ const STEAM_GAMES = [
     "price": 1080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073910/d988f6fb07f0ffaf39450cf13c031938fb95dbd2/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "かわいらしいクモが大騒ぎ！家中をぶらーんってしてヘンテコな作品を作って物理ベースのオモチャで遊ぼう ハチャメチャなサンドボックスの冒険で糸と知恵を頼りに仕事を片づけようソロでプレイするもよし、あるいは最大4人のローカル協力プレイでカオスを起こすもよし！"
   },
   {
     "id": 4111370,
@@ -13001,7 +13073,8 @@ const STEAM_GAMES = [
     "price": 1080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4111370/d4a71423180ba0a3dd7a4cdb000a4df30207cc76/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ベランダ、桟橋、崖、熱帯雨林、砂漠に、自分だけの野鳥観察スポットを。かわいい鳥たちの訪れを待ち、楽しくて心温まる瞬間をカメラに収めましょう。小さな絵はがきのように、美しい景色と鳥たちが画面の片隅でそっと寄り添う、癒やしのデスクトップ放置ゲームです。"
   },
   {
     "id": 2128480,
@@ -13009,7 +13082,8 @@ const STEAM_GAMES = [
     "price": 1092,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128480/10d0f70c9552e429d19f79d13934dbaf0f07598a/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Staffer Case』（ステッパー・ケース）は新感覚の推理ゲーム！新人捜査官ノートリックとなり、殺人事件の現場で手がかりを捜索。超能力で作成された文書をもとに矛盾を指摘し、トリックを解き明かせ。謎を解明するたび、事件の核心に近づいていく。隠された真実を暴け！"
   },
   {
     "id": 1018850,
@@ -13017,7 +13091,8 @@ const STEAM_GAMES = [
     "price": 1104,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "A heartbroken clown, wayward souls, and juicy mechanical lips. As “The Big Event\" draws near, help the troubled residents of the Habitat and de-mask the mysterious Doctor Habit... before it's too late."
   },
   {
     "id": 2871440,
@@ -13025,7 +13100,8 @@ const STEAM_GAMES = [
     "price": 1105,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/659664061e3970cb6c1cde802acd6a5a3e947b16/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『イラロジChoo：ネズミのお部屋をデコレート』版は、パズルを解いて家具を手に入れ、ネズミのお友達のお部屋をデコレートしてあげるゲームだよ。快適で可愛さいっぱい！どんどん家具や装飾品を集めてね！"
   },
   {
     "id": 2614070,
@@ -13033,7 +13109,8 @@ const STEAM_GAMES = [
     "price": 1120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614070/a69744995028739736eff46edac1fcd2419e674c/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A new battle begins for Junnosuke—backed by the FS Big Three! “This is what it truly means for the minority to get vengeance.”"
   },
   {
     "id": 2983250,
@@ -13041,7 +13118,8 @@ const STEAM_GAMES = [
     "price": 1120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983250/e1eeffcd8a09cbe64648569c43e692303115037f/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "真夏の空の下に綴られる「親子の愛」の物語―― ビジュアルノベルスタジオ「Key」のデビュー2作目となる「AIR」がSteamに登場！ 外伝小説「初空の章」と共にフルボイスでお届けします！"
   },
   {
     "id": 3599690,
@@ -13049,7 +13127,8 @@ const STEAM_GAMES = [
     "price": 1120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3599690/1c66aeafc9af8b1ef972b5cca77e9bbf408b4783/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Explore a series of whimsical, interconnected worlds to steal everything not nailed down. Make a garbage bin a garbage home :)"
   },
   {
     "id": 4876650,
@@ -13057,7 +13136,8 @@ const STEAM_GAMES = [
     "price": 1120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876650/9b84c093119431bd0adc3c18e789b81b27614382/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "そのブロックの山の下のどこかに、あなたの床がある。マグネットグローブ、ふるい、そしてパーツを追う視覚で、攻略不能な「山」を仕分けよう。ラベル付きの引き出しを満たし、パーツを引き出し、MOCがブロックひとつずつ組み上がるのを見届けよう。心地よく、満たされる、たったひとつのルールに支配された世界、決して色で仕分けるな。"
   },
   {
     "id": 346110,
@@ -13065,7 +13145,8 @@ const STEAM_GAMES = [
     "price": 1122,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Stranded on the shores of a mysterious island, you must learn to survive. Use your cunning to kill or tame the primeval creatures roaming the land, and encounter other players to survive, dominate... and escape!"
   },
   {
     "id": 1217060,
@@ -13073,7 +13154,8 @@ const STEAM_GAMES = [
     "price": 1127,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/0b6ae1e41c1723c125d3566f0e53eede888b420c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Gunfire Rebornは、FPS、Roguelite、RPG内容を備えたアドベンチャーレベルのゲームです。プレイヤーはさまざまな能力を持つヒーローを操作して、さまざまな成長やゲームプレイを体験したり、ランダムにドロップした武器を使用してランダムな世界で冒険したりできます。このゲームは、シングルプレイもでき、または最大4人の協力プレイもできます。"
   },
   {
     "id": 32470,
@@ -13081,7 +13163,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32470/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Command or corrupt an entire galaxy in the definitive Star Wars strategy collection. It is a time of galactic civil war. Will you take up the reins of the Rebellion, assume control of the Empire, or rule the Star Wars Underworld?"
   },
   {
     "id": 1033420,
@@ -13089,7 +13172,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1033420/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "It's Sora and Kakeru's time to shine when the action heats up in 9-nine-: Episode 2. Can they take down the murderer before it's too late for them both?"
   },
   {
     "id": 1043810,
@@ -13097,7 +13181,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1043810/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "In Tactical Breach Wizards, you lead a team of renegade wizards in kevlar through turn-based battles to unravel a modern conspiracy plot. Combine their unique spells in clever ways, or rewind time to try every crazy plan you can think of to punch a Traffic Warlock through a 4th story window."
   },
   {
     "id": 1123450,
@@ -13105,7 +13190,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123450/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "塗り絵の世界を舞台にした、トップダウン視点のアドベンチャーゲームです。塗り絵の能力を駆使し、冒険したり、パズルを解いたり、友達を作ったり、何にでも絵を描いてみましょう！本作は『Wandersong』や『Celeste』等の作品を手掛けた開発陣が贈る最新作です。"
   },
   {
     "id": 1201270,
@@ -13113,7 +13199,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201270/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "高校生活、そして世界の終わりが近づく中で二人の優しい高校生が自分探しの旅に出かける青春アドベンチャー。90年代後半のインドネシアの田舎町を舞台に秘密を解き明かそう。超能力を使って他人の心の中へ飛び込んだり、猫と仲良くしたりしよう。"
   },
   {
     "id": 1295320,
@@ -13121,7 +13208,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295320/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Push, slice, ingest, flip, and squish worms in this puzzle game in which you play as a little sentient tin can."
   },
   {
     "id": 1586800,
@@ -13129,7 +13217,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/8edc61fc0d72593f6c059e6880a0aab62fafe4d8/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "可愛らしい冒険に出発して、新しい友達と出会って、島を丸ごと楽しもう。 登ったり、泳いだり、空を飛んだり、滑ったりして、旅の途中で出会う様々なキャラクターと仲良くなろう！"
   },
   {
     "id": 1782120,
@@ -13137,7 +13226,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/6dc8b112ee80c42a8c998d7fb77a7e217023582b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "4人オンライン協力プレイに対応！60万本以上を販売した『ZERO Sievert』は、見下ろし型ピクセルアートのPvEエクストラクションシューター。自動生成される荒野へ、ソロでもフレンドとでも挑め。入るのは簡単。だが、出られるかは話が別だ。"
   },
   {
     "id": 1996010,
@@ -13145,7 +13235,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996010/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "時は1990年。「エドワード・クロウ」の謎の失踪と、彼のテーマパーク「クロウ・カントリー」の突然の閉園から2年が過ぎた。主人公「マーラ・フォレスト」がやってきたことで、その沈黙は破られる。真実を知るには、クロウ・カントリーの暗い奥深くへと進み、答えを見つけ出すしかない…。"
   },
   {
     "id": 2059670,
@@ -13153,7 +13244,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059670/4f94670487dfe4428d0db93c8c86f3cc1d0b08ed/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "クイルが戻ってきた――しかし今度は追われる立場だ。この世界を崩壊させようともくろむ者たちは、彼女が所有するガラスをねらっている。どんな手を使ってでも奪うつもりだ。 世界を救おうとするクイルを後押しできるのは、あなたしかいない。伝説はふたりでつくるのだ。"
   },
   {
     "id": 5279840,
@@ -13161,7 +13253,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あなたは人類が残したゴミをすべて片付けるため、ひとり取り残されたロボット。ゴミを一つずつ解体し、ツールやアップグレード、そして頼れるお手伝いボットたちへとリサイクルしよう。ゴミを積み上げて地球をよみがえらせる、物理演算インクリメンタルゲーム。ソロでも、最大2人のフレンドとの協力プレイでも遊べる。"
   },
   {
     "id": 5527800,
@@ -13169,7 +13262,8 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/ee8ca4c46b758c01f7e3199f2a686165092704e1/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "90日後、小惑星が地球に衝突する。政府が入札を開くと、来たのは自前のつるはしを持った鉱夫一人。金はいらない、小惑星が自分で払うと言う。一人称視点で500万m³を掘り、鉱石を売り、あなたが掘っている間も撃ち続ける母船の砲台を買おう。ソロでも、最大8人のオンライン協力プレイでも遊べる。"
   },
   {
     "id": 1533420,
@@ -13177,7 +13271,8 @@ const STEAM_GAMES = [
     "price": 1160,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「Neon White」は真珠のような天国の門を越えた先を舞台にした、ハイペースな一人称視点のアクションプラットフォーマー。"
   },
   {
     "id": 1747050,
@@ -13185,7 +13280,8 @@ const STEAM_GAMES = [
     "price": 1170,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747050/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "The Freelance Police are back on the crime beat in a newly remastered version of their second episodic season. Zombies will dance. Mariachis will sing. A giant battle robot will trash the streets. And when their friends’ lives are at stake, Sam & Max will risk their very souls to set things right."
   },
   {
     "id": 2882440,
@@ -13193,7 +13289,8 @@ const STEAM_GAMES = [
     "price": 1170,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882440/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ドット絵表現の限界に迫る、疑似3Dならではの没入体験 STGだから実現可能な、BGMとステージ展開の完全融合 全てのシーンを繋ぐ立体的シームレス演出 近接破壊で難度とスコアが劇的にアップ「バーサクシステム」を搭載した危険行為推奨STG"
   },
   {
     "id": 2201940,
@@ -13201,7 +13298,8 @@ const STEAM_GAMES = [
     "price": 1176,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201940/6a33c6dd4ebfd696f45e937d31f80aef160c3070/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "トーチとハンマーの埃を払って - 仕事に戻る時です、新しい仕事があります。世界最大級の船の墓場がある新しいビーチコーストを訪れ、巨大な船のパーツを解体し、貴重な鉄を何トンも集めましょう。腕まくりをして、仕事に戻る時間です。"
   },
   {
     "id": 1290000,
@@ -13209,7 +13307,8 @@ const STEAM_GAMES = [
     "price": 1188,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/9d9f1f777477c1b7286f153be8f9e317eeabbfd3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "PowerWash Simulatorで高圧水を放水しよう！高圧水の心地よい音で悩みを洗い流しましょう。高圧洗浄でピカピカに洗う素朴な満足感から始まり、パワーウォッシャーのスイッチを入れて、あらゆる泥や油汚れをすべて吹き飛ばしましょう。"
   },
   {
     "id": 2146170,
@@ -13217,7 +13316,8 @@ const STEAM_GAMES = [
     "price": 1188,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2146170/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "名作JRPG「バテン・カイトス 終わらない翼と失われた海」「バテン・カイトスⅡ始まりの翼と神々の嗣子」の2作品が、進化したグラフィックやゲーム進行を手助けする新機能などにより、更に遊びやすくなってSteamで登場！"
   },
   {
     "id": 2375550,
@@ -13225,7 +13325,8 @@ const STEAM_GAMES = [
     "price": 1188,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2375550/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "かつて伝説の極道と呼ばれた男、桐生一馬は愛する家族を守るため、自らの名まで捨て闇に生きていた・・・。 桐生一馬の視点から、『龍が如く６ 命の詩。』以降の空白の物語を描く完全新作。 進化したバトルアクションや新ステージに加え、やり込み要素満載のプレイスポットも健在。"
   },
   {
     "id": 2198150,
@@ -13233,7 +13334,8 @@ const STEAM_GAMES = [
     "price": 1190,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/04e34a74d1939044b8ab95afb5144bc4fd841300/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Tiny Gladeは小さなジオラマビルダーゲームです。ちょっとヘンテコなお城や、居心地のよさげなコテージ、ロマンを感じさせる遺跡などが思いつくままに作れます。手続き生成で賑やかになっていく原っぱにて、グリッドのない建物づくりが生み出す魔法をいろいろと試してみましょう。マネジメントや戦闘、ゴールの要素はないので、肩の力を抜いて、人里離れた丘をいい感じのジオラマにしてみましょう。"
   },
   {
     "id": 2869860,
@@ -13241,7 +13343,8 @@ const STEAM_GAMES = [
     "price": 1190,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869860/b8a2ecb62b85dd26e827f2ff20e1cf007a439e4d/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Can you find love at the nerdiest convention ever? \"Monster Con\" goes back to the multiplayer dating sim formula: go through absurd and funny situations as you find love among six sexy monsters! Who will you romance? The mimic who cosplays? The idol clown? Or the eldritch cutie? (There's also Liam)"
   },
   {
     "id": 255710,
@@ -13249,7 +13352,8 @@ const STEAM_GAMES = [
     "price": 1197,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/4cf458b43b41e4f86d3e4e604e7a7577c7926b01/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Cities: Skylines is a modern take on the classic city simulation. The game introduces new game play elements to realize the thrill and hardships of creating and maintaining a real city whilst expanding on some well-established tropes of the city building experience."
   },
   {
     "id": 1868140,
@@ -13257,7 +13361,8 @@ const STEAM_GAMES = [
     "price": 1200,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/cfdc3d184fb5f3cbf9fff9b25bb1bce6f1baf673/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ふしぎなブルーホールにようこそ！「デイヴ・ザ・ダイバー」は昼の間海を探検し魚を獲って、夜は得た食材で寿司屋を運営するハイブリッド・海洋アドベンチャーゲームです。個性豊かな仲間たちと共にブルーホールの奥に秘められた謎を解き明かしましょう！"
   },
   {
     "id": 3551190,
@@ -13265,7 +13370,8 @@ const STEAM_GAMES = [
     "price": 1200,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3551190/665af093b17d1d01fcc722cdf9474b820c5f7543/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "最終回収SQUAD : The Last Salvage Squadは、往年のSF作品に登場するようなエイリアン兵器をモチーフとした敵勢力に対して戦いを繰り広げるシングルプレイ2.5D FPSです。"
   },
   {
     "id": 4873130,
@@ -13273,7 +13379,8 @@ const STEAM_GAMES = [
     "price": 1215,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873130/55defe7d4fe3cf2b6cab08500b888d26d3693546/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "シングルプレイの経営シミュレーションで、自分だけのファンタジーMMOを構築・運営・プレイ。世界、クラス、戦利品、レイドを設計し、シミュレートされた冒険者たちがプレイし、ギルドを結成し、レアドロップを追い求める姿を見守りましょう。彼らに購読を続けてもらい、自らもキャラクターでログインして、あなたのMMOをSteamワークショップで共有しましょう。"
   },
   {
     "id": 648100,
@@ -13281,7 +13388,8 @@ const STEAM_GAMES = [
     "price": 1222,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648100/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「現実（リアル）の人狼」。 その恐怖を体感せよ。"
   },
   {
     "id": 1069230,
@@ -13289,7 +13397,8 @@ const STEAM_GAMES = [
     "price": 1233,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069230/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "《月影魅像-解放之羽-》是由日本美少女游戏品牌Applique制作的一款悬疑传奇题材作品。本作由小田原箱根负责作画、桐月编写剧本、鹰石忍制作音乐。讲述了一个层层剥茧，需要完成十几种不同结局才能最终了解全貌的精彩故事。本作曾荣获萌系游戏大赏2017年度话题金奖。"
   },
   {
     "id": 588650,
@@ -13297,7 +13406,8 @@ const STEAM_GAMES = [
     "price": 1240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Dead Cells』は、ローグライトとメトロイドヴァニアにインスピレーションを得たアクションプラットフォーマー。プレイヤーは、無秩序に広がり絶えず変化する城を探索することになる…むろん2Dのソウルライクな戦闘で戦って、番人を通過することができたらの話だが。チェックポイントなし。殺して、死んで、学ぶ。その繰り返しだ"
   },
   {
     "id": 1931770,
@@ -13305,7 +13415,8 @@ const STEAM_GAMES = [
     "price": 1240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "各種ゲームアワードで評価されたパズルアドベンチャーゲーム。プレイヤーのあなたは旅人となり、塔に暮らす人々の間に繋がりを取り戻しに向かいます。バベルの塔から着想を得て作られた魅力あふれる世界。そこでかわされる古代の言語を、よく見て、よく聞いて、読み解きましょう。"
   },
   {
     "id": 1850570,
@@ -13313,7 +13424,8 @@ const STEAM_GAMES = [
     "price": 1245,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/f98586104479ed55cdb3de18c42b0dc6120691fe/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ゲームクリエイター・小島秀夫が創造する全世界待望のゲーム体験に新要素を加えた、PC版『DEATH STRANDING DIRECTOR’S CUT』登場！ 繋がりを失い、孤立した人々のために サム・ポーター・ブリッジズは、“未来” を運ぶ任務に赴く。分断された世界を繋ぎ直すことができるのか？"
   },
   {
     "id": 432350,
@@ -13321,7 +13433,8 @@ const STEAM_GAMES = [
     "price": 1250,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/432350/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "パロディあり、ギャグあり、ブラックユーモアあり、ファンサービスありの、ターン制RPG。ちなみに戦略溢れるバトルや魔物の捕獲、大量の宝もあるぞ！"
   },
   {
     "id": 2870790,
@@ -13329,7 +13442,8 @@ const STEAM_GAMES = [
     "price": 1250,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "1～4人でいたずら好きなアライグマのギャングを操作して遊ぶ、ハチャメチャな協力型サンドボックスゲーム。奇想天外なミッションをクリアし、盗めるものは何でも盗み、ギャングを刑務所送りにしようと企むしつこい駆除業者を出し抜こう。"
   },
   {
     "id": 738540,
@@ -13337,7 +13451,8 @@ const STEAM_GAMES = [
     "price": 1254,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/738540/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『テイルズ オブ』シリーズ屈指の人気作が、10年の時を経て蘇る！ オリジナル版で配信された衣装コンテンツも多数収録！ 『正義』を貫き通すことの大切さを題材にした感動の物語を、更に美しいグラフィックで今再び楽しもう！"
   },
   {
     "id": 567640,
@@ -13345,7 +13460,8 @@ const STEAM_GAMES = [
     "price": 1257,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/567640/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "新章開幕！！嘘、ハッタリ、騙し合い、もてる言葉の全てを使って論破せよ！！ 学級裁判で相手の矛盾を論破し、殺人事件の犯人を暴いていくハイスピード推理アクション『ダンガンロンパ』シリーズの最新作。"
   },
   {
     "id": 2103140,
@@ -13353,7 +13469,8 @@ const STEAM_GAMES = [
     "price": 1260,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/a62237d2bc60874f9dbd5ee499e552660263d51a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Magicraft』は、想像を絶する魔法効果に合わせて様々な魔法を駆使するローグライクゲームで、超自由度の高い構築は開発者でも尽きることがありません。"
   },
   {
     "id": 3081840,
@@ -13361,7 +13478,8 @@ const STEAM_GAMES = [
     "price": 1260,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081840/6f35357d80428b143db6b0f9f12e200dcabf76ba/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "乱れてしまった「時間」を修復するため、剣を取り時を操る2Dアクションゲーム。 気高く、激しく戦え。貴方こそ時の監視者オーロ・クロニーなのだから。"
   },
   {
     "id": 3238580,
@@ -13369,7 +13487,8 @@ const STEAM_GAMES = [
     "price": 1260,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238580/802dfd8cabb33c25951de4938fad83e23a65ba3b/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ケフリングは小さいかもしれませんが、彼らの王国建設の冒険は巨大です。A World of Keflings で友達と一緒に世界を構築しましょう。2010 年の古典的な都市建設アドベンチャーのこのアップデートで、資源を収穫し、ロボットを組み立て、ドラゴンと友達になり、不気味な魔女がさらに不気味になるのを手伝ってください。"
   },
   {
     "id": 5266240,
@@ -13377,7 +13496,8 @@ const STEAM_GAMES = [
     "price": 1260,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/915a1fde616095ddc891f9069a4896446fdfb85d/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "一人称視点のジャガイモ皮むきゲーム。ナイフがある。バケツがある。ジャガイモの山がある。本物の物理演算で皮をむこう。薄く切って、無駄にしない。もっと良い道具を買おう。山がなくなるまでむき続けろ。君ほど上手くむける者はいない。"
   },
   {
     "id": 678950,
@@ -13385,7 +13505,8 @@ const STEAM_GAMES = [
     "price": 1267,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「ドラゴンボール」本格格闘ゲームが登場。開発は格闘ゲームで定評のあるアークシステムワークス社。ビジュアルは、まるでアニメを自ら動かしているかのような「超ハイエンドアニメ表現」を採用。かつてないバトルへのこだわり、アニメ表現への追及などの魅力が詰まった「新約ドラゴンボールバトル」をご堪能ください。"
   },
   {
     "id": 2914150,
@@ -13393,7 +13514,8 @@ const STEAM_GAMES = [
     "price": 1270,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/0e7ec5599f641aa3a9ca5103893898c53a74e6d2/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ゆんゆん電波シンドローム』はヒキコモリの少女が、電波ソングでハイになった脳みそでラブリーな怪文書をポストし、世界をゆんゆんに狂わせていくリズムアドベンチャーゲームです。 オタクの電波でこのゴミクソ世界をくるくるにねじ切ってスクラップにしましょう。"
   },
   {
     "id": 2238470,
@@ -13401,7 +13523,8 @@ const STEAM_GAMES = [
     "price": 1275,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238470/bb48e6f199cf0e7366d221d59fe16790e4d49e90/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "グリムシャー村を致命的な疫病が脅かしています。農場を管理し、自然の恵みを採取し、収穫物が腐らないようにし、貯蔵庫を満たしましょう。あなたはコミュニティを団結させ、生き延びることができますか？"
   },
   {
     "id": 3045200,
@@ -13409,7 +13532,8 @@ const STEAM_GAMES = [
     "price": 1275,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045200/3c0312cf8db4cc3f243e09bbecc5e1be92c81d41/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "THE BEAT REVOLVES AROUND YOU in Beatblock, the headspinning rhythm-action game! Move your paddle and block to the beat in simple yet deviously bombastic levels, each complete with their own unique theming and visuals."
   },
   {
     "id": 2142790,
@@ -13417,7 +13541,8 @@ const STEAM_GAMES = [
     "price": 1280,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9b112d1eec7cda592c2c96b50f66421f80cde937/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "今すぐ夢の生活をスタート！可能性に満ちた世界を探検しながら、理想の農場を築きましょう。魔法に、ロマンスに、冒険に。どこか懐かしいこの農場ライフシムRPGでは、これらすべてがあなたを待っています！"
   },
   {
     "id": 4253570,
@@ -13425,7 +13550,8 @@ const STEAM_GAMES = [
     "price": 1280,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/ae28480f4d55fc2a297dc77936a2bdc02d2e0e73/capsule_231x87_alt_assets_2.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "長年蓄積した埃や錆、そして経年変化を丁寧に取り除き、時代を経たものの本来の姿を取り戻しましょう。Reshineは、ミニマルで心安らぐ体験です。様々な道具を使って、長い年月分の汚れが目の前で落ちていく様子をご覧ください。管理するものもプレッシャーも一切ありません。長い時を経たものに自分の手で新しい命を与える達成感をお楽しみください。"
   },
   {
     "id": 1564790,
@@ -13433,7 +13559,8 @@ const STEAM_GAMES = [
     "price": 1285,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1564790/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Submachine is a hand-drawn puzzle adventure game. You find yourself in a vast network of desolate locations containing puzzles, secrets, notes and items to collect to help you along the way. Follow the story of a banished lighthouse keeper to discover his descent into ruins."
   },
   {
     "id": 1361210,
@@ -13441,7 +13568,8 @@ const STEAM_GAMES = [
     "price": 1300,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/1e259fa569483fd9b39fc72ca09d6a141a390aeb/capsule_231x87_alt_assets_22.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "この激しく残酷なアクションシューターで、血に飢えた敵の大群からテルティウムの街を奪回しましょう。『Warhammer 40,000:Darktide』は、「Vermintide」を制作した受賞歴のあるチームがお届けする、協力モードに焦点を当てた新しいゲーム体験です。 テルティウムが崩壊すると、はぐれ者たちが立ち上がります。"
   },
   {
     "id": 2299900,
@@ -13449,7 +13577,8 @@ const STEAM_GAMES = [
     "price": 1300,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299900/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "15世紀のスロバキアを舞台にしたJRPG『フェルヴィデック』では、酔っ払い騎士のパヴォルとして冒険に出ます。多彩で個性豊かなキャラクターと出会い、国民を苦しめるフス派やオスマン軍を追い払いましょう！"
   },
   {
     "id": 2624280,
@@ -13457,7 +13586,8 @@ const STEAM_GAMES = [
     "price": 1300,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2624280/d5f7e78619ae8981a2a27928242231647d1f1889/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Prepare yourself for the long awaited sequel. You will 360. You will noscope. You will see some weird af s*** on your quest to destroy the Illuminati and rescue the memes. Are you ready for 420BLAZEIT 2????!!1"
   },
   {
     "id": 531510,
@@ -13465,7 +13595,8 @@ const STEAM_GAMES = [
     "price": 1320,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/531510/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Just Shapes & Beatsはカオスな協力系音ゲー。プレイの基本は3つで、Shapesを避け、ガンガン来るBeatsに突撃し、やられる。それを繰り返していくだけ！"
   },
   {
     "id": 3855540,
@@ -13473,7 +13604,8 @@ const STEAM_GAMES = [
     "price": 1320,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3855540/b4b4d8fe33dce05bf0d22bf4c4db986cdbdac802/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "絶望、恐怖、狂気、再び。 『不思議の国のアリス』『鏡の国のアリス』原作。 「狂気の世界の探索」「魔獣との死闘」をテーマにした、 異色のダークメルヘンファンタジー×サイコホラーRPG。"
   },
   {
     "id": 3103780,
@@ -13481,7 +13613,8 @@ const STEAM_GAMES = [
     "price": 1344,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103780/432cd96534e19e7a703a016cf5b39011c1d91bf9/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『DRAPLINE（ドラプリン）』は、なんでも食べるドラゴン娘を1年間で最強に育てる育成ローグライトゲームです。あれこれ食べさせて能力を上げ、様々なスキルを組み合わせて自分だけの戦略を構築し、迫る災いを打ち破りましょう！"
   },
   {
     "id": 1172620,
@@ -13489,7 +13622,8 @@ const STEAM_GAMES = [
     "price": 1347,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/5d210ce2851af775943157ce7e97dc5fc27e1d9d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "『Sea of Thieves』は大ヒット海賊アドベンチャー ゲームで、失われた秘宝の略奪、激しい戦闘、海の怪物の討伐など、「海賊」と聞いて期待するあらゆることを体験できます。この『Sea of Thieves』の改訂版 (デジタル ボーナス メディアへのアクセス付き) で、海賊の世界に飛び込みましょう。"
   },
   {
     "id": 1304930,
@@ -13497,7 +13631,8 @@ const STEAM_GAMES = [
     "price": 1350,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
   },
   {
     "id": 3167020,
@@ -13505,7 +13640,8 @@ const STEAM_GAMES = [
     "price": 1350,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167020/7c2aff88e9dec754268cebac09113f5a41bc792e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "《エスケープ フロム ダッコフ》はアヒルだらけのPVE見下ろし型脱出シューター。何もない状態から物資を集め、隠れ家を豊かにし、装備を強化して、虎視眈々と迫る敵鴨から生き残るか——逃げ延びろ！"
   },
   {
     "id": 2379780,
@@ -13513,7 +13649,8 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/554b5f66f60e80b43f910cba21d23af16ed897be/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ポーカーとローグライクが融合されたBalatroは、満足度いっぱいのデッキビルダーゲームです。違法ポーカー・ハンドを出して、ゲームチェンジャーのジョーカーを発見して、アドレナリン全開の強烈コンボを繰り出しましょう！"
   },
   {
     "id": 2527500,
@@ -13521,7 +13658,8 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/26205ffb38e31782ed354fe6081c115299ca34ac/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "様々なゲームに登場するあなた好みの女の子。そんな彼女がもし現実に隣にいてくれたら…？予測不能で怒涛の展開が待ち受ける美少女ホラー！"
   },
   {
     "id": 2763470,
@@ -13529,7 +13667,8 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763470/8b253052073d244501eb013e2f5b91472005665a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1950年代中頃、架空のヨーロッパの街を舞台に、ある殺人事件を何度も解決していくループ型ミステリーアドベンチャーゲームです。 真犯人を突き止めても時間は巻き戻り、別の犯人によって異なる方法で殺される宿敵。 あなたは繰り返される時間の中で、隠された真実に辿り着くことができるでしょうか？"
   },
   {
     "id": 3084280,
@@ -13537,7 +13676,8 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084280/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『三相奇談』の舞台は、空想上の東方世界である。青龍城、それは数千年前から、ヒト、アヤカシ、龍族が生息する町である。だが今ではかつての繁栄を失い、道術、絡繰術、それから失われた古代技術が横行する混沌の時代に陥った。今、この町に闇が忍び寄り、未曾有の危機が訪れようとしている……"
   },
   {
     "id": 3180070,
@@ -13545,7 +13685,8 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/a0296bed6a8cc9d5effb1d1eebf55525b695bad7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "警告。外に出てはならない。ドアを開けてはならない。窓を開けてはならない。入れていいのは人間だけ。来訪者は皆殺せ。終末の時代、パラノイアを巡る不安ホラー。"
   },
   {
     "id": 2111190,
@@ -13553,7 +13694,8 @@ const STEAM_GAMES = [
     "price": 1361,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111190/4f0988b8b1c1f59fe30cc59df9c12c11f21df3c7/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "\"MULLET・MADJACKはシングルプレイヤーの、直接クラシックなアニメの中に連れて行ってくれる、高速なFPS。 キャラクターを強化し、最後の階層に到達や、最速タイムを破るか、再挑戦もできる。急がば回れ…？敵たちをなぎ倒せ！\""
   },
   {
     "id": 1434480,
@@ -13561,7 +13703,8 @@ const STEAM_GAMES = [
     "price": 1368,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434480/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "《爱上火车-Last Run!!-》是日本美少女游戏知名品牌Lose所制作的E-mote视觉小说。本作为本篇故事的二次强化版与各路线后日谈及续集的合集，拥有相当于两部作品的内容，字数高达200万字。本作由Cura担当原画与人物设计，进行豹负责剧本，并由tO(と)主导演出效果。中日文版同步在日本与海外进行发售。"
   },
   {
     "id": 1104280,
@@ -13569,7 +13712,8 @@ const STEAM_GAMES = [
     "price": 1380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104280/1e0ee7d848005b47f880056b70dc3dc732ff5920/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "不条理かつ壮大な世界観のアクションRPG！過去から来た邪悪な魔術師 The Slormancer に率いられた敵の大群との戦い。特徴：戦いを通じて得られる莫大なアイテムや戦利品。長時間プレイできるコンテンツと熱狂させるゲームプレイ。魅力的なピクセルアート。"
   },
   {
     "id": 1621690,
@@ -13577,7 +13721,8 @@ const STEAM_GAMES = [
     "price": 1380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1から8人のプレイヤー対応の採掘サンドボックスアドベンチャーで、クリーチャーやレリック、資源が潜む無限の洞窟を探索しよう。採掘、建設、バトル、クラフト、そして農業し、古代のコアの謎を解き明かせ。"
   },
   {
     "id": 2670630,
@@ -13585,7 +13730,8 @@ const STEAM_GAMES = [
     "price": 1380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670630/af5b359eff1a63720c22eb691a190501b5568571/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "自分のスーパーマーケットを運営しよう！棚に商品を補充し、価格を設定し、支払いを受け付け、スタッフを雇い、店舗を拡大し、万引き犯に対応し、レイアウトをデザインしよう。オンラインや街の地元市場から商品を仕入れ、オンライン注文を直接お客様に配達します。"
   },
   {
     "id": 3164500,
@@ -13593,7 +13739,8 @@ const STEAM_GAMES = [
     "price": 1380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/986ee9a7a25cb0e61d1530cc3cd7e3e06aa68733/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more."
   },
   {
     "id": 359870,
@@ -13601,7 +13748,8 @@ const STEAM_GAMES = [
     "price": 1385,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359870/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "日本のみならず、全世界でも大ヒットを記録したFINAL FANTASY XとFINAL FANTASY X-2が、HDリマスター化されて PC / Windows に登場！"
   },
   {
     "id": 268910,
@@ -13609,7 +13757,8 @@ const STEAM_GAMES = [
     "price": 1386,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "『Cuphead』はシングル/協力プレイ型で、ボスバトルを中心とするシューティングアクション。1930年代のカートゥーンにインスピレーションを得た本作のビジュアルと音楽は、当時のアニメーション制作過程をを緻密に再現。セル画ですべて手描き、背景は水彩画、音楽も録り下ろしのジャズ楽曲を使用しています。"
   },
   {
     "id": 1150690,
@@ -13617,7 +13766,8 @@ const STEAM_GAMES = [
     "price": 1386,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "個性豊かな友達、そしてエネミーでいっぱいの奇妙な世界を探検しましょう。やがて、あなたが選んだその道が、あなたの運命を決定づけるでしょう。おそらく……他の誰かの運命も。"
   },
   {
     "id": 2089600,
@@ -13625,7 +13775,8 @@ const STEAM_GAMES = [
     "price": 1386,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089600/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "呪いの箱、事故物件、異界... 「都市伝説」の正体とその向こう側にある真実... 呪物、怪異などの調査・回収を行う『都市伝説解体センター』。 その調査員である主人公が、能力者の廻屋渉とともにさまざまな依頼を解決していく、アドベンチャーゲームです。"
   },
   {
     "id": 3061810,
@@ -13633,7 +13784,8 @@ const STEAM_GAMES = [
     "price": 1386,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/25e44963d648fefb352c33d0c2d6d017bb3925ed/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "真島吾朗を主人公とし『龍が如く８』の後の世界を描いた完全新作。 今回の舞台は島、そして…海!! 海賊船「ゴロー丸」で大海原を冒険！ 爽快で新しいバトルアクションに加え、やり込み要素満載のプレイスポットも健在。 豪華俳優陣が演じる魅力的な新キャラクターにも注目。"
   },
   {
     "id": 359550,
@@ -13641,7 +13793,8 @@ const STEAM_GAMES = [
     "price": 1390,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/aff26b7a8281122f587f718956fbb4121a408c24/capsule_231x87_alt_assets_30_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「レインボーシックス シージ」は、優れた計画とその遂行が勝利をもたらす、戦術的なチームベースの素晴らしいシューターゲームだ。"
   },
   {
     "id": 1188930,
@@ -13649,7 +13802,8 @@ const STEAM_GAMES = [
     "price": 1400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188930/2e97d7abfbb7c15a81fa763606a42daf0713b8c0/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "クロノアークはRPG, カードゲーム, ローグライクゲームを組み合わせたシングルプレイ用ゲームです。個性豊かな仲間をスカウトし、様々なスキルで最強のパーティーを組み、歪んだ世界を救ってください！"
   },
   {
     "id": 2162800,
@@ -13657,7 +13811,8 @@ const STEAM_GAMES = [
     "price": 1400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/5cdaa9e8359c7c39de9b96aeba814616c59641cb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "巨大な宇宙工場建設がテーマの工場ゲームの世界に飛び込みましょう。広大な複数階層の工場を設計し、無限の生産ラインを実現しましょう。敵の脅威を受けることなく、マイペースに徐々に難易度が上がる自動化目標に取り組みます。"
   },
   {
     "id": 2840190,
@@ -13665,7 +13820,8 @@ const STEAM_GAMES = [
     "price": 1400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840190/6d0b83cde51031401099907fcce42378d7f5aa27/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "THE WORLD IS ENDING AND THE GODS ARE SQUABBLING! Suck up and launch dialogue in a world of puzzles, puppets, and weird gods… or THE RIFT WILL CONSUME US ALL!"
   },
   {
     "id": 1259420,
@@ -13673,7 +13829,8 @@ const STEAM_GAMES = [
     "price": 1415,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "\"生き延びろ。敵だらけの世界で。 人間社会が崩壊して2年あまりパンデミックにより狂気と化した”感染者(フリーカー)”たちが跋扈する世界。 そんな極限状態で、生存者たちは生きる理由を探していた\""
   },
   {
     "id": 3285880,
@@ -13681,7 +13838,8 @@ const STEAM_GAMES = [
     "price": 1428,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3285880/f952731af010fbb871ffcccf6a7c5ba56483bd51/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『MONOMOON』では、知識を得た大胆不敵な者だけが、前へと進むことができる。月明かりに導かれ、隠れた真実を解き明かし、こじんまりとしたミステリアスなオープンワールドを歩き回ろう。"
   },
   {
     "id": 4633680,
@@ -13689,7 +13847,8 @@ const STEAM_GAMES = [
     "price": 1440,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633680/426e2b32977f4f3cf7c3650fd0a9aa4d95474705/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "奥深いターン制タクティカルRPG。プレイごとに生まれる物語、敵対勢力、代償を伴う魔法遺物、そして広大なファンタジー・サンドボックスを収録。傭兵団を育て、過酷な戦いを生き抜き、新たなコンテンツを解放しましょう。"
   },
   {
     "id": 3208930,
@@ -13697,7 +13856,8 @@ const STEAM_GAMES = [
     "price": 1445,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208930/9895a7e17d9832b220a8218066c04b66eee7f3cd/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「こんにちは、冒険者さん。今日はどんなクエストを解決しましたか？」 王道ファンタジーのギルド受付シミュレーション『ガルバテイン：冒険者ギルド事務所』"
   },
   {
     "id": 4767430,
@@ -13705,7 +13865,8 @@ const STEAM_GAMES = [
     "price": 1445,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767430/b83901fb2255874a98f29b844c86a5fe0d8c101a/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "夏休みを前に、学内で撮影のアルバイトを始めたあなた。優しく気遣ってくれる学園のマドンナ・劉詩琳先輩、クールな表情に温かさを秘めた文芸派の李飛児先輩、いたずら好きで振り回してくるモデルの後輩・夏薇、そしていつもそばにいる幼なじみの楽彤。卒業シーズンの撮影に向け、それぞれの得意分野を生かして力を合わせる日々。個性豊かな４人と過ごす、あなただけの胸ときめく夏の思い出が、今そっと幕を開ける……"
   },
   {
     "id": 1284190,
@@ -13713,7 +13874,8 @@ const STEAM_GAMES = [
     "price": 1450,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/e664c40b26c93c36d0ee96fa61fe65aa5178f114/capsule_231x87_alt_assets_14_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "宇宙でのサバイバルを目指すオープンワールド・テラフォーミング×クラフトゲーム。1～10人でプレイ可能。居住に適さない環境を作り変えて、人類の住める惑星にしよう。生存の第一歩は資源の収集と基地の建設から。次に酸素、熱、気圧を発生させて、まったく新しい生物圏を作り出そう。"
   },
   {
     "id": 4833450,
@@ -13721,7 +13883,8 @@ const STEAM_GAMES = [
     "price": 1450,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833450/87e3dec9f91181b927c00a5aa73e804d0426c240/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A girl detective faces her darkest mystery yet, in this horror-romance visual novel with stickers, fashion, and bad ends."
   },
   {
     "id": 2138720,
@@ -13729,7 +13892,8 @@ const STEAM_GAMES = [
     "price": 1480,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/99d71852c4c1133b8483eb26d0632aa574c5ca82/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "臨場感あふれる三人称視点で、スピーディーなオンラインサッカーの試合に挑もう。操作するのは自分の選手ひとり。フレンドと3人、4人、5人のチームを組み、スキルを見せつけ、一つひとつのプレーで差をつけよう。"
   },
   {
     "id": 5044940,
@@ -13737,7 +13901,8 @@ const STEAM_GAMES = [
     "price": 1480,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044940/73938f3b3cc61886c4962df50d8a0142aa1bd7da/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Farm marine species, explore fishing grounds, and build automated production lines to turn aquatic commodities into valuable products. Manage your seafood store, export goods, restore the waters, and expand your aquatic business on your own or together with friends in online co-op."
   },
   {
     "id": 2436940,
@@ -13745,7 +13910,8 @@ const STEAM_GAMES = [
     "price": 1485,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/78eca6a13c2b7660aa2a6676f75d348a12d8d4f4/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Dungreed』開発陣が贈る、見下ろし型アクションRPGローグライト。塔の奥深くを探索し、アーティファクトを集めて強化。押し寄せる悪魔の大群を退け、危機に瀕したウサギの村を守り抜こう。"
   },
   {
     "id": 2950790,
@@ -13753,7 +13919,8 @@ const STEAM_GAMES = [
     "price": 1485,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/922472560f653fd897313ab7a10dd86b018d373f/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『IRON NEST』は、巨大な戦車で戦場を制圧する、過激なディーゼル・パンクヘビーアサルトゲームだ。 受信した座標をマップで確認し、油圧システムをフル稼働させて大砲の照準を合わせ、敵に壊滅的な一撃を放て！！⟹オペレーター諸君、最高司令部命令に従うか？"
   },
   {
     "id": 3562120,
@@ -13761,7 +13928,8 @@ const STEAM_GAMES = [
     "price": 1485,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562120/0d11fbaa4d27251fa4a239d928044e98700cc35f/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "魔法の国の学園を舞台に、父親として娘を導く育成シミュレーション。授業、アルバイト、剣術の修行など、育成方法は自由自在。圧倒的ボリュームで描かれる物語は、選択次第で50種類以上のエンディングへと分岐します。あなたの手で世界一かわいいプリンセスを育てましょう！"
   },
   {
     "id": 1876590,
@@ -13769,7 +13937,8 @@ const STEAM_GAMES = [
     "price": 1495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876590/9baf542a9b11a6be6b621de35b41ab4ed744725c/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "スタイリッシュなコミックブック風＆ミニチュア的サンドボックス世界で、軍産複合体とガチバトル！「El Paso, Elsewhere」開発陣の最新作、「ハイパース」で「隠密」、「報復劇」で「スリリング」なハイペースFPSゲーム！"
   },
   {
     "id": 2147950,
@@ -13777,7 +13946,8 @@ const STEAM_GAMES = [
     "price": 1495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147950/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "高次元世界をゴルフで体験しよう！ 常識を超越した高次元コースの数々が君を待つ！4次元コースを自作できるコースエディターも搭載！"
   },
   {
     "id": 3812600,
@@ -13785,7 +13955,8 @@ const STEAM_GAMES = [
     "price": 1499,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/daecd088eeba650f6f325a6bec9fa658271a5e35/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "時代は2000年代半ばの東京。あなたは電子機器修理屋を経営しています。ゲーム機、携帯電話、音楽プレーヤーなどの懐かしいデバイスを修理し、お店を運営していきます。訪れるお客さんと話しながら、様々な物語に耳を傾け、選択し、その選択が彼らの人生と自分のお店へ影響を与える様子を見守りましょう。"
   },
   {
     "id": 2101390,
@@ -13793,7 +13964,8 @@ const STEAM_GAMES = [
     "price": 1500,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/af7168fcbe5353a195b75b5a6728d41176b33971/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "ロスト＆ファウンドCo.はほんわかした世界を駆け巡る捜し物ゲーム。個性的なキャラがいくつもの不思議な場所を探る。 落とし物を見つけながら小さな龍神の返り咲きを目指そう！"
   },
   {
     "id": 2285550,
@@ -13801,7 +13973,8 @@ const STEAM_GAMES = [
     "price": 1500,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285550/bce4036433527d14c4828b01cd823ea056d063e2/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "若き入植者となり、過酷な天候の中、足場を一段ずつ積み上げて空へ伸びる農場を築こう。ガラクタを拾って生き延びるだけの日々から、悠々自適に収穫を楽しむ大農園主へ。気候を変え、荒れ果てた大地を自分だけの楽園へと作り変えよう。"
   },
   {
     "id": 2624670,
@@ -13809,7 +13982,8 @@ const STEAM_GAMES = [
     "price": 1500,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2624670/ba29ae466d79d3f6e8714603e45bdb44e8298dcb/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "98ステージある宝探しと、そんなゲームを作った4人の勇者（？）達のゲームです。"
   },
   {
     "id": 1466860,
@@ -13817,7 +13991,8 @@ const STEAM_GAMES = [
     "price": 1501,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "世界中の何百万人ものプレイヤーを楽しませて早 1 年。数々の栄誉に輝いたベストセラー ストラテジー シリーズは Age of Empires IV:Anniversary Edition として、さらに壮大な、世界の歴史を形作った戦いの真っ只中へとプレイヤーを誘い続けます。"
   },
   {
     "id": 250320,
@@ -13825,7 +14000,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250320/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "From the makers of the 2012 Game of the Year: The Walking Dead, comes a thriller based on the award-winning Fables comic books. As Bigby Wolf you will discover that a brutal, bloody murder is just a taste of things to come in a game series where your every decision can have enormous consequences."
   },
   {
     "id": 736260,
@@ -13833,7 +14009,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「Baba Is You」はゲーム上で従われるルールがステージ内にある接触可能のブロックとして存在するゲームです。全てのステージんいおいて、ルール自体が接触可能なブロックとして配置されています。そのブロックを操作することでステージの原則も変わり、ステージ内のオブジェクトに新しい役割を与えながら予想できない効果を引き起こすことができます！"
   },
   {
     "id": 1264520,
@@ -13841,7 +14018,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1264520/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Vibrant Venture is a singleplayer 2D adventure platformer game featuring a quirky cast of characters! The game features four playable characters with multiple unique abilities that can be combined for extremely versatile, fluid and fun movement!"
   },
   {
     "id": 1361230,
@@ -13849,7 +14027,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361230/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Cleo is a solo-developed, top-down, pixel-art, retro, pirate adventure with a lot of nostalgic flair, humor and a linear story, inspired by the old Zelda games and the classic LucasArts adventure games."
   },
   {
     "id": 2067780,
@@ -13857,7 +14036,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067780/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "多数決で選ばれた者が死ぬ。集められた11人の参加者が生存をかけて舌戦を繰り広げるレトロホラーアドベンチャー。あなたは主人公の女子高生として参加者と共に凄惨なデスゲームからの生還を目指す。ストーリーはプレイヤーの選択で変化するマルチエンディングシステム。結末はあなた次第。"
   },
   {
     "id": 3743260,
@@ -13865,7 +14045,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743260/93440a9d2ff2cca22f527ee639ff7d2dae512c73/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "故郷へ戻り、スレッジハンマーで全てを叩き壊せ。『Virtue and a Sledgehammer』は、ナラティブ重視の探索ゲームだ。生まれ育った場所に、もはや自分の居場所はない——その疎外感を描く衝撃的な物語の中で、自らの過去に対峙しよう。"
   },
   {
     "id": 4968640,
@@ -13873,7 +14054,8 @@ const STEAM_GAMES = [
     "price": 1520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968640/c87a37a5d10a2ac11bf2ab4aded25ca9bc657e12/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Japanese Ramen Simulator』は、最大6人で遊べるラーメン店経営シミュレーター。食材を仕込み、麺を茹で、トッピングを盛り付けて、こだわりの一杯を作ろう。オリジナルメニューを開発し、厨房や客席を自由にレイアウト。仲間との協力でも、一人でも、理想のラーメン店を目指せ！"
   },
   {
     "id": 2515070,
@@ -13881,7 +14063,8 @@ const STEAM_GAMES = [
     "price": 1532,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515070/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ある秘密を抱えた新人メイド「あくあ」と、思い出の記憶を失ったご主人様(プレイヤー)とのひと夏の思い出。 周囲の反対や課された試練に立ち向かう２人に迫る影とはーー ひと夏の身分差純愛ラブストーリー。"
   },
   {
     "id": 1372110,
@@ -13889,7 +14072,8 @@ const STEAM_GAMES = [
     "price": 1535,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "荒木飛呂彦先生が描く独特の表現を再現した格闘ゲーム！ 歴代キャラクターが総勢50名集結し、スタンド、波紋、流法など、各部で活躍した力がぶつかりあう！ 本作ならではの夢の競演、原作では出会うことのないキャラクターたちが交わす掛け合いも必見！"
   },
   {
     "id": 4019220,
@@ -13897,7 +14081,8 @@ const STEAM_GAMES = [
     "price": 1538,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "仕立て屋さんになろう！生地を選び、型紙に合わせてパーツを裁断し、縫い合わせて、夢に描いたドレスを作ろう。実際の洋裁をもとにした、のんびり楽しめるクラフトゲームです。"
   },
   {
     "id": 745880,
@@ -13905,7 +14090,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745880/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "桜を見ながら西瓜を割り、紅葉を見ながら鍋をつつく こんな季節に誰がした！ イレギュラーでシーズナルなシューティング幻想！"
   },
   {
     "id": 937580,
@@ -13913,7 +14099,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/937580/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "月の都から敵が攻めてきた！ その弾幕が過去最狂難易度を誇るのは当然だろう？ ピュアーでルナティックなシューティング幻想！"
   },
   {
     "id": 1043240,
@@ -13921,7 +14108,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1043240/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "飛び出そう、いつも通りの弾幕へ それが結果として世界をひっくり返す事になるだろう プリティでデュアリスチックなシューティング幻想！"
   },
   {
     "id": 1100140,
@@ -13929,7 +14117,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100140/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "我が国には八百万の神々がいる 弾幕は八百万発程度では終わらない ノスタルジックでネイティブな弾幕シューティング原風景"
   },
   {
     "id": 1100150,
@@ -13937,7 +14126,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100150/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "弾幕は 地獄であるほど 美しい 深ければ深いほど地底は地獄の姿を取り戻す ヘリッシュでラブリーな弾幕シューティング地獄"
   },
   {
     "id": 1566410,
@@ -13945,7 +14135,8 @@ const STEAM_GAMES = [
     "price": 1540,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566410/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "買う、売る、貰う、手放す いつから人間は所有権を自由に扱えると勘違いしたのか レインボーでイマモリアルなシューティング幻想！"
   },
   {
     "id": 653530,
@@ -13953,7 +14144,8 @@ const STEAM_GAMES = [
     "price": 1541,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「オブラ・ディン号」 情報、求む 1803年、航海中に消息を絶つ"
   },
   {
     "id": 1045620,
@@ -13961,7 +14153,8 @@ const STEAM_GAMES = [
     "price": 1544,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045620/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ロロナのアトリエ』からはじまった「アーランド」シリーズ。 その「アーランド」シリーズに、待望の第4作が登場！ ロロナの娘ルルアを主人公に、懐かしくも新しい世界で錬金術を巡る冒険譚が幕を開けます。"
   },
   {
     "id": 1388880,
@@ -13969,7 +14162,8 @@ const STEAM_GAMES = [
     "price": 1550,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/8042738cf61b12f6eed4e5ceaad858588def2a66/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "文芸部へようこそ！気になるあの子に詩を書いて、学校内で起こる恋愛の恐怖を体験しよう。世界中で称賛を得たサイコホラーストーリー。"
   },
   {
     "id": 1202540,
@@ -13977,7 +14171,8 @@ const STEAM_GAMES = [
     "price": 1560,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202540/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "記憶喪失の孤児・マルコと銀河を統べるドラゴン・アルコが宇宙で宝探し！？旅の途中、マルコは自身の母親の手掛かりを得る。向かう先は、生まれ故郷の地球だった！"
   },
   {
     "id": 1810820,
@@ -13985,7 +14180,8 @@ const STEAM_GAMES = [
     "price": 1563,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "アトラスの人気3DダンジョンRPGシリーズ第三弾『世界樹の迷宮Ⅲ 星海の来訪者』が美しく、遊びやすくなって蘇ります。 プレイヤーは海都「アーモロード」に集った冒険者として、古代巨大国家の沈没伝説を求めることになります。 誰も踏破したことのない海底迷宮へと足を踏み入れましょう。"
   },
   {
     "id": 2684630,
@@ -13993,7 +14189,8 @@ const STEAM_GAMES = [
     "price": 1566,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684630/5621eac53b3a30ea19bf9294d34ea1c7a4e95feb/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Endacopia is a Point-and-Click Puzzle Adventure that is visually reminiscent of early computer edutainment games... with underlying horrors."
   },
   {
     "id": 2572040,
@@ -14001,7 +14198,8 @@ const STEAM_GAMES = [
     "price": 1575,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572040/0e8fae8c1144edcfb31a665ec23dca1b874faf79/capsule_231x87_alt_assets_2.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Woodo』は、まるで触れることのできる3Dぬりえのような作品。丁寧に作られた木製のジオラマを通して、心安らぐ物語が語られます。プレッシャーなし。ただそこにあるのは、子どもだった頃の気持ちを思い出させてくれる、心地よい世界だけ。"
   },
   {
     "id": 1459800,
@@ -14009,7 +14207,8 @@ const STEAM_GAMES = [
     "price": 1584,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459800/1d5152d6619187578dd5dcb520bf355498136c3a/capsule_231x87_alt_assets_1.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "始まりは火、水、土、空気。その4つが出会ったらどうなるか、実際に見てみよう。『Fakutori』はすべての組み合わせが新たな発見につながる、コジー系自動化ゲーム。100種類以上のエレメントを見つけながら、調和のとれた生産ラインを組んで、謎めいた「伝説のブロック」を探し出そう！"
   },
   {
     "id": 1308700,
@@ -14017,7 +14216,8 @@ const STEAM_GAMES = [
     "price": 1592,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "シンプル&ハードコア。3DダンジョンRPGの深淵がここに。新作『ウィザードリィ外伝』Steamに登場！それぞれに独立した複数のシナリオで終わりなき冒険へと旅立て！"
   },
   {
     "id": 236850,
@@ -14025,7 +14225,8 @@ const STEAM_GAMES = [
     "price": 1598,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/f4e714d0f5a6be6b76e4b7cfddd692ccc689884a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "他に例を見ないレベルの自由度、奥深さ、歴史的正確さを備えたこのゲームで、自分の国を統治し、世界を征服しましょう。世界の歴史を書き換え、歴史に名を残す帝国を作り上げるのです。"
   },
   {
     "id": 3491280,
@@ -14033,7 +14234,8 @@ const STEAM_GAMES = [
     "price": 1600,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491280/f5a52682c476e8f7bb3240ea6d117d5d983414dd/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Learn new tricks, improve your freestyle flow, get inspiration by spectating other pilots, or learn to fly in the first place. The drone setup and physics are already dialed in by Pro pilots, so no need to mess with complicated settings."
   },
   {
     "id": 3669570,
@@ -14041,7 +14243,8 @@ const STEAM_GAMES = [
     "price": 1600,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/0d6a99c774333d83944373b1c0fedbd70feb3a06/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "小さな店から錬金術で億万長者に！フレンドとの協力、魔法設備による自動生産ライン。そして精密な工程を経て作り出されるポーション・宝石・聖遺物…依頼をこなし、商品を売り捌いて、君だけの中世錬金工場を築き上げよう！今すぐVer.1.0でワゴンシステムとアップグレードされた経営システムを体験しよう！"
   },
   {
     "id": 3699590,
@@ -14049,7 +14252,8 @@ const STEAM_GAMES = [
     "price": 1600,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/e151059aaf5e06b9c4ffca30f4f9fa101fadd5e5/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Well Dweller』は崩壊した王国で暮らす、魅力的なキャラクターが多数登場するダークなおとぎ話風のメトロイドヴァニアです。マッチ棒で武装した小さな鳥、グリマーとなって、家族を救うために邪悪な女王を焼き尽くそう。"
   },
   {
     "id": 739630,
@@ -14057,7 +14261,8 @@ const STEAM_GAMES = [
     "price": 1610,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/dfe7779943983fee5396b02bae457295668f44ff/capsule_231x87_alt_assets_15.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can."
   },
   {
     "id": 1260520,
@@ -14065,7 +14270,8 @@ const STEAM_GAMES = [
     "price": 1610,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "箱の中で箱を運んだら、その箱の中でまた箱運び… 無限の繰り返しを利用しながら、洗練されたディープなシステムを楽しみましょう。常識をひっくり返す、めくるめくパズルゲームです。"
   },
   {
     "id": 2701440,
@@ -14073,7 +14279,8 @@ const STEAM_GAMES = [
     "price": 1612,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701440/90eed3734436b8bfc3d133ddbb66a65dca1ae357/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "パラノマサイト FILE38 伊勢人魚物語「この夏 きみと生き残る呪い」新たな土地、新たな伝承、新たな登場人物で始まる青春群像伝奇ミステリーアドベンチャー"
   },
   {
     "id": 2530980,
@@ -14081,7 +14288,8 @@ const STEAM_GAMES = [
     "price": 1622,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530980/9c57ef4d793ac4f0f748b5900a3b568f3feeb40e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「テイルズ オブ グレイセス エフ」が、美しく・遊びやすくなって再登場！ 本編の後日譚となる「未来への系譜編」も収録！ 閃く刃が、今、再び未来を切り開く ――"
   },
   {
     "id": 753640,
@@ -14089,7 +14297,8 @@ const STEAM_GAMES = [
     "price": 1625,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/c3b501a7177b6c902c69565366d4c5f4b82f23fe/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Giant Bomb、Polygon、Eurogamer、The Guardianにゲームオブザイヤー2019の候補として選ばれたOuter Wildsは、終わりのないタイムループに囚われた恒星系で繰り広げられるオープンワールドミステリーで、高い評価を獲得し、賞を受賞しました。"
   },
   {
     "id": 2186680,
@@ -14097,7 +14306,8 @@ const STEAM_GAMES = [
     "price": 1625,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Warhammer 40,000: Rogue Trader』は、Games Workshop社と緊密なパートナーシップのもと制作され、『Pathfinder: Wrath of the Righteous』で知られるOwlcat Gamesの開発チームが手掛ける、シナリオ重視の王道RPGです。"
   },
   {
     "id": 2314820,
@@ -14105,7 +14315,8 @@ const STEAM_GAMES = [
     "price": 1633,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314820/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「ヒラヒラヒヒル」は架空の大正時代を舞台にしたノベルゲームです。 二人の主人公の視点を通して、「風爛症」と呼ばれる「死んだ人間が蘇る病」と戦う人物たちの物語が描かれます。"
   },
   {
     "id": 1366540,
@@ -14113,7 +14324,8 @@ const STEAM_GAMES = [
     "price": 1640,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/b43e122cefea2a22b69903ad87d42e98d4ac44ef/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "宇宙を舞台にしたシミュレーションストラテジーゲーム『Dyson Sphere Program』で、最も効率的なインターギャラクティック工場を築き上げよう。恒星のエネルギーを活用し、資源を集め、生産ラインを設計・構築しながら、小さな宇宙工房から銀河規模の産業帝国へと発展させていこう。"
   },
   {
     "id": 921570,
@@ -14121,7 +14333,8 @@ const STEAM_GAMES = [
     "price": 1643,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "物語の舞台となるのはオルステラ大陸。主人公は８人の旅人たち。きみはその一人としてこの世界を自由に旅することができる。生まれた場所も、旅の目的も、そして特技も異なる８人―― はたしてきみは どのような旅を体験するだろうか？ 旅立とう。きみだけの物語へ――。"
   },
   {
     "id": 1211020,
@@ -14129,7 +14342,8 @@ const STEAM_GAMES = [
     "price": 1644,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211020/33cedd6b937e9ba2931afac3eebf9fe01f466f46/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『ウォブリー・ライフ』は、活気あふれるオープンワールド物理サンドボックス。オンラインまたはローカルの協力プレイで、友達とエキサイティングな仕事やミニゲーム、ちょっと変わったストーリーミッションをプレイしよう。ゲーム内のお金を稼げば、洋服や乗り物、家などを購入できる。さあ、ウォブリー・ワールドを探検しよう！"
   },
   {
     "id": 1451090,
@@ -14137,7 +14351,8 @@ const STEAM_GAMES = [
     "price": 1644,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451090/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "タクティカルRPGの金字塔『タクティクスオウガ』が更なる進化を遂げ、新生！ 『タクティクスオウガ 運命の輪』（2010）をベースに、グラフィックやサウンドをパワーアップしたのみならず、 ゲームデザインに踏み込むことにより、新たな『タクティクスオウガ』として時代に即した発展を遂げました。"
   },
   {
     "id": 2688950,
@@ -14145,7 +14360,8 @@ const STEAM_GAMES = [
     "price": 1650,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/88bb8c23a32afb89d35bcf58d796c99c294449ce/capsule_231x87_alt_assets_5.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "自分だけのスリリングなコースターや素晴らしいウォーター スライダーを作り、究極のテーマパーク体験を管理し、傑作を共有しましょう。このビッグウェーブに乗る準備はできていますか?"
   },
   {
     "id": 2725250,
@@ -14153,7 +14369,8 @@ const STEAM_GAMES = [
     "price": 1650,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725250/5d3cfcc2d00c057b1d888c3f69d0e41fae6c3be6/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "音楽で舞台を指揮しながら進む2Dアクションアドベンチャー・リズムゲーム（音ゲー）。 記憶を失った二人の少女の演劇、美しくも不気味な舞台、忘れ去られた劇場の秘密があなたを待っています。 あなたの選択が、この演劇の結末と二人の運命を変えます。"
   },
   {
     "id": 2903950,
@@ -14161,7 +14378,8 @@ const STEAM_GAMES = [
     "price": 1650,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2903950/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "記憶喪失の探偵見習い「ユーマ」と、ユーマにとり憑く「死に神ちゃん」が未解決事件に挑む。 『ダンガンロンパ』シリーズの制作陣が手掛ける完全新作の「ダークファンタジー推理アクション」が、パワーアップして登場！"
   },
   {
     "id": 3758950,
@@ -14169,7 +14387,8 @@ const STEAM_GAMES = [
     "price": 1656,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3758950/be7fb7d1b086f1c85779b1994b4c55a58f393b98/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「あなたの任務は、“死亡診断書\"を書くこと。」 1959年、霧に包まれた英国・フレミング邸で相次ぐ謎の死。 不気味な現場を調査し、死亡診断書や救急記録を自ら作成せよ。 ヴィンテージな本格ミステリーが好きなあなたに贈る、法医学ミステリー・アドベンチャー。"
   },
   {
     "id": 897220,
@@ -14177,7 +14396,8 @@ const STEAM_GAMES = [
     "price": 1662,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897220/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "主人公である鷹原羽依里は、亡くなった祖母の遺品整理めに夏休みを利用して 1人で鳥白島にやってきた。"
   },
   {
     "id": 3054820,
@@ -14185,7 +14405,8 @@ const STEAM_GAMES = [
     "price": 1666,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054820/5eb68745c421a8d13bc6e1d1777edd22bca8080a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「背徳的なコト…しちまう～？」わるガキ悪魔\"でびるん\"のシンの姿を取り戻すべく個性豊かなケモを召喚して魔力を集める悪魔わからせアドベンチャー！"
   },
   {
     "id": 799640,
@@ -14193,7 +14414,8 @@ const STEAM_GAMES = [
     "price": 1680,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799640/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Hunt down monsters to cook and eat them! You’ve been revived in a massive underground complex and you must leave this bizarre facility. Aided by the undead Necro-Chef Simmer, you must stay safe, get fed, find a way to get out"
   },
   {
     "id": 1260320,
@@ -14201,7 +14423,8 @@ const STEAM_GAMES = [
     "price": 1680,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Fight your friends as puppies, kittens and other fuzzy creatures in PARTY ANIMALS! Paw it out with your friends remotely, or huddle together for chaotic fun on the same screen. Interact with the world under our realistic physics engine. Did I mention PUPPIES?"
   },
   {
     "id": 1408230,
@@ -14209,7 +14432,8 @@ const STEAM_GAMES = [
     "price": 1680,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408230/6e559036ba440ffa50cd5942fad2d57b0a3c841e/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "これまでにない最高のミニゴルフコースが盛りだくさん！美しい景色の中で思いきり楽しもう！ソロでじっくりプレイしたり、マッチングしたプレイヤーと一緒に遊んだり、最大5人で楽しめるプライベートゲームで友達と対戦しよう。とてもリアルな物理演算が使われているので、初めてプレイする人はもちろん、本格派のゴルファーも大満足間違いなし！"
   },
   {
     "id": 3499520,
@@ -14217,7 +14441,8 @@ const STEAM_GAMES = [
     "price": 1680,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3499520/42c72437328d52a24a25d44e3da15952fcf64ea2/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "オンラインのマルチプレイロビーでピアノを演奏！ランキングや、聴音・楽譜・リズム・4K/7K・落下ノーツを使ったゲーム感覚のトレーニングも楽しめます。パソコンやノートPCのQWERTYキーボード、またはピアノで、どんな曲でも演奏可能。ピアノ動画や楽譜を落下ノーツのチュートリアルやMIDIに変換できます。"
   },
   {
     "id": 5160800,
@@ -14225,7 +14450,8 @@ const STEAM_GAMES = [
     "price": 1680,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160800/3dec380fa3c66a40ffc1d36be2ac518cf9dcda05/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "山みたいに大きな干し草の中から、24本の針を探そう。最初は手で掘って干し草を売り、やがて山のまわりに工場をまるごと建てよう。ベルトに干し草掘削機、ロボットアーム、そして干し草を紙やプラスチック、カーボンファイバーに変える機械まで。世界一とんでもない仕事を自動化するゲーム。"
   },
   {
     "id": 2399830,
@@ -14233,7 +14459,8 @@ const STEAM_GAMES = [
     "price": 1690,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ARKは、Unreal Engine 5を使用したこの次世代のビデオゲームテクノロジーのゼロから再考されます。部族を形成し、何百ものユニークな恐竜と原始の生き物を飼いならし、繁殖させ、食物鎖の頂上までの道を探索、工芸、建設し、戦います。あなたの新しい世界が待っています！"
   },
   {
     "id": 253230,
@@ -14241,7 +14468,8 @@ const STEAM_GAMES = [
     "price": 1700,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/253230/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "A Hat in Time is a cute-as-heck 3D platformer featuring a little girl who stitches hats for wicked powers! Freely explore giant worlds and recover Time Pieces to travel to new heights!"
   },
   {
     "id": 1809540,
@@ -14249,7 +14477,8 @@ const STEAM_GAMES = [
     "price": 1700,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "《九日 Nine Sols》は古代中国神話を融合させた2Dプラットフォーム型アクションアドベンチャーゲームです。敵の攻撃をかわす弾きをはじめとするスピード感溢れるバトルに、アナログ風のグラフィックで道教SFファンタジーの世界を描き出します。"
   },
   {
     "id": 324160,
@@ -14257,7 +14486,8 @@ const STEAM_GAMES = [
     "price": 1715,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/324160/15acf6c435c47abbb48078793f7bb80b7a2d67be/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "From the world renowned visual novel studio Key, the highly rated story of CLANNAD is now available on Steam! Improved visuals, achievement integration, and Dangopedia make this the best version of CLANNAD to date."
   },
   {
     "id": 1761390,
@@ -14265,7 +14495,8 @@ const STEAM_GAMES = [
     "price": 1716,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761390/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「初音ミク」主演のリズムゲーム最新作『初音ミク Project DIVA MEGA39's+』がSteamに登場！ 「Project DIVA」シリーズの集大成が、パワーアップして帰ってきました。 初音ミクの歴史を彩った178曲のリズムゲームがプレイ可能！ モジュール（コスチューム）は400着以上を収録。 本作では3DPVのグラフィックを、リアル調の「Future Tone」とアニメ調の「MEGA39's」に切り替えできちゃいます♪"
   },
   {
     "id": 3195790,
@@ -14273,7 +14504,8 @@ const STEAM_GAMES = [
     "price": 1720,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3195790/1be6d3187d7f5205243c1f7172354db4d219f4a6/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "『White Knuckle』は、一人称視点のローグライト・スピードクライミングゲーム。精密な移動テクニックを駆使し、サブストラクチャー17の内部を登り抜けろ。鋭い反射神経とリソース管理で、朽ちたコンクリートに埋もれた地下1万メートルの底から這い上がれ。"
   },
   {
     "id": 774181,
@@ -14281,7 +14513,8 @@ const STEAM_GAMES = [
     "price": 1725,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774181/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "リズム感で患者を救え！ Rhythm Doctorは、研修医であるあなたが、様々な患者の心拍に合わせて治療を行うリズムゲームです。 音楽に乗りながら、患者の心臓のユニークなリズムを聞き分け、ボスステージで、治療を妨害してくるウイルスを退治しましょう。"
   },
   {
     "id": 1030300,
@@ -14289,7 +14522,8 @@ const STEAM_GAMES = [
     "price": 1725,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "呪いに侵された広大な王国があなたを待っている！ 世界を探索し、戦いを生き延び、シルクと歌が支配する土地の頂を目指しましょう。"
   },
   {
     "id": 1170570,
@@ -14297,7 +14531,8 @@ const STEAM_GAMES = [
     "price": 1725,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170570/fc7303995b1298b88005a280fead6a30ba9fdf7a/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "A Pulp Adventure Thriller - A murdered drifter awakens. Alive again, seconds before his death. Hunted and haunted, help him untangle a mad web of conspiracy in this fast-paced point 'n click thrill-ride."
   },
   {
     "id": 1478500,
@@ -14305,7 +14540,8 @@ const STEAM_GAMES = [
     "price": 1725,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "親しい友人たちと広大な世界を探索したり、迷子になったりしてみよう。『Untitled Goose Game』の開発陣が贈る、協力型オンライン通信ゲーム。"
   },
   {
     "id": 2102040,
@@ -14313,7 +14549,8 @@ const STEAM_GAMES = [
     "price": 1740,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102040/92a2d22c83d8eb8372d171807d15bd9ccbfab15c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "「人が死ぬと、先にあの世に旅立った犬が迎えに来る…」という話があります。――犬の天国にいたウェルシュ・コーギーのボング。ボングは今まさに天国への道にさしかかったパパの匂いを嗅ぎだして、パパを迎えに行くための旅に出ます。果たして、ボングは再びパパに会えるのでしょうか？"
   },
   {
     "id": 648800,
@@ -14321,7 +14558,8 @@ const STEAM_GAMES = [
     "price": 1742,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Raft™ throws you and your friends into an epic oceanic adventure! Alone or together, players battle to survive a perilous voyage across a vast sea! Gather debris, scavenge reefs and build your own floating home, but be wary of the man-eating sharks!"
   },
   {
     "id": 1817230,
@@ -14329,7 +14567,8 @@ const STEAM_GAMES = [
     "price": 1742,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「アーケードチャレンジ！アップデート！」の2つの新ゲームモードで腕前を試ししながら新たな報酬を手に入れよう。さらにシークレットを発見することも可能！ すべてが音楽とシンクロする世界で、ロックスターを夢見るチャイになりきってビートを感じながら、寄せ集めのチームと共に邪悪な巨大企業に立ち向かおう。"
   },
   {
     "id": 1272080,
@@ -14337,7 +14576,8 @@ const STEAM_GAMES = [
     "price": 1750,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/7c1b84d4a33c04aba797b22f3c31b3f6a4b317a1/capsule_231x87_alt_assets_9.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『PAYDAY 3』は1〜4人協力プレイのFPSであり、世界一象徴的な街を舞台にした究極のヒーストファンタジーだ。痕跡を残さず消え去るか、銃弾の雨をくぐり抜けるか。どちらにせよ、獲物を手に脱出しろ。"
   },
   {
     "id": 1332010,
@@ -14345,7 +14585,8 @@ const STEAM_GAMES = [
     "price": 1750,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "家族からはぐれ、見知らぬ世界に迷い込んだ一匹の野良猫。この長い間忘れ去られたサイバーシティから脱出し、故郷へ帰るため、野良猫に求められていること…それは古代から解き明かされていない謎を解明することだ。"
   },
   {
     "id": 668580,
@@ -14353,7 +14594,8 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "畳みかけるように訪れる戦闘と迫りくる危機。この理想郷は気高くも、常軌を逸していた。敵に応じて戦い方を組み立てて、環境を利用し、装備をアップグレードして任務を遂行せよ。血を流した先に、真実はある。"
   },
   {
     "id": 2400340,
@@ -14361,7 +14603,8 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400340/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "東方Project第19弾は、対戦型弾幕シューティング！ ダークで元気いっぱいで、ちょっぴり可愛い妖獣たちの狂宴をお楽しみに。"
   },
   {
     "id": 2495450,
@@ -14369,7 +14612,8 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2495450/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "忘れられない夏の思い出から半年経った今、また結衣、莉音、美雪 みんなに会える！ 季節も新たに雪が舞い落ちる中あなたの新しい物語が始まる。"
   },
   {
     "id": 3671710,
@@ -14377,7 +14621,8 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3671710/ce99b293f52f0bc1e5b6e40a3e63694cac7090b3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "上海アリス幻樂団による弾幕シューティング！ 東方Projectの記念すべき第20弾。 今まで解決してきた異変の力を駆使して、新たな異変に挑め！"
   },
   {
     "id": 1084600,
@@ -14385,7 +14630,8 @@ const STEAM_GAMES = [
     "price": 1782,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "荒れ果てた砂漠の街サンドロック。資源を集め、機械を作り、作業場を整備したりしながら、きみの力でサンドロックを変えていこう！"
   },
   {
     "id": 2638080,
@@ -14393,7 +14639,8 @@ const STEAM_GAMES = [
     "price": 1782,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638080/d9e17ecb2782ab9b361986e2a2cfb715d18863e4/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『勇者パーティはぜんめつしました。』は、壊れてしまった仲間の〈業〉と向き合い、一緒にケジメをつける高湿度・激重感情RPGです。壊滅した勇者パーティから1人だけを救出し、ダンジョンから脱出しましょう。限界状況のなか生まれる感情は、絆か、疑心か、依存か。"
   },
   {
     "id": 5606850,
@@ -14401,7 +14648,8 @@ const STEAM_GAMES = [
     "price": 1785,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606850/c55556cb6d4b1a756d1c06e06066405b54660af7/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "太平洋、ソロモン、そして大西洋へ――。『決戦海域』は、第二次世界大戦を舞台としたリアルタイム海戦シミュレーションです。シンプルな操作で艦隊を指揮し、敵艦隊を捜索、砲撃・雷撃・航空攻撃を駆使して勝利を目指します。史実の海戦を戦い抜き、貴官だけの艦隊を編成せよ。"
   },
   {
     "id": 1158160,
@@ -14409,7 +14657,8 @@ const STEAM_GAMES = [
     "price": 1794,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/ea478300bde19d14aefd8a1cf71cb39de6f04150/capsule_231x87_alt_assets_7.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『コーラルアイランド』はのんびりとした明るい雰囲気の農場シミュレーションゲームで、マルチプレイヤーにも対応。不思議な島での暮らしを自分のペースで楽しもう。友達と農作業したり、動物を育てたり、人間関係を築いたり、さまざまなキャラクターと交流したり、水中にある魅惑的なマーフォーク王国を訪れたりしよう。"
   },
   {
     "id": 4348910,
@@ -14417,7 +14666,8 @@ const STEAM_GAMES = [
     "price": 1799,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/b827af6c41222657568406a184396403d6af246d/capsule_231x87_alt_assets_3_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ディストピア世界の宇宙ステーションを描いた、サイバーパンク経営シミュレーション。出所不明の商品を製作・交換・密輸しながら、各派閥との関係を上手く立ち回り、商売を成り立たせるためにどこまで踏み込むか判断しよう。家賃の値上げに追い込まれる前に、店を買い取れるだけの金を稼ぐのだ。"
   },
   {
     "id": 2725260,
@@ -14425,7 +14675,8 @@ const STEAM_GAMES = [
     "price": 1802,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725260/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ENDER LILIES』で描かれた死の雨の災厄から数十年後、暴走する悲しき人工生命「ホムンクルス」によって滅びゆく終末世界を舞台にした探索型アクションRPGです。美しくも残酷な世界を自由に探索し、仲間とともに強敵に立ち向かおう。人とホムンクルスの救済の旅の果てに待ち受けるものとは。"
   },
   {
     "id": 1657630,
@@ -14433,7 +14684,8 @@ const STEAM_GAMES = [
     "price": 1815,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/cc3c891a26caa1adaa7d5279e65eb69f4d40dcfe/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ベアトリクス・ルボーの冒険が再び始まる！大ヒット作「Slime Rancher」の続編では、スライム海を越えて古代の謎に満ちた七色の島へと出発。この島にたくさん生息している、プルプルの新種スライムたちを見つけて牧場ライフをエンジョイしよう。"
   },
   {
     "id": 2524850,
@@ -14441,7 +14693,8 @@ const STEAM_GAMES = [
     "price": 1815,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/fa21fa32b818bd015545a4778b9f37e89a1b06aa/capsule_231x87_alt_assets_1.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "色とりどりの日本のディストピアを舞台に、線路を外れながら電車を反転させたり、トリックをキメたり、スライディングしたり。ライバルの組と対決して勝ち、怪しい巨大企業をぶっつぶし、スキルとスピード、スタイルで線路を奪還しよう。"
   },
   {
     "id": 3020510,
@@ -14449,7 +14702,8 @@ const STEAM_GAMES = [
     "price": 1840,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/9cacf3ad51538a3f03b41c4c6219409e9458b0de/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "本作は三国志を背景としたRPGサンドボックスゲームです。あなたは一人の英雄となり、後漢末期の三国世界で思うままに振る舞うことができます。君主、臣下、あるいは隠者として生きることも可能です。交友、結婚と子育て、一族の運営、邸宅の管理、自身や仲間たちの育成、内政の処理、精鋭部隊の訓練、歴史的な大事件の体験や改変を行い、最後には武力で天下を席巻し、民心を掴んで天下統一を果たします。"
   },
   {
     "id": 3845070,
@@ -14457,7 +14711,8 @@ const STEAM_GAMES = [
     "price": 1840,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/653e9d6239c048007b04258f5ba10633cb87e005/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "虚言審判は、シングルプレイを主軸とした社会派推理ローグライトゲームです。事件ごとに証人たちの証言に潜む真実と嘘を見極め、その正体と動機を推理しながら、それぞれが持つ固有の身分スキルを駆使してノイズを排除し、思考を整理し、邪悪なシンジケートの根城へと迫っていきます。"
   },
   {
     "id": 812140,
@@ -14465,7 +14720,8 @@ const STEAM_GAMES = [
     "price": 1848,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "このアクションアドベンチャーゲームで、古代ギリシアへと旅立ち、その運命を変えろ。陸と海で激しい戦いに挑み、異端者から生きる伝説へと運命を切り開き、過去の秘密を解き明かせ。"
   },
   {
     "id": 2090390,
@@ -14473,7 +14729,8 @@ const STEAM_GAMES = [
     "price": 1860,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090390/cedbd7b3dd9f5837ef2cc335b17bb9a31fd5461e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "世界が終わる時、あなたが最後に話したい人は誰ですか？『シュレディンガーズ・コール』は、人と繋がることの痛みと救いを、まるで絵本をめくるように体験できるノベルアドベンチャーです。電話を通じて、生と死の狭間で彷徨う魂たちの心残りに寄り添っていく。これは、誰かの心残りを通して、あなた自身を照らす物語。"
   },
   {
     "id": 2097570,
@@ -14481,7 +14738,8 @@ const STEAM_GAMES = [
     "price": 1890,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/92aa5cc8b6a89d33c3270aacabcc8ea48c756ee5/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "強力なメカを操縦し、エイリアンの侵略を撃退せよ！デッキ構築とグリッドベースの戦術が融合した究極のゲーム体験がここに。破壊的なコンボを発見し、時間を巻き戻して運命を変え、人類の未来を守り抜こう。何度でも楽しめるリプレイ性が魅力のローグライクゲーム。"
   },
   {
     "id": 2138090,
@@ -14489,7 +14747,8 @@ const STEAM_GAMES = [
     "price": 1914,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138090/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『世界を救うのはもうやめた』 落ちこぼれの学生マリーが、卒業を目指して、錬金術に、冒険に、依頼達成にと奮闘する”日常系RPG”。「アトリエ」シリーズの原点『マリーのアトリエ』が数々の新規要素を加え、フルリメイク！"
   },
   {
     "id": 1608070,
@@ -14497,7 +14756,8 @@ const STEAM_GAMES = [
     "price": 1917,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608070/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "FFVIIの前日譚が語られる『クライシス コア -ファイナルファンタジーVII-』が、HDリマスターにとどまらない進化を遂げた。全グラフィックのHD化に加え、バトルシステムの改良やフルボイス対応など、新たな要素を収録。感動の物語が色鮮やかに蘇る。"
   },
   {
     "id": 3124540,
@@ -14505,7 +14765,8 @@ const STEAM_GAMES = [
     "price": 1920,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/396b26f278210ddfbb9e944d8b20da2e8bd17ded/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "イーハー、カウボーイ！ このカオスなシューターゲームで最大4人のチームを組もう。『Far Far West』へ旅立ち、呪文を放ちながらモンスターを撃破し、契約を完了して賞金を手にしよう。（ある程度）生きて脱出するためには、チームとの協力が不可欠だ！"
   },
   {
     "id": 1608290,
@@ -14513,7 +14774,8 @@ const STEAM_GAMES = [
     "price": 1925,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608290/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "グノーシアは嘘をつく。人間のふりをして近づき、だまし、人間達を消し去っていく―― ＳＦ世界を舞台に、いわゆる人狼系ゲームを１人で何度でも遊ぶことができます。宇宙船の乗員の１人となり、議論と投票を通じて、生き残りつつ勝利を目指して下さい。それでは皆様、良い旅を！"
   },
   {
     "id": 2072450,
@@ -14521,7 +14783,8 @@ const STEAM_GAMES = [
     "price": 1936,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "再び「どん底」から這い上がる男、春日一番と「人生最期」の戦いに挑む男、桐生一馬。 二人の主人公が繰り広げる、シリーズ最高のドラマを描いた超大作RPG。 より戦略性を増してパワーアップしたバトルや、シリーズ初の海外ステージ「ハワイ」ならではの様々なプレイスポットなどを遊び尽くせ！"
   },
   {
     "id": 667970,
@@ -14529,7 +14792,8 @@ const STEAM_GAMES = [
     "price": 1937,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/d42ac6861288565220376e3dc4474c11fa18f091/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "VTOL VR is a near-futuristic combat flight game built for Virtual Reality. Pilot advanced multi-role jets, using your hands to flip switches, press buttons, and manipulate the virtual flight controls."
   },
   {
     "id": 740130,
@@ -14537,7 +14801,8 @@ const STEAM_GAMES = [
     "price": 1940,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/3c17579d4d76ad1cb7a40c5402a99da0fb478e91/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "３００年の支配。謎の仮面。失われた痛みと記憶。強大な炎の剣のただひとりの使い手となり、触れ得ざる少女や仲間たちと共に圧制者に立ち向かえ。進化したグラフィックが描き出す表情豊かなキャラクターたちの織りなす解放の戦いの物語。"
   },
   {
     "id": 2185060,
@@ -14545,7 +14810,8 @@ const STEAM_GAMES = [
     "price": 1944,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/5841100b4e5a32722697bec9d46fe9db43caa53f/capsule_231x87_alt_assets_5.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ヘンテコ博物館を経営しよう！ 世界を探検してステキな文化財を発見しよう。博物館のレイアウトを設計して、スタッフを満足させて、来館者を楽しませて、寄付金をかき集めて…そして子どもたちから展示物を守り抜け！"
   },
   {
     "id": 1044720,
@@ -14553,7 +14819,8 @@ const STEAM_GAMES = [
     "price": 1950,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1044720/8df0acfcb12034d958a52c17fd07868bdf076f70/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "既知の世界の果てにある、手つかずの荒野に町を築き上げるべく、住民たちを保護し、導いてください。生存のために、素材を収穫し、狩りをし、釣りをし、農場を作ってください。クラフトしたアイテムを取引したり、利用したり、戦いのために装備して、外敵に対抗し、過酷な環境を生き抜いてください。"
   },
   {
     "id": 1845250,
@@ -14561,7 +14828,8 @@ const STEAM_GAMES = [
     "price": 1950,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845250/1ca504212475a296d0fccf8eaf2590ca1287bb23/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『ルビナイト』は、ダークメルヘンの世界を舞台にした、高難度のボスラッシュ・アクションゲーム。独自のコアシステム「集中」を駆使して敵の弱点を見抜き、強力な一撃を叩き込め！プレイヤーは荒廃した王国から逃げ延びた王女ルビーとなり、復讐を果たし、王国を取り戻すための旅に出る。"
   },
   {
     "id": 2378230,
@@ -14569,7 +14837,8 @@ const STEAM_GAMES = [
     "price": 1950,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378230/fd2c3d93c48338d7349978a8bac3822802a42132/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "沈んだ都市で不穏な潮流が高まる。 サイバーパンクアクションRPGに飛び込んで、速いシュートアウトとレトロなアーケードレースを楽しもう。自分が犯した記憶のない殺人の真相を明らかにしよう！"
   },
   {
     "id": 1466060,
@@ -14577,7 +14846,8 @@ const STEAM_GAMES = [
     "price": 1960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/b206ec038e28366626149529b8e873d1ed9d7a7a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "アーサー王伝説の暗い再想像の世界に足を踏み入れよう。この一人称視点のオープンワールドRPGで、永遠の秋に閉ざされた世界を探索し、伝説の崩壊を目撃し、複雑で分岐したストーリーラインに織り込まれた意味のある選択をしよう。"
   },
   {
     "id": 2444750,
@@ -14585,7 +14855,8 @@ const STEAM_GAMES = [
     "price": 1960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/244d00ca528830d5b29ecec839d40b1658843a56/capsule_231x87_alt_assets_5.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Shape of Dreamsは、アクションローグライトにMOBAスタイルを組み合わせたユニークなゲームです。夢の世界へ冒険に出かけ、英雄の記憶を編集して自分だけのチャンピオンを作り上げましょう。一人で全ての試練に立ち向かうか、最大4人の協力プレイで仲間たちと一緒に冒険するか、選択は自由です。"
   },
   {
     "id": 3464370,
@@ -14593,7 +14864,8 @@ const STEAM_GAMES = [
     "price": 1960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464370/bc7b387cbe0668bad8b43ffaa743c3bc5d1ac6b3/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "獣人世界で目覚めたあなた。研究所の実験対象になったあなたは、彼らの秘密の目的を暴かなければならない。この研究所は、本当に人間界の脅威となる場所なのか？それとも、それ以上の真実が隠されているのだろうか？"
   },
   {
     "id": 2116120,
@@ -14601,7 +14873,8 @@ const STEAM_GAMES = [
     "price": 1971,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116120/40ab632f9a5307a420455be7ac07bc0917ff27cf/capsule_231x87_alt_assets_3.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "IRRは、混迷する現代ベトナムを舞台にした、没入感あふれるタクティカルPvE協力型脱出シューター。謎の組織に雇われたPMCとして、混乱に乗じて利を得ようとする3つの勢力と渡り合え。容赦ない戦闘に身を投じ、出撃を計画し、物語の進行とともに世界を探索しよう。"
   },
   {
     "id": 924980,
@@ -14609,7 +14882,8 @@ const STEAM_GAMES = [
     "price": 1973,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924980/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "それぞれの運命、それぞれの選択。 再び始まる、トライアングルストーリー。"
   },
   {
     "id": 1998340,
@@ -14617,7 +14891,8 @@ const STEAM_GAMES = [
     "price": 1973,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998340/72cb8539961967ac61092f0ed844b4491989210a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "不可思議を探す―― 愛と勇気の冒険譚。プレイヤーは魔女が所有する降霊灯に宿った魂として、地下迷宮の攻略へと乗り出します。魔法の力で生まれし彼等と、奇妙なランタンこと降霊灯からなる特異な集団……魔女ノ旅団が迷宮に挑む時、奇品探しの摩訶不思議な冒険が幕を開けます。"
   },
   {
     "id": 450540,
@@ -14625,7 +14900,8 @@ const STEAM_GAMES = [
     "price": 1980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Do you like hot dogs? How about horseshoes? Hand grenades? (everyone likes hand grenades) Anyway, we've got all that, and guns. SO MANY GUNS. So if you like ordnance, meat, and far too many groan-worthy puns, this is the VR sandbox game for you."
   },
   {
     "id": 916440,
@@ -14633,7 +14909,8 @@ const STEAM_GAMES = [
     "price": 1980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/916440/6ed9b20d7871d82d63a9d08f957e9ffc3bceb136/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "数々の賞を受賞した、産業革命の黎明期を舞台にした建設シミュレーションゲーム。あなただけの帝国を築き上げましょう。イノベーション、外交、経済で手腕を振るって複雑な生産チェーンを掌握し、先見の明ある社会のリーダーとなりましょう。"
   },
   {
     "id": 1842810,
@@ -14641,7 +14918,8 @@ const STEAM_GAMES = [
     "price": 1980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1842810/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "名作『太閤立志伝Ⅴ』がHDリマスターで復活！ 舞台は16世紀の日本。さまざまな職業で立身出世を目指そう。新たな武将や新シナリオ、新エンディングなども多数収録。戦国乱世で、あなただけの人生を謳歌しよう！"
   },
   {
     "id": 2383200,
@@ -14649,7 +14927,8 @@ const STEAM_GAMES = [
     "price": 1980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383200/c4a90511b44530519c96de991fd203a96f86506f/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "不思議でカワイイ、目玉の生き物｢パタポン｣たちに、“4つのタイコ”のリズムで指示を出して冒険するアクション。プレイヤーであるあなたはパタポンたちの｢かみさま｣と呼ばれる存在になって、“セカイのはて”を目指す「パタポン」たちの大行進を導こう！！"
   },
   {
     "id": 1875580,
@@ -14657,7 +14936,8 @@ const STEAM_GAMES = [
     "price": 1984,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/5f701d40d2fdba63cec85579f481b5abad2c92a9/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "敏腕ホロワーのミナを操作し、島の呪いを解くため決死のミッションに向かいましょう。『ショベルナイト』の制作陣が手掛ける新作タイトル『Mina the Hollower』で、ムチで敵を倒し、地面に潜って進みつつ、ピクセルパーフェクトなドット世界での冒険をお楽しみください！"
   },
   {
     "id": 2310700,
@@ -14665,7 +14945,8 @@ const STEAM_GAMES = [
     "price": 1984,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "真っ暗闇で常に迷子！だけどそれが超楽しい！闇に閉ざされた広大な回廊は、遊ぶ度に形を変える。恐ろしい徘徊者からは、逃げ隠れすることしかできない。個性的なアイテム達を使いこなし、特殊な力を秘めたカルタの組み合わせを探求し、出口を目指して闇の中を駆け抜けろ！"
   },
   {
     "id": 1384160,
@@ -14673,7 +14954,8 @@ const STEAM_GAMES = [
     "price": 1995,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/078c6f623ab033c4671a61c1f5391a1a915c7576/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！"
   },
   {
     "id": 1493640,
@@ -14681,7 +14963,8 @@ const STEAM_GAMES = [
     "price": 1995,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Hunt ghosts as two memorable characters in a story-driven Action-RPG where your decisions carry dramatic consequences. Torn between honoring your oath to the living and saving your departed partner, how far will you go for love?"
   },
   {
     "id": 1158850,
@@ -14689,7 +14972,8 @@ const STEAM_GAMES = [
     "price": 1996,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158850/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "「異議あり!」でおなじみの“法廷バトル”ゲーム、『逆転裁判』シリーズの『大逆転裁判』と『大逆転裁判2』2つの作品を1本に収録。プレイ時間約50時間を超える程のボリューム性、高画質化や遊びやすさの最適化などの細かい調整により誕生した、法廷ミステリーエンターテインメントの決定版。"
   },
   {
     "id": 2527390,
@@ -14697,7 +14981,8 @@ const STEAM_GAMES = [
     "price": 1996,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527390/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "名作「デッドライジング」が最新グラフィックで復活！リマスターを超えた”デラックスリマスター”として帰ってくる！"
   },
   {
     "id": 931500,
@@ -14705,7 +14990,8 @@ const STEAM_GAMES = [
     "price": 2000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/931500/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "遊びきれないほどの圧倒的ボリュームで中毒性の高いダンジョン探索RPG、ふし幻シリーズの最新作『不思議の幻想郷TOD -RELOADED-』がSteamで登場！ 初心者から上級者まで遊びやすい操作性と判りやすいシステムで遊びつくそう！"
   },
   {
     "id": 2333000,
@@ -14713,7 +14999,8 @@ const STEAM_GAMES = [
     "price": 2000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/1d876833b58e192d06e6067a84da77c2768c30e4/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「Silver Pines」は、アメリカの小さな町を舞台とするメトロイドヴァニア風のサバイバルホラー。贖罪の鍵を握る秘密を暴くために、限られたアイテムを使いこなして悪夢のような恐怖に立ち向かい、謎を解き明かそう。"
   },
   {
     "id": 3867170,
@@ -14721,7 +15008,8 @@ const STEAM_GAMES = [
     "price": 2024,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3867170/f61901d3be412dc43db532c56120c2d3cce6f9ce/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ランス流に島国ＪＡＰＡＮの温泉を楽しんでいたが、 いつの間にかランスは裏の支配者として名を馳せていた！今こそランスになりきろう！"
   },
   {
     "id": 3856280,
@@ -14729,7 +15017,8 @@ const STEAM_GAMES = [
     "price": 2030,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3856280/c996ce7f80783f06e70b700d4ec9d7fab12773ef/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "農業、釣り、採掘、クラフト、ハウジング…田舎でのスローライフを自由に楽しめるほのぼのゲームです。村の外ではダンジョン探索やボス戦もあり、冒険も満喫できます。ホロライブのタレントたちと一緒に、のんびりもわくわくも詰まった暮らしを楽しみましょう。"
   },
   {
     "id": 1144400,
@@ -14737,7 +15026,8 @@ const STEAM_GAMES = [
     "price": 2037,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『千恋*万花』は2016年に、日本美少女ゲームブランドゆずソフト（Yuzusoft）より発売された和風系恋愛アドベンチャーゲームです。この作品は萌えゲーアワード2016年度に準大賞とGethu美少女ゲーム大賞総合部門一位を獲得した、高い人気を誇るゲーム作品です。"
   },
   {
     "id": 1145350,
@@ -14745,7 +15035,8 @@ const STEAM_GAMES = [
     "price": 2040,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/10c9138570a8d7ac9144f601ab0f2ccbc820337e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "数々の賞に輝いたローグライク・ダンジョンアドベンチャーの続編が登場。黒魔術を駆使して冥界を脱し、時の巨神クロノス打倒を目指す新たな挑戦を体験せよ。"
   },
   {
     "id": 488860,
@@ -14753,7 +15044,8 @@ const STEAM_GAMES = [
     "price": 2056,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488860/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "MADNESS: Project Nexus is a third-person Run n' Gun / Beat'Em Up filled with arcade-style action and button-mashing brutality. Gun your way through droves of bad guys in the Story Campaign, or build your perfect killing machine in the neverending onslaught of Arena Mode."
   },
   {
     "id": 1859910,
@@ -14761,7 +15053,8 @@ const STEAM_GAMES = [
     "price": 2070,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859910/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "The game world is set in a turbulent state and the mighty Tang-Man declines. The threats from the old enemies keep coming one after another.As a nobody, will you choose either to leave yourself out of it or to fight for Tang-Man's future and turning the tide? The journey of yours,is unpredictable."
   },
   {
     "id": 1277930,
@@ -14769,7 +15062,8 @@ const STEAM_GAMES = [
     "price": 2077,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277930/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "For decades, superpowers and psychic abilities were thought to be mere science fiction, but the discovery of a certain particle called the \"Astron\" at the end of the 20th century proved to the world that these wondrous phenomena were real."
   },
   {
     "id": 1374860,
@@ -14777,7 +15071,8 @@ const STEAM_GAMES = [
     "price": 2080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374860/174fee3281799c275acad386e1ccf03f877b8282/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "今やデジタル化された死後の世界。人々が得た永遠の命の代償とは――独創的なリズムアクションで数々の戦闘を乗り越え、滅びゆく世界を旅するRPG。"
   },
   {
     "id": 1696770,
@@ -14785,7 +15080,8 @@ const STEAM_GAMES = [
     "price": 2080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696770/94f17f74210539cf3f89afc6936d8a7f75b053e9/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "完全なる密室殺人——潜水艦の中、密室でモルトゥーガ船長の遺体が発見された。嫌疑がかかるのは潜水艦のクルー達。『The Mermaid Mask』は、切れ味鋭いユーモアと巧妙なトリックが仕掛けられたこだわりのポイント＆クリックゲーム。『Tangle Tower』、『Crow Country』の制作陣が贈る、新たなミステリーへ飛び込もう。"
   },
   {
     "id": 3641000,
@@ -14793,7 +15089,8 @@ const STEAM_GAMES = [
     "price": 2080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3641000/1956976d12e226c8fdd688df1bf71851635519e6/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1936年、ギャリー邸で恐ろしい事件が起きた。それから数十年後、過去の残響を映し出す奇妙な装置を手にしたあなたは、この凄惨な事件の真相を解き明かすこととなる。"
   },
   {
     "id": 1689620,
@@ -14801,7 +15098,8 @@ const STEAM_GAMES = [
     "price": 2090,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689620/85d75afeb2c483a64d9503e9bd9ab13f1e68270b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "プレイアブルキャラクター全員が覚醒し極限の状況をひっくり返し逆転しあう、 『BLEACH』の“一撃必殺”ドラマティック対戦アクションを体感せよ！"
   },
   {
     "id": 1007040,
@@ -14809,7 +15107,8 @@ const STEAM_GAMES = [
     "price": 2093,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1007040/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "人類よ、運命に抗え。 西暦2022年。突如として襲来した異星生命体と “全地球防衛機構軍”ＥＤＦとの戦いを描いたアクションシューティング。 プレイヤーはEDFの一兵士となり、無数に襲い来る巨大な敵を殲滅し、地球の平和を守るのだ。"
   },
   {
     "id": 394360,
@@ -14817,7 +15116,8 @@ const STEAM_GAMES = [
     "price": 2097,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/0625d1071bda69ff79a6b23f6e345031addfbc80/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history."
   },
   {
     "id": 529340,
@@ -14825,7 +15125,8 @@ const STEAM_GAMES = [
     "price": 2097,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/59cd13f0a9b24fe3e1de7d3fb915c60d2193aa58/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Paradox Development Studioから、エキサイティングで変革に満ちた19世紀の激動の中で、理想的な社会を作り上げる機会へご招待します。Paradox至上、最も期待されているゲームのひとつである「Victoria 3」で、社会の競合する利益のバランスを取り、自分の地位を高めましょう。"
   },
   {
     "id": 1158310,
@@ -14833,7 +15134,8 @@ const STEAM_GAMES = [
     "price": 2097,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/969346b7534d84360e80d8997c3f58636140893f/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "愛と戦い、策略の果てに名声を手に入れる。壮大かつ荘厳な『Crusader Kings III』の世界で自らの一族が何を残せるか、それはあなた次第。生き生きと描かれる中世世界で、繁栄を極める王朝を築く長い旅。死はその始まりに過ぎません。"
   },
   {
     "id": 440900,
@@ -14841,7 +15143,8 @@ const STEAM_GAMES = [
     "price": 2100,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/374a2283e9154beb85ba88850578e1cbf1d1c169/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Conan Exiles Enhancedはハイボリアの神話的な土地を舞台にしたオープンワールド・サバイバルゲームです。Unreal Engine 5にアップグレードされ、驚異的なビジュアルに進化しました。冒険に満ちた世界で、生き残り、構築し、支配しましょう！"
   },
   {
     "id": 2396980,
@@ -14849,7 +15152,8 @@ const STEAM_GAMES = [
     "price": 2100,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396980/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「Fateの原点にして、『原典』」に、再び出会う。"
   },
   {
     "id": 2396990,
@@ -14857,7 +15161,8 @@ const STEAM_GAMES = [
     "price": 2100,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396990/ce8a2a133e431caa63965206214bb589a5b6c7b2/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「約束の４日間」を再び ———"
   },
   {
     "id": 108600,
@@ -14865,7 +15170,8 @@ const STEAM_GAMES = [
     "price": 2110,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
   },
   {
     "id": 524220,
@@ -14873,7 +15179,8 @@ const STEAM_GAMES = [
     "price": 2112,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "これは呪いか。それとも罰か。 『NieR:Automata』は、スクウェア・エニックスがプロデュース、プラチナゲームズが開発を手掛けるアクションRPGです。 舞台は、宇宙人が繰り出す「機械生命体」の圧倒的戦力を前に、人類が月へと敗走している遥か未来。プレイヤーは、新たに組織されたアンドロイド部隊「ヨルハ」所属の「2B」となり、地球奪還のための熾烈な戦いに身を投じます。 単なるエンターテインメント作品にとどまらない、さまざまな感情をかき立てる物語を、滑らかな60fpsのオープンワールドでお楽しみいただけます。"
   },
   {
     "id": 546560,
@@ -14881,7 +15188,8 @@ const STEAM_GAMES = [
     "price": 2112,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ValveのHalf-Lifeシリーズが『Half-Life: Alyx』として、VRで帰って来ました。 これは、『Half-Life』と『Half-Life 2』の合間を舞台に、残忍なエイリアンの種族、コンバインに立ち向かう熾烈な戦いの物語です。 アリックス・バンスとしてプレイするあなたは、人類を滅亡から救う唯一の希望です。"
   },
   {
     "id": 1858630,
@@ -14889,7 +15197,8 @@ const STEAM_GAMES = [
     "price": 2117,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858630/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "《ソードアート・オンライン》ゲーム10周年記念作品第2弾が登場。様々な役割を持ったSAOシリーズのキャラクターが記憶を超えて参戦。世界中のプレイヤー たちと、最大20人でチームを組み、待ち受ける強大な敵に立ち向かうオンライン共闘アクション。記憶を越えていけ――いくぞ、“スイッチ”！"
   },
   {
     "id": 1174180,
@@ -14897,7 +15206,8 @@ const STEAM_GAMES = [
     "price": 2154,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "アーサーとダッチギャングは逃亡を続ける無法者だった。連邦捜査官と賞金稼ぎに追われる中、ギャングたちが生き延びるためには荒野で強奪、暴力、盗みを働くしかなかった。"
   },
   {
     "id": 2250600,
@@ -14905,7 +15215,8 @@ const STEAM_GAMES = [
     "price": 2189,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250600/26345f989fb064883c7d291c55a2131dda879ca1/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "史上最凶のシミュレーションRPGの第７弾が登場。最大レベル9999、億超えダメージは当たり前。キャラクターが超・巨大化する「弩デカ魔ックス」や「アイテム転生」などの新たな常識破りもてんこ盛り。邪魔な奴からブッタ斬る。是ぞ魔界の武士道スタイル。さあ、悪どくいくぜ！"
   },
   {
     "id": 3240220,
@@ -14913,7 +15224,8 @@ const STEAM_GAMES = [
     "price": 2190,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。"
   },
   {
     "id": 1971650,
@@ -14921,7 +15233,8 @@ const STEAM_GAMES = [
     "price": 2191,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "2018年に発売され、全世界出荷＋ダウンロードが300万本を突破した「オクトパストラベラー」シリーズの新作RPG。ドット絵と3DCGを融合した「HD-2D」のグラフィックが、さらなる進化を遂げて登場。"
   },
   {
     "id": 1230140,
@@ -14929,7 +15242,8 @@ const STEAM_GAMES = [
     "price": 2200,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230140/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "「沈みゆく世界で、君をみつけた。」原因不明の海面上昇によって、地表の多くが海に沈んだ近未来。海に沈みゆく穏やかな町で、少年とロボットの少女の、忘れられない夏が始まる――。"
   },
   {
     "id": 4141950,
@@ -14937,7 +15251,8 @@ const STEAM_GAMES = [
     "price": 2210,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4141950/33f9dd7224f2497bfc19f1063a1e1dd7413ae5cb/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "オカルトコメディを主軸とした、ホラー系ミステリー・ビジュアルノベル。カジュアルに自殺を繰り返す霊、久我山栞の死因と未練を探す物語。やがてたどり着くひとつの事件と、そこに隠された栞の死の真相とは――"
   },
   {
     "id": 851850,
@@ -14945,7 +15260,8 @@ const STEAM_GAMES = [
     "price": 2227,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "【全ての「ドラゴンボール」ファンに贈る物語】 自らが「孫悟空」となり、圧倒的ボリュームと新しいビジュアルで描かれる新しい「ドラゴンボールZ」。超人的なバトル、舞空術による空中散策、大量の料理が並ぶ食事、多くのドラゴンボールキャラたちとの繋がりなど、あらゆる面から「超悟空体験」をしよう！"
   },
   {
     "id": 2968420,
@@ -14953,7 +15269,8 @@ const STEAM_GAMES = [
     "price": 2227,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/33ef3ac597ce9813b4eb8da4eace0f5cb51869e5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "PowerWash Simulatorが帰ってきた！新たなロケーション、優れた清掃機材、魅力的な機能も新登場！汚れた場所をピカピカに綺麗にして、心癒される景色へと変貌させよう。一人でも友達と一緒でも楽しめる！スプレーひと吹き爽快気分でリフレッシュ！"
   },
   {
     "id": 1829980,
@@ -14961,7 +15278,8 @@ const STEAM_GAMES = [
     "price": 2237,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829980/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Takamine Kousei was living a carefree college life until, one day, he tragically died in an accident. But then, the bizarre happened: Takamine Kousei opened his eyes again. And what's more, when he woke up, it was the morning of the very day, he had died."
   },
   {
     "id": 2254990,
@@ -14969,7 +15287,8 @@ const STEAM_GAMES = [
     "price": 2239,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254990/024db5584cd87b23dd37229e049378f2d4828bdb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Permafrost』は、文明崩壊後の氷の世界を舞台に、ストーリーに沿って展開するサバイバルサンドボックスゲームです。多様な設定が組み込まれた広大なオープンワールドを一人または最大4人の協力プレイで探索します。物資を集めてクラフトし、避難所のネットワークを作り、極寒の世界を生き延びてください。"
   },
   {
     "id": 284160,
@@ -14977,7 +15296,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/727b938bf07eaf615baf2d9bb6ffebca1fa8b5d5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あらゆることが実現できるダイナミックなソフトボディ物理演算車両シミュレーターです。"
   },
   {
     "id": 1799840,
@@ -14985,7 +15305,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/8b5ebe4791b44d265327053d63d4e5be54b81272/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "激しい戦闘と移動アクション中心の探索が楽しめる、レトロファンタジー・アクションRPG。謎に満ちた「ニアシード島」で、姿を消した父を探す冒険に繰り出そう。そこは邪悪な力が集い、そこかしこに秘密が隠され、眠れる女王が目覚めようとしている場所..."
   },
   {
     "id": 2239710,
@@ -14993,7 +15314,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239710/9555b04b67f37b88711cd71570919cf92b8fa14e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1980年のテキサスを舞台にした横スクロールサバイバルホラーです。絶望的なゾンビアポカリプスのサバイバーたちを導き、ゾンビに飲み込まれた街からの脱出路を求めてシェルターからシェルターへと移動しましょう。探索し、クラフトし、戦い、誰が生き、誰が死に、誰を取り残すのかを決断してください。"
   },
   {
     "id": 2868840,
@@ -15001,7 +15323,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あの象徴的なデッキ構築型ローグライクが帰ってきた。Slay the Spire 2をプレイして、ユニークなデッキを構築し、奇怪な生物たちと出会い、圧倒的な力を秘めたレリックを発見しよう！"
   },
   {
     "id": 3065800,
@@ -15009,7 +15332,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/689a11a57ed64d153582682a6bcab1fbfb9e7e19/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "生も自我も超えた世界。Bungie制作のマルチプレイSFシューターで、君の意識をバイオサイバネティックシェルへダウンロードせよ。クルーと共に、あるいは単独で、タウ・セティIVで戦い、探索し、恐怖に立ち向かえ。ランのたびに、前の身体よりさらに先へ進むチャンスが訪れる。"
   },
   {
     "id": 4088360,
@@ -15017,7 +15341,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4088360/19d26a8bfaafc8ccba1e0008bb29e791b3cb6d11/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Search the ashes of an abandoned Latin American town and uncover 400 years of secrets. An epic non-linear mystery where you travel back in time and untangle the history of a community cursed by generations of supernatural forces."
   },
   {
     "id": 4358690,
@@ -15025,7 +15350,8 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/c74bedb07502eb35eedcb3990e44c9593875a1ef/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "史上もっとも不正確な中世墓場管理シミュレーターが戻ってきました！町を修復、墓場を管理、生産を自動化、戦闘でアンデッドの軍隊を指揮して、ゾンビ問題を繁盛中の商売に変えましょう！『Graveyard Keeper 2』は墓穴よりも深く、これまで以上にイカレたグロテスクな続編です！"
   },
   {
     "id": 1588550,
@@ -15033,7 +15359,8 @@ const STEAM_GAMES = [
     "price": 2244,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Cairn』は、『Furi』と『Haven』の開発が贈るサバイバルクライミング。自由かつ慎重にルートを計画しつつ崖を登り、限られた装備や物資をやりくりしながら過酷なマウント・カミを制覇しよう。人生を賭けた挑戦を成し遂げるためにアーヴァは何を差し出すのか。前人未到の頂を目指せ。"
   },
   {
     "id": 2441700,
@@ -15041,7 +15368,8 @@ const STEAM_GAMES = [
     "price": 2244,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441700/f179ff7047b0799d63a877b73302e5782f0bd09b/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "地下メックファイト！ 5トンのメタルを身にまとって、メタル & メタルの激闘が繰り広げられる暗いシーンを突き抜けろ！"
   },
   {
     "id": 3797790,
@@ -15049,7 +15377,8 @@ const STEAM_GAMES = [
     "price": 2244,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/69bee58f08475dbc59172fde51850c1eb5662a23/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "経営シミュレーションゲーム『アビスの宝石職人』では、没落した宝石店を受け継ぎ、地下都市に暮らすさまざまな客を迎えます。鉱石の鑑定や掘り出し、宝石のカット、装飾品のデザインと制作を手がけ、店を立て直しながら、地層の奥深くに潜む恐ろしい秘密を解き明かしていきましょう。"
   },
   {
     "id": 311210,
@@ -15057,7 +15386,8 @@ const STEAM_GAMES = [
     "price": 2247,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Call of Duty®: Black Ops III Zombies Chroniclesエディションにはゲーム本編とZombies Chronicles拡張コンテンツが含まれます。"
   },
   {
     "id": 1353230,
@@ -15065,7 +15395,8 @@ const STEAM_GAMES = [
     "price": 2250,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Bomb Rush Cyberfunkは、ファンクスタイルの最先端を行く作品です。ライバルのクルーと戦い、軍事化した警察を倒して、ニューアムステルダムの5つの区を制覇しましょう。"
   },
   {
     "id": 1229490,
@@ -15073,7 +15404,8 @@ const STEAM_GAMES = [
     "price": 2287,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "『ULTRAKILL』は、キャラクターアクションゲームのようなスキル重視のスコアシステムと、90年代の名作シューティングゲームにインスパイアされた、ありのままの殺戮描写を融合させた、テンポの速い超暴力的なレトロFPSです。"
   },
   {
     "id": 252490,
@@ -15081,7 +15413,8 @@ const STEAM_GAMES = [
     "price": 2300,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Rust』における唯一の目的は、生き残ること。島の野生生物、そこに住む他の者たち、自然環境、そして他の生存者たち——あらゆるものがプレイヤーの命を狙う。どんな手を使ってでも、次の夜を生き延びろ。"
   },
   {
     "id": 1687950,
@@ -15089,7 +15422,8 @@ const STEAM_GAMES = [
     "price": 2303,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "奪え、その意志で。"
   },
   {
     "id": 2161700,
@@ -15097,7 +15431,8 @@ const STEAM_GAMES = [
     "price": 2303,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ペルソナ３』が、装いを新たに現行最新ハードにて生まれ変わる！"
   },
   {
     "id": 2454960,
@@ -15105,7 +15440,8 @@ const STEAM_GAMES = [
     "price": 2303,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454960/930ac3e3fd34bd0710bbe5a13f1f52f3e230afa5/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『大悪逆令嬢 ストラテジーオブリリィ』は、ターン制ストラテジー。 「皇帝殺し」の濡れ衣を着せられた悪逆令嬢スカーレットと、謎の少女リリィは人類初の配信者として帝國に反旗を翻す！ ハッピーエンドを目指して、敵将全てを捕縛し潔白を晴らすのか、敵将たちを容赦なく処刑して魔王の道を歩むのか！"
   },
   {
     "id": 730,
@@ -15113,7 +15449,8 @@ const STEAM_GAMES = [
     "price": 2320,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/942c04efaa5bc87afb6f2a97dbf17ac614c8a84d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "20年以上にわたり、Couter-Strikeは世界中の何百万人ものプレイヤーに、最高の対戦エクスペリエンスを提供してきました。そして今、CSの次なるチャプターが幕を開けようとしています。それが『Counter-Strike 2』です。"
   },
   {
     "id": 620980,
@@ -15121,7 +15458,8 @@ const STEAM_GAMES = [
     "price": 2325,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620980/1835eec84d486fd58cdc54ae900ade0b69b70a75/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "ビートを斬って、体を動かして、世界で最も人気のあるVRリズムゲームを体験しよう！コールドプレイ、イマジン・ドラゴンズ、メタリカといったアーティストによる300曲以上の丹精込めて作り上げられた楽曲に合わせて、しゃがんで、回避して、リズムに乗ろう。ソロプレイ、オンライン対戦、あるいは次回のパーティーでヘッドセットを回し合って楽しもう。60曲以上が収録されているので、今すぐ始めよう！"
   },
   {
     "id": 1601580,
@@ -15129,7 +15467,8 @@ const STEAM_GAMES = [
     "price": 2340,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/2c5b053c630a9cb57fa71e6eb018c2a0b008c05b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "地球全体を荒涼の地に一変させたブリザードから30年後。そんな世界を舞台にしたソサエティ・サバイバルゲームが「Frostpunk 2」だ。貴方の使命は、終わりなき冬のもたらす危機や、貴方の動向から目を離さない評議会内の各派閥とのせめぎ合いに対処しつつ、街を発展・拡張・進歩させていくことだ。"
   },
   {
     "id": 3618850,
@@ -15137,7 +15476,8 @@ const STEAM_GAMES = [
     "price": 2340,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/2d39346926587661409d6d6ba6c2b984a4f9a843/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Pronoun Palace is a word-spelling roguelike set in a dystopian future where the government has taken your pronouns. Use spells to manipulate letter tiles, catch fish, and abuse amphetamines to defeat the Party and get your pronouns back!"
   },
   {
     "id": 4893850,
@@ -15145,7 +15485,8 @@ const STEAM_GAMES = [
     "price": 2340,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/361a2df8908551f1800540789ecae3317ea4fda5/capsule_231x87_alt_assets_0_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "男子禁制のマンションに、唯一入居を許された男性――それが、あなた！ 中国FMV界の女王・ワンハンと人気インフルエンサーのギョウディ、ヨル、イ・ヨヌ、ヒェジが演じる5人の魅力的なヒロインたち。 至るところに設置された監視カメラ、不可解な事件、そして正体不明のストーカー！ スリルと胸キュンが交錯する実写恋愛シミュレーションゲーム。 果たしてあなたは、ストーカーを捕まえ、彼女のハートも射止めることができるのか？"
   },
   {
     "id": 2183900,
@@ -15153,7 +15494,8 @@ const STEAM_GAMES = [
     "price": 2352,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "スペースマリーンのスーパーヒューマンのスキルと残酷さを持ち、超強力なアビリティと破壊的な武器を駆使して、冷酷なティラニッドの大群を抹消しましょう。ソロまたはマルチプレイヤーモードが可能な壮大なサードパーソンアクションゲームで〈帝国〉を守りましょう。"
   },
   {
     "id": 898750,
@@ -15161,7 +15503,8 @@ const STEAM_GAMES = [
     "price": 2365,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898750/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "30年の時を経て――戦え、この星の明日のために スーパーロボット大戦は、様々なアニメーションに登場した ロボット達が作品の垣根を越えて一堂に会し、共通の敵と戦う シミュレーションRPGです。"
   },
   {
     "id": 2988580,
@@ -15169,7 +15512,8 @@ const STEAM_GAMES = [
     "price": 2376,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/3a2496f9d56d5a09446b72ca2f59377a963cf141/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『龍が如く０ 誓いの場所』がDIRECTOR’S CUT版となって登場！ 1988年、空前の好景気に沸く東京と大阪、二つの巨大歓楽街を舞台に、 二人の若き主人公・桐生一馬と真島吾朗を中心とした、シリーズ史上最も危険な物語が幕を開ける・・・"
   },
   {
     "id": 3905010,
@@ -15177,7 +15521,8 @@ const STEAM_GAMES = [
     "price": 2376,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905010/edddcd10de92dd59fe1acdd8e5369382a3c622df/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "麦わらの一味と一緒に、バラティエ2号店を経営！ 小さな船から始まるのは、あなただけの海上レストラン。 食材を集めて新メニューを開発したり、店内をインテリアで自由に飾ったり…。 お店に磨きをかけるほどに、あのキャラクターも常連になるような、活気あふれるお店へと成長していきます。 仲間や常連が増えていくたび、あなたのレストランは海で評判のお店へ！ 「ONE PIECE」のキャラクターたちが行列をつくる海上レストラン、本日オープン！"
   },
   {
     "id": 686060,
@@ -15185,7 +15530,8 @@ const STEAM_GAMES = [
     "price": 2380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/b00ca313f3ac970c3e412280ecc8a5ed65813a0e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "戦略的に繁殖して作り上げた究極の猫軍団を、ディープでチャレンジングなターン制アドベンチャーへと送り込め。『The Binding of Isaac』と『The End is Nigh』のクリエイターが送るこのローグライク戦術ゲームで、能力を選び抜き、アイテムを集め、世代を超えた遺伝子操作を行え。"
   },
   {
     "id": 1374490,
@@ -15193,7 +15539,8 @@ const STEAM_GAMES = [
     "price": 2380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/d370132572b4d4d88efc33f9def058912383bca4/capsule_231x87_alt_assets_5.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "RuneScapeの忘れ去られた大陸、アシェンフォールで、ドラゴンが目覚めた。この協力型サバイバルアドベンチャーで資源を集め、建築し、スキルを磨き、クラフトを駆使しろ。サバイバル術を極めて古代の秘密を解き明かすことだけが、獰猛なドラゴンクイーンに立ち向かう希望を生み出す。"
   },
   {
     "id": 1623730,
@@ -15201,7 +15548,8 @@ const STEAM_GAMES = [
     "price": 2380,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/8842830ed7d7cde15ef094d59bd7f06e48c48955/capsule_231x87_alt_assets_4.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。"
   },
   {
     "id": 2111630,
@@ -15209,7 +15557,8 @@ const STEAM_GAMES = [
     "price": 2384,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "鉄道会社公式の本格的な運転シミュレータが登場！公式ならではのこだわりがつまった「JR東日本トレインシミュレータ」は、JR東日本の実在の路線を舞台に、実写の映像と臨場感あふれる走行音をご自宅で体験できる鉄道運転シミュレータです。"
   },
   {
     "id": 4576490,
@@ -15217,7 +15566,8 @@ const STEAM_GAMES = [
     "price": 2384,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "『Casualties: Unknown』は過酷な洞窟環境を探索するサバイバルシミュレーション。囚われの身となったあなたは、未知の惑星で失われた貨物を回収する任務を課せられる。11層からなる階層を探索し、多種多様で過酷な環境で生き延びろ。あなたは死んだところで気にも留められない、何千もの被験者の1人に過ぎないのだが…"
   },
   {
     "id": 1382330,
@@ -15225,7 +15575,8 @@ const STEAM_GAMES = [
     "price": 2394,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "夏休みを共に過ごすため、半年ぶりの再会を果たした心の怪盗団たち。しかし水面下では新たな大事件が発生していた。人々から奪われた『ネガイ』を取り戻し、歪んだ大人を倒すため、怪盗団は再び立ち上がる!"
   },
   {
     "id": 645730,
@@ -15233,7 +15584,8 @@ const STEAM_GAMES = [
     "price": 2397,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645730/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "運命を変える「銃撃多重奏RPG」が 4K/HD EDITION としてリマスターされました。宙を舞い、乱れ撃つ銃撃バトルと荒廃した地球を舞台に描かれた運命を巡る物語をお楽しみください。"
   },
   {
     "id": 2436570,
@@ -15241,7 +15593,8 @@ const STEAM_GAMES = [
     "price": 2400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436570/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ブロックメイクRPG『ドラゴンクエストビルダーズ アレフガルドを復活せよ』が、便利なモノづくりの機能付きでSteam® に登場！舞台はブロックで構成された広大な「アレフガルド」の世界。物語を紡ぎながら、キミだけの建物や町を自由に創り「アレフガルド」を復活させよう！"
   },
   {
     "id": 2124490,
@@ -15249,7 +15602,8 @@ const STEAM_GAMES = [
     "price": 2402,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "死んだ妻から届いた手紙をきっかけに、思い出の街「サイレントヒル」を訪れたジェイムス。 街は深い霧に包まれ、異形のクリーチャーが徘徊するゴーストタウンとなっていた。 クリーチャーと戦い、謎を解きながら、妻の手がかりを求めて街を探索する『SILENT HILL 2』のリメイク作品です。"
   },
   {
     "id": 2947440,
@@ -15257,7 +15611,8 @@ const STEAM_GAMES = [
     "price": 2402,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "山々に囲まれた日本の田舎町・戎ヶ丘に住む主人公の高校生・深水雛子（しみず ひなこ）。彼女の日常は、謎の白い「バケモノ」によって突如崩れ去った。変り果てた見慣れた町を探索し、戦い、謎を解きながら、やがて彼女はある「結末」にたどり着く。"
   },
   {
     "id": 39210,
@@ -15265,7 +15620,8 @@ const STEAM_GAMES = [
     "price": 2420,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/2e45b2f419d0beed57ba1ff1d80a13d31f947d54/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「ファイナルファンタジーXIV スターターパック」は、手軽にファイナルファンタジーXIVを始めたい方にお勧めのパッケージです。"
   },
   {
     "id": 881020,
@@ -15273,7 +15629,8 @@ const STEAM_GAMES = [
     "price": 2420,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "4人パーティで連携し戦う、本格派アクションRPG！ 独自のアクションスタイルを持つキャラクターが多数登場。キャラクター同士で次々と技を繰り出し、4人で集中攻撃する「リンクアタック」「奥義チェイン」で華麗に敵を打ち倒そう。 奥深いバトル、カスタマイズ性の高い育成システムに加えて、アクションゲーム初心者でもプレイスキルに合わせて楽しめるサポート機能も充実。 皆でパーティを組み、冒険とバトルを楽しもう！"
   },
   {
     "id": 1771300,
@@ -15281,7 +15638,8 @@ const STEAM_GAMES = [
     "price": 2427,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ce21314cc82a0f5c19ad1ba80294ad4b04364f66/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "15世紀中世ヨーロッパの豊かなオープンワールドを舞台にした、スリリングなストーリー主導のアクションRPGで、若きヘンリーとして究極の中世の冒険に旅立とう。"
   },
   {
     "id": 3115220,
@@ -15289,7 +15647,8 @@ const STEAM_GAMES = [
     "price": 2437,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115220/afb81e9e9cd4cc5d942d9b50e3f4d99b541bca84/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "のどかな19世紀の地中海の街を築き、栄えた都市へと発展させよう。「Station to Station」のクリエイターが贈るのんびり系街づくりゲームで、さまざまな要素を自由に配置してカスタマイズし、増え続ける人口に最適な街を作り上げよう。"
   },
   {
     "id": 1040200,
@@ -15297,7 +15656,8 @@ const STEAM_GAMES = [
     "price": 2449,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040200/1ea0d2730dd8f54641d6a8ff436f55b282d8560a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "一度マフィアの世界に足を踏み入れれば、永遠にその一味の一員となる運命が待っています。少なくても十分な報酬が支払われるが、その代償は彼らの汚れた仕事の片付けです。しかし、あなたはそれらを理解しています。犯罪現場を清掃し、巧妙に警察を出し抜き、次なるミッションに備えましょう。"
   },
   {
     "id": 2807960,
@@ -15305,7 +15665,8 @@ const STEAM_GAMES = [
     "price": 2450,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/d7ae078e0a543a97ff5a5d72165999535b0b1cdc/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "究極の全面戦争体験。戦車、戦闘機、そして強大無比な兵器がひしめく戦争において、諸君の分隊が、最強の兵器だ。"
   },
   {
     "id": 1190970,
@@ -15313,7 +15674,8 @@ const STEAM_GAMES = [
     "price": 2475,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/acbf0f91bf304751429b34a1e8232157a961a449/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "のんびり楽しめるリノベーションシミュレーターで、日頃の悩みを吹き飛ばそう！家を買って、直して、売って、地元の伝説になろう。電動工具を手に、ゼロから何でも自由に作ってみよう！オンライン協力プレイ（4人）にも対応。砂場モードでもストーリーモードでも、みんなで一緒に楽しめるよ。"
   },
   {
     "id": 1392860,
@@ -15321,7 +15683,8 @@ const STEAM_GAMES = [
     "price": 2475,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/fc5d474078fd3005281e62badcfad1830bdfcf6a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『リトルナイトメア3』はふたりの主人公ロゥとアローンが出口のない“ノーウェア“から抜け出す旅をするサスペンスアドベンチャーゲームです。ふたりで協力してパズルを解き、恐怖に立ち向かいましょう。 オンラインでの2人協力プレイはもちろん、AIとのソロプレイでもお楽しみいただけます。"
   },
   {
     "id": 1857740,
@@ -15329,7 +15692,8 @@ const STEAM_GAMES = [
     "price": 2475,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857740/55b529e2636dc572356484d9fc8e40f69e24d827/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「機動戦士ガンダムSEEDシリーズ」の世界にパイロットとして飛び込め！ ミッションをクリアし機体を獲得、新たな機体を強化しさらなるミッションに挑む、ガンダムバトルアクションを体感せよ！"
   },
   {
     "id": 1172710,
@@ -15337,7 +15701,8 @@ const STEAM_GAMES = [
     "price": 2495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/0f0ad0bb035a431fd943411138f8c476106d507c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "壮大なオープンワールドサバイバルアドベンチャー、『Dune: Awakening デューン：アウェイクニング』。史上最高に没入感のあるアラキスを体験しよう。低速刃を極め、サンドワームから逃げ切り、オーニソプターをクラフトして、基地を築き上げよ。フレンドとまたはシングルプレイで、シネマティックな物語を解き明かせ。"
   },
   {
     "id": 1364780,
@@ -15345,7 +15710,8 @@ const STEAM_GAMES = [
     "price": 2495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ae2c6d4eec1081a702aedcffa3581669772873e7/capsule_231x87_alt_assets_21.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "シリーズ最新作『ストリートファイター6』が2023年6月2日に発売決定！ RE ENGINEで開発された本作は、大型モード「ワールドツアー」や「ファイティンググラウンド」、「バトルハブ」で構成され、新たな「ストリートファイター」はこれまでのシリーズにはない全く新しい体験が待ち受けている。"
   },
   {
     "id": 2400430,
@@ -15353,7 +15719,8 @@ const STEAM_GAMES = [
     "price": 2495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400430/b59cac5592078e2271ae44d572d51e3c92753235/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「カプコン ファイティング コレクション」シリーズ第2弾！「CAPCOM vs. SNK 2 MILLIONAIRE FIGHTING 2001」、「燃えろ！ジャスティス学園」など格闘タイトルに加え、3D対戦アクション「パワーストーン」、「パワーストーン2」など、屈指の名作8タイトルを収録！"
   },
   {
     "id": 2486820,
@@ -15361,7 +15728,8 @@ const STEAM_GAMES = [
     "price": 2495,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/95b3aaee3a67ddabf26dafa7005e1e66c74f87ee/capsule_231x87_alt_assets_21_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "同じレースは二度とない！？『ソニックレーシング クロスワールド』で予測不能の”驚き”が詰まったレースバトルを体験しよう。陸、海、空…そして、「トラベルリング」で新たな世界へ。究極のマシンを作り上げ、アイテムを駆使し、自分だけのプレイスタイルを追求しよう！"
   },
   {
     "id": 1259790,
@@ -15369,7 +15737,8 @@ const STEAM_GAMES = [
     "price": 2502,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259790/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "国民的、世界的アクションパズルゲームの「ぷよぷよ™」と「テトリス®」。二大アクションパズルの頂上決戦再び、完全新作『ぷよぷよ™テトリス®２』のPC版が登場！ 前作に収録していた定番ルールに加えて、新ルール、新キャラクター、新ストーリーなど多数の新要素を収録！"
   },
   {
     "id": 1895880,
@@ -15377,7 +15746,8 @@ const STEAM_GAMES = [
     "price": 2504,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895880/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "次元を超える冒険へ乗り出そう。「ラチェット＆クランク」がPCに初登場！アクション満載の惑星を飛び回り、異世界から現れた悪の皇帝に立ち向かえ！‎"
   },
   {
     "id": 1488490,
@@ -15385,7 +15755,8 @@ const STEAM_GAMES = [
     "price": 2520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488490/7e483ece1117906b11bd6959a16e1f77f5a6e4d5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "海から雲の上まで広がるサイバーパンク都市で、ビジネスを成長させましょう！飲食店やナイトクラブを経営し、友人やライバルを作り、家を購入して自由に模様替えし、釣りを楽しむこともできます。ときには恋も見つけることもあるでしょう。"
   },
   {
     "id": 2860490,
@@ -15393,7 +15764,8 @@ const STEAM_GAMES = [
     "price": 2520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860490/fa4fd706c868330604cc9e2b3ba95730d6fd1f93/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "【 村づくりアクションRPG 】女神に救われたあなたが転生したのは、魔王に支配され荒れ果てた世界。素材を集めて施設を建て、ジョブを変えられる帽子を使い分け、村人それぞれに仕事を任せながら、村を発展させよう。だが…ある晩、隣の城でアイドル魔王のライブが開催され、熱狂した魔物たちが村になだれ込んでくる！？"
   },
   {
     "id": 2929250,
@@ -15401,7 +15773,8 @@ const STEAM_GAMES = [
     "price": 2520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/36a5e318291b96b49df81d3d5de731b19c094a2b/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "オフロード走行の黄金時代、未知の冒険が待ち受ける。1960年代～1980年代を代表する4WDに乗り込み、過酷なルートや美しい景色の中を走り抜けよう。1人でも、友達と一緒でも楽しめる。"
   },
   {
     "id": 3404260,
@@ -15409,7 +15782,8 @@ const STEAM_GAMES = [
     "price": 2520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404260/c047bcb51618b08b5764cc3a5c15f1b50511e4ee/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Dead as Disco』で格闘技とミュージックビデオが融合する。パンチやキック、コンボの全てが楽曲とシンクロするネオン輝く世界で、ド派手に踊れ。 Charlie Discoになって邪悪な「アイドルズ」に立ち向かい、バンドを再結成しよう。"
   },
   {
     "id": 3432860,
@@ -15417,7 +15791,8 @@ const STEAM_GAMES = [
     "price": 2520,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432860/f10610fffa8ecde4043e1ef0b6fcf06aa5dd8b0d/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "認知異常により歪められた殺人現場で真実を探れ。『病能探偵』は、認知異常×本格ミステリーのデスゲーム推理アドベンチャー。 嘘がつけない、左半分が見えない、顔が識別できない—— 異常なルールを乗り越え、真犯人を暴き出せ。"
   },
   {
     "id": 1547000,
@@ -15425,7 +15800,8 @@ const STEAM_GAMES = [
     "price": 2541,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547000/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『グランド・セフト・オート：サンアンドレアス』：時は90年代初頭。カール・ジョンソン(CJ)に、警官たちは殺人の罪を着せようとする。そんな状況の中、家族を救い、街の覇権を握るため、サンアンドレアス州を股にかけたCJの壮大なドラマが今、幕を開ける。"
   },
   {
     "id": 2592160,
@@ -15433,7 +15809,8 @@ const STEAM_GAMES = [
     "price": 2550,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/925ffa7e3699d5c9c1369be5d4c3369f0e907e00/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「Dispatch」は、選択が重要なスーパーヒーロー職場コメディです。 個性豊かなヒーローたちで構成されたまとまりのないチームを管理し、街中の緊急事態に誰を派遣するかを戦略的に決めながら、オフィスの人間関係や個人的なつながり、そして自分自身がヒーローになるための課題をバランスよく進めていきます。"
   },
   {
     "id": 3224600,
@@ -15441,7 +15818,8 @@ const STEAM_GAMES = [
     "price": 2550,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/f915f0c7efe298a1939f38ff832dbadf7750a496/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "『Am I Nima』では自分が娘だと認めてもらうべく母親を説得しなければならない。脳内に浮かぶ単語を組み合わせたり会話に使用したりして、信じてもらえるよう説得を続けるのみ…"
   },
   {
     "id": 637650,
@@ -15449,7 +15827,8 @@ const STEAM_GAMES = [
     "price": 2574,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "さあ、究極のクオリティーで冒険の旅に出よう。ボーナスコンテンツが満載されている上、高解像度のグラフィックス設定オプションとHDR-10が実装され、これまでになく美しく、きめ細かに作り上げられた「ファイナルファンタジーXV」を体験することが可能となった。"
   },
   {
     "id": 251290,
@@ -15457,7 +15836,8 @@ const STEAM_GAMES = [
     "price": 2587,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251290/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Picking up shortly after The Legend of Heroes: Trails in the Sky, Estelle travels across Liberl in search of Joshua. The journey involves more than seeking loved ones, however, as the Bracer Guild also tasks her with unraveling the mysteries behind the newly unveiled Society of Ouroboros."
   },
   {
     "id": 292030,
@@ -15465,7 +15845,8 @@ const STEAM_GAMES = [
     "price": 2596,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ウィッチャー３ ワイルドハント リマスター』――数々のアップグレードと機能を導入し、ダークファンタジーのオープンワールドを舞台とした傑作ロールプレイングゲームを現代向けに刷新。怪物狩りを生業とするウィッチャー、「リヴィアのゲラルト」となり、養女のシリを見つけ出す冒険へと身を投じよう。"
   },
   {
     "id": 1593500,
@@ -15473,7 +15854,8 @@ const STEAM_GAMES = [
     "price": 2596,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "オリュンポスの神への凄惨な復讐の過去を捨て、北欧の地に辿り着いたクレイトス。神々や怪物がいる過酷な世界で生き抜く術を探しながら、息子アトレウスにもそれを教えなくてはならない。"
   },
   {
     "id": 261550,
@@ -15481,7 +15863,8 @@ const STEAM_GAMES = [
     "price": 2600,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ストラテジー・アクションRPG広大な中世の箱庭世界で、キャラクターを作ったり政治、生産、交易に携わりながら新たな土地を征服していきましょう。奥深くも直感的な、スキルを基礎とした戦闘システムで、壮大なリアルタイムバトルを繰り広げながら軍隊を編成して指示を出し、部隊と共に戦い抜きましょう。"
   },
   {
     "id": 275850,
@@ -15489,7 +15872,8 @@ const STEAM_GAMES = [
     "price": 2600,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/b580ec1af3eba9d81a6e0ad6af9622d6698cef34/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『No Man's Sky』は自動生成される無限の宇宙を舞台とする、探索と生存をテーマとしたSFゲームです。"
   },
   {
     "id": 4570720,
@@ -15497,7 +15881,8 @@ const STEAM_GAMES = [
     "price": 2610,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/ad4778acc2facf46b58f6c66492e925c9efd5cb7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Unreal Engine 5で描かれるアニメスタイルのオープンワールド、「オルビス」大陸を冒険しよう！個性豊かな仲間を迎え入れ、華麗な状態異常タッグアクションを繰り広げ、60年ぶりに復活したドラゴンの脅威から世界を救う壮大な旅が始まります。"
   },
   {
     "id": 813780,
@@ -15505,7 +15890,8 @@ const STEAM_GAMES = [
     "price": 2613,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813780/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "史上最高のストラテジー ゲームの 20 周年を祝し、Age of Empires II: Definitive Edition が息を呑む4K ウルトラ HD グラフィックスと完全リマスターのサウンドトラックを携えて登場です。Age of Empires II: DE の注目コンテンツ「最後のハーン」には、3 つの新しいキャンペーンと 4 つの新しい文明が含まれています。もちろん更新も頻繁に実施。その内容は、イベント、追加コンテンツ、新ゲーム モード、追加間もない「協力」モードのような機能強化など、多岐にわたります。"
   },
   {
     "id": 1091500,
@@ -15513,7 +15899,8 @@ const STEAM_GAMES = [
     "price": 2633,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/590e0988a2fb79f44d3e31e41fd4949eb76abc41/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG"
   },
   {
     "id": 5246700,
@@ -15521,7 +15908,8 @@ const STEAM_GAMES = [
     "price": 2661,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains."
   },
   {
     "id": 251570,
@@ -15529,7 +15917,8 @@ const STEAM_GAMES = [
     "price": 2695,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『7 Days to Die』は、FPS、サバイバルホラー、タワーディフェンス、ロールプレイングゲームをユニークに組み合わせたオープンワールド型のゲームです。元祖ゾンビサバイバルなサンドボックスRPGゲームをプレイしましょう。ナベズゲインがあなたを待っています！"
   },
   {
     "id": 3937550,
@@ -15537,7 +15926,8 @@ const STEAM_GAMES = [
     "price": 2697,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a681a9b0af51ec2c8c4694561b6d807d614f7240/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "2009年に発売された『龍が如く３』が、「極クオリティ」で鮮やかに蘇る。そして、もうひとつの物語――シリーズの人気キャラクター峯義孝を主人公とした『龍が如く３外伝 Dark Ties』も収録。桐生一馬と峯義孝。異なる道を進む二人の生き様は、やがて交わり、運命を大きく揺さぶっていく。"
   },
   {
     "id": 1046480,
@@ -15545,7 +15935,8 @@ const STEAM_GAMES = [
     "price": 2706,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046480/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "――今、少女たちは駆け出していく プロデュースするのは、「アイドルマスター」シリーズ4ブランド合同ユニット「プロジェクトルミナス」！ 新たなアイドルも「プロジェクトルミナス」にスカウトされ、完全新作ストーリーを展開します！"
   },
   {
     "id": 499170,
@@ -15553,7 +15944,8 @@ const STEAM_GAMES = [
     "price": 2720,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/499170/6932c737232e6b2ba967b37509f3d38c6e063706/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Braid』『The Witness』のディレクター、Jonathan Blowが贈る『Order of the Sinking Star』は、魔法と謎に満ちた世界を舞台にした物語型アドベンチャー。1000を超える手作りのパズルを解き、個性豊かなプレイアブルキャラクターを発見し、進化していく数々のゲームメカニクスを習得しながら、世界に隠された大いなる謎を読み解いていく。"
   },
   {
     "id": 892970,
@@ -15561,7 +15953,8 @@ const STEAM_GAMES = [
     "price": 2720,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/cc4520a33c5a7c4d9d8df5f48598c0817d781514/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "バイキング風の自動生成ワールドを舞台に1～10人のプレイヤーで協力しながら探索を楽しめるサバイバルゲーム。戦って、作って、オーディンの加護にふさわしいサーガの道を切り拓け！"
   },
   {
     "id": 3917090,
@@ -15569,7 +15962,8 @@ const STEAM_GAMES = [
     "price": 2720,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917090/f8cc9f26dfbae25623b43951ecd6305da20e8ef2/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "『Assetto Corsa Rally』は、一瞬たりとも気を抜けない本格ラリーシム。3Dレーザースキャンで再現されたステージとマシン、プロのコ・ドライバーによるペースノート、変化する路面や天候。リアルで没入感あふれるラリー体験がここに。"
   },
   {
     "id": 2455640,
@@ -15577,7 +15971,8 @@ const STEAM_GAMES = [
     "price": 2728,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455640/bfb3cd66792a5d76b0def3ec74f71538f0dccc1c/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『ロマンシング サガ2』のフルリメイク！グラフィックは3D化、ゲームシステムは現代風にアレンジ、BGMアレンジ、ボイス対応。プレイヤーは歴代皇帝として、七英雄との数千年にわたる戦いに挑みます。"
   },
   {
     "id": 2668510,
@@ -15585,7 +15980,8 @@ const STEAM_GAMES = [
     "price": 2728,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8b50e57a9962d2ecab7dc9dee31a83f95b2317f5/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "悪名高いダッチギャングの生き残りを追う元無法者のジョン・マーストンの物語をPC版で体験しよう！高い評価を得た『レッド・デッド・リデンプション2』の前作。"
   },
   {
     "id": 1062090,
@@ -15593,7 +15989,8 @@ const STEAM_GAMES = [
     "price": 2730,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/dc43b790414e5d1028cb931bb3a50b7606fe1a68/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "人類はとうの昔に滅びた。干ばつと有毒廃棄物によって半ば滅びたこの世界で、「ランバーパンク」なビーバーたちは木工の才能を活かし、この地球をよりよい世界にできるだろうか？『Timberborn』は、個性あふれる動物たち、垂直構造のコロニーづくり、リアルな水の流れ、そして地形改造をたのしめるサンドボックス型都市開発ゲーム。木工好きにはたまらない、大量の木材が登場。"
   },
   {
     "id": 1594320,
@@ -15601,7 +15998,8 @@ const STEAM_GAMES = [
     "price": 2730,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/9658eff13963c70c805cae403f5fb4b5268e1351/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "辺境の島に産業帝国を築こう。資源を採掘し、ショベルカーで地形を造成し、食料を生産し、工場を建設し、線路を敷設し、外の世界と交易しよう。100以上の技術を研究して、基本的な金属精錬から原子力発電や宇宙飛行まで発展させよう。"
   },
   {
     "id": 1295510,
@@ -15609,7 +16007,8 @@ const STEAM_GAMES = [
     "price": 2739,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295510/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "「ドラゴンクエスト」シリーズ11番目の物語が、今ふたたび動き出す！冒険を彩るシステムが盛りだくさんの『ドラゴンクエストXI S』が、Steam®でも楽しめる！"
   },
   {
     "id": 2238900,
@@ -15617,7 +16016,8 @@ const STEAM_GAMES = [
     "price": 2739,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238900/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "愛と勇気のRPG、ふたたび"
   },
   {
     "id": 2561580,
@@ -15625,7 +16025,8 @@ const STEAM_GAMES = [
     "price": 2740,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561580/507f27b6be81658f406a42e269a2e4b065941ade/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "高い評価を受けた『Horizon Zero Dawn™』が、機能を拡充し、さらに美しくなったグラフィックと共に登場。強大な機械獣が大地を闊歩する遠い未来。人類は散り散りになりながらも、失われた文明の遺跡が残る大自然の中で、さまざまな部族に分かれ、独自の文化と伝統を築き上げていた。"
   },
   {
     "id": 1669000,
@@ -15633,7 +16034,8 @@ const STEAM_GAMES = [
     "price": 2796,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/6a0ead8a0addec6bd4b7f5984b3e767e8a1ffde7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "自分でデザインしたファンタジーの世界を統治しよう！ 4Xストラテジーと戦略的なターン制バトルが特異な融合を果たした「Age of Wonders」で、新たな魔法の世界を探検しよう。ターンごとに発展していく帝国とともに成長・変化する派閥を支配しよう！"
   },
   {
     "id": 1140150,
@@ -15641,7 +16043,8 @@ const STEAM_GAMES = [
     "price": 2800,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140150/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "永遠亭へようこそ。カラフルのマナを駆使して好みのデッキを組み、唯一無二の幻想少女たちを挑み、神妙たる月の秘宝を奪還しましょう！ 華麗な弾幕とローグライクの組み合わせをご堪能ください！"
   },
   {
     "id": 1609230,
@@ -15649,7 +16052,8 @@ const STEAM_GAMES = [
     "price": 2800,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609230/04f5a3975b399c174de0708f1da9b89e78872cf9/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Your aunt’s dead, your cousin hates you, and you’re stuck in the dead-end town of Scarlet Hollow. Choose your path through a branching narrative so dense that you'll see less than 1/5 of the game on a single playthrough. You won't be able to save everyone. Good luck, and welcome home."
   },
   {
     "id": 3101040,
@@ -15657,7 +16061,8 @@ const STEAM_GAMES = [
     "price": 2800,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/90253fb4502d30d4987d8663013a910d44e32609/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "少女たちが目覚めると、そこは見知らぬ牢屋敷――。来るべき「魔女裁判」に向け、牢屋敷を捜査して、少女に混ざりこんだ魔女を炙り出せ。魔女の魔法と嘘を暴き、処刑せよ。「Acacia」が送る魔法議論×ADVミステリー。"
   },
   {
     "id": 3837350,
@@ -15665,7 +16070,8 @@ const STEAM_GAMES = [
     "price": 2800,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3837350/deca05b94f893d88276264e7b8ff69ee87a4bbd5/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Staffer Retro（ステッパー・レトロ）』は、超能力に関わる過去の事件を追っていく推理アドベンチャーゲームです。 プレイヤーは、超能力に関連する資料やその痕跡が残るさまざまな文書を組み合わせながら、物語の主人公・ヴェリータ・レトロの選択を共にしていきます。 超常現象を引き起こす物質「マナ」の過去を辿ってください。 そしてその果てで、ヴェリータとあなたの選択は、どんな決断を下すのでしょうか？"
   },
   {
     "id": 5275590,
@@ -15673,7 +16079,8 @@ const STEAM_GAMES = [
     "price": 2800,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
   },
   {
     "id": 4027450,
@@ -15681,7 +16088,8 @@ const STEAM_GAMES = [
     "price": 2816,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4027450/2ffdd51489230588ee07107bf9514d4e734d6613/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『トルネコの大冒険 不思議のダンジョン』が世紀を越えて復活！ “1000回遊べる”おもしろさはそのままに、さらに遊びやすくなった「ちょっとステキなリマスター」として登場！ トルネコが、長い年月をかけて、ついに探し当てた「不思議のダンジョン」。 果たして、トルネコはお宝を手にいれることができるのでしょうか？"
   },
   {
     "id": 551730,
@@ -15689,7 +16097,8 @@ const STEAM_GAMES = [
     "price": 2831,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/551730/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "“鬼”討ちは――新たな舞台（オープンワールド）へ！ 部位破壊の爽快感と和の世界観が特徴のハンティングアクション「討鬼伝」シリーズの 最新作がWindowsに登場！ 世界をひと続きのマップで表現する「オープンワールド」システムを採用。 広大な世界を自らの足で踏破していく、新次元のハンティングアクションを体験せよ！"
   },
   {
     "id": 2407270,
@@ -15697,7 +16106,8 @@ const STEAM_GAMES = [
     "price": 2838,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407270/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "本作は、文明が滅亡に瀕した遠い未来を舞台にした終末サイファイARPGです。辛うじて生きている人々は「エリュシオン」の伝説を追い、最後の都市ヘヴンズウェルに集う。プレイヤーは再生する力を持つ機兵「アリサ」となり、このモンスターが跋扈する都市の遺跡に、文明滅亡の真実を探り、世界が再生する希望を探そう。"
   },
   {
     "id": 951770,
@@ -15705,7 +16115,8 @@ const STEAM_GAMES = [
     "price": 2860,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951770/a73be838d5930a58ebd72f6acb0ca61fbcd6b553/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "物語が息づくファンタジーアクションRPG。戦火に傷つき、崩壊の瀬戸際に立つ都市ヴァーリンは、救いの手を待っている。新たな稼ぎ口を求める傭兵として、あなたはヴァーリンの呼び声に応えるか？"
   },
   {
     "id": 1144200,
@@ -15713,7 +16124,8 @@ const STEAM_GAMES = [
     "price": 2860,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ロススエノス – LSPDの報告によると、ロススエノス広域圏で暴力犯罪が大幅に増加している。そんな中、SWATチームは、人質事件、爆弾テロ、容疑者立てこもり事件など、さまざまな危険性の高い状況を打開するために派遣されており、市民は外出を控えるよう勧告されている。"
   },
   {
     "id": 2406770,
@@ -15721,7 +16133,8 @@ const STEAM_GAMES = [
     "price": 2925,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2bc46dcf375a61a0a5626bc96aaf09e32436e8cd/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Bodycam は、Unreal Engine 5 での真のボディカメラ ビューを備えた初の戦術的マルチプレイヤー FPS です。接近戦は生々しくて騒々しいように感じられます。あらゆる角度、吹き出し、箇条書きが重要です。チームプレイ、戦術、クラッチ スキルが鍵となるフォトリアル マップで、デスマッチ、チーム デスマッチ、ウィングマンをプレイします HUDはありません。チームワークと戦術が勝敗を分けます。"
   },
   {
     "id": 1031500,
@@ -15729,7 +16142,8 @@ const STEAM_GAMES = [
     "price": 2926,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1031500/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「鋼の巨人たちは、新たなる航海（Voyage）へ―。」 スーパーロボット大戦25周年記念作品として発売された、スーパーロボット大戦ＶがSteamに登場！ 全26作品のロボットアニメによる夢の共演が、本作のみで完結するオリジナルストーリーで紡がれる。 鋼の巨人たちの物語を体感せよ。 Steam版は他機種版で配信されたボーナスシナリオ20話を収録！ スーパーロボット大戦Vを遊びつくせ！"
   },
   {
     "id": 1031510,
@@ -15737,7 +16151,8 @@ const STEAM_GAMES = [
     "price": 2926,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1031510/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "戦神たちの運命は新たな世界で交差(X-cross-)する。 異世界「アル・ワース」を舞台にロボット達が作品の垣根を越えて一堂に会する、スーパーロボット大戦ＸがSteamに登場！ 数奇な運命に導かれ、「アル・ワース」に集う戦神達を待ち受けるものは…。"
   },
   {
     "id": 1875830,
@@ -15745,7 +16160,8 @@ const STEAM_GAMES = [
     "price": 2963,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875830/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "荒廃した東京を舞台に、2つの物語が展開。 270体以上の悪魔を仲魔にし、歯ごたえのあるバトルに挑め！"
   },
   {
     "id": 1778820,
@@ -15753,7 +16169,8 @@ const STEAM_GAMES = [
     "price": 2970,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "3D対戦格闘ゲームの最高峰「鉄拳」シリーズ ナンバリング最新作「鉄拳8」。総勢32名以上のキャラクターが激突。「鉄拳」サーガの新たな幕が開ける。シリーズ史上最高の壮快感あふれるバトル、ここに極まる。"
   },
   {
     "id": 1880620,
@@ -15761,7 +16178,8 @@ const STEAM_GAMES = [
     "price": 2970,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1880620/9de6d3c16fee6a808e8bed7f35e1656b0a521d57/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "イマもムカシも、カタマリといふものありけり。 時を渡り、世を巡り、塊転ばす、旅物語。 転がし、巻き込み、大きくするは、「塊魂」おなじみの業（わざ）。新たなる世界を、心ゆくまで転がしたまへ。"
   },
   {
     "id": 2417610,
@@ -15769,7 +16187,8 @@ const STEAM_GAMES = [
     "price": 2970,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417610/fcf468fafa62aa13ac11f1ad2f84cab740eac6af/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "その始まりの物語。 2004年に発売された「METAL GEAR SOLID 3 SNAKE EATER」を原作としたリメイク作品。 原作のストーリーや世界観はそのままに、最新のグラフィックス、立体的なサウンド表現によって、ジャングルを舞台にした究極のサバイバルステルスアクションが楽しめる。"
   },
   {
     "id": 2135150,
@@ -15777,7 +16196,8 @@ const STEAM_GAMES = [
     "price": 2980,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135150/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ローグライクRPG「Elona」の後継作。冒険、生活、クラフト、ホーム建設、語り継がれる神話、そして、人間とエレアの物語。あなたはイルヴァの大地に如何な傷跡を残すのだろうか？"
   },
   {
     "id": 2014380,
@@ -15785,7 +16205,8 @@ const STEAM_GAMES = [
     "price": 2992,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014380/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Legend is Alive 『伝説のRPG、今ここにー』 1994年、かつてスーパーファミコンで発売された『ライブアライブ』が、『オクトパストラベラー』でも採用されたドット絵と3DCGの融合「HD-2D」の映像表現を用いて、Steamで今ここに生まれ変わる！"
   },
   {
     "id": 2401970,
@@ -15793,7 +16214,8 @@ const STEAM_GAMES = [
     "price": 2994,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "天才検事・御剣怜侍の逆転劇、開幕！ 人気の2作品が1つになってより遊びやすく、華麗に復活！ 舞台は法廷から事件現場へ。 現場では自らキャラクターを操作して、手がかりを集めていく。 関係者と話して得た情報や、見つけた証拠品を元に オリジナルシステム「ロジック」を駆使して難事件に挑もう。 御剣怜侍の過去と現在が絡み合い、未来につながる物語が始まる！"
   },
   {
     "id": 3500390,
@@ -15801,7 +16223,8 @@ const STEAM_GAMES = [
     "price": 2994,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500390/aa74d6d3a67912cc92e1a8310dbdb39044c839ea/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "アニメやカードとのメディアミックスで好評を博した「流星のロックマン」がコレクション版として登場。バージョン違いを含む7作品を収録し、イラストや当時のBGMはもちろん、アレンジされた楽曲も視聴可能なギャラリーモードも実装！原作より強化された対戦はオンラインにも対応し、プレイヤーを白熱の体験へと誘う！"
   },
   {
     "id": 2187220,
@@ -15809,7 +16232,8 @@ const STEAM_GAMES = [
     "price": 2995,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "弁護士 王泥喜法介の成長物語が鮮やかに蘇る！ 新米弁護士”王泥喜法介”と伝説の弁護士”成歩堂龍一” を主人公とした人気の3作品が1つになって新登場！ 「逆転裁判4」「逆転裁判5」「逆転裁判6」の本編14話に、ダウンロードコンテンツだった特別編2話を加えた全16話を収録！ さらに、逆転裁判ファン待望のコレクションをシリーズ最大級のボリュームで収録！ 日本語と英語のほか、フランス語、ドイツ語、中国語（繁体字/簡体字）、韓国語にも対応し、様々な言語で『逆転裁判456』を楽しむことができる！ より美しく、より臨場感が増した法廷バトルを体感しよう！"
   },
   {
     "id": 3446770,
@@ -15817,7 +16241,8 @@ const STEAM_GAMES = [
     "price": 3000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/305057a88704043d0ea3d7da8d8910633f2c511c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "胸に想いを両手に華を 桜降る代に決闘を！ デッキは僅か10枚。どのメガミから力を得るか、どんな戦術で戦うか、対戦相手の策を見極め、お互いのメガミを見てからデッキ構築する新感覚眼前構築型カードゲームだ。"
   },
   {
     "id": 1716740,
@@ -15825,7 +16250,8 @@ const STEAM_GAMES = [
     "price": 3025,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Starfield』は、『The Elder Scrolls V: Skyrim』や『Fallout 4』を手がけ、数々の賞に輝いたBethesda Game Studiosが、25年ぶりに発表する完全新規フランチャイズです。"
   },
   {
     "id": 1551360,
@@ -15833,7 +16259,8 @@ const STEAM_GAMES = [
     "price": 3036,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "メキシコの活気に満ちたオープン ワールドの風景を探索し、世界最高のマシンで無限で楽しいドライビング アクションをお楽しみください。"
   },
   {
     "id": 1817070,
@@ -15841,7 +16268,8 @@ const STEAM_GAMES = [
     "price": 3036,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ピーター・パーカーの私生活とヒーローとしての生活がぶつかり合う、アクション満載の完全オリジナルストーリー。 経験豊富なスパイダーマン、ピーター・パーカーとなって、オープンワールドで描かれるマーベル世界のニューヨークを縦横無尽に駆け巡り、犯罪や巨大な陰謀と戦おう。"
   },
   {
     "id": 3041230,
@@ -15849,7 +16277,8 @@ const STEAM_GAMES = [
     "price": 3060,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/6e112d27d66e13071f329e5ff68758dc18bd9a84/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "帆を上げろ！仲間と共に、海賊が荒れ狂うカリブ海を生き残れ！ 君だけの海賊船を造り上げ、ソウルライトな死闘でボスを制し、あらゆる財宝を略奪せよ！ ロマン溢れる広大な海と島々を冒険する、オープンワールドサバイバルクラフト！"
   },
   {
     "id": 2515020,
@@ -15857,7 +16286,8 @@ const STEAM_GAMES = [
     "price": 3080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515020/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "強大な召喚獣の力を操る「ドミナント」によって引き起こされた戦乱の時代を描く、重厚で壮大なファンタジーの世界。主人公クライヴ・ロズフィールドの生涯を辿りながら、過酷な運命の中で見つける正義、そして世界の真実に迫る。"
   },
   {
     "id": 4251460,
@@ -15865,7 +16295,8 @@ const STEAM_GAMES = [
     "price": 3080,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4251460/1c11c8b56f0aa851c372e6f8e818dc21e15eb586/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "ゴジラたちが激突する究極のアリーナ格闘ゲームが、フルリマスターで復活！好きな怪獣を選び、実在の都市を再現した街並みなどのステージで強烈な攻撃を繰り出そう。ローカル協力プレイや新登場のオンラインマルチプレイで、友達やライバルと激突！"
   },
   {
     "id": 294100,
@@ -15873,7 +16304,8 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/a805ac5e3ceb54a2d7d3e1c1049907f1ef8bbb89/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "知性のあるAIストーリーテラーによって織りなされるSFコロニーシミュレーションゲームです。人の性格、自然環境、銃撃戦、近接戦、気候、バイオーム、外交、対人関係、芸術、医学、貿易などをシミュレートし、ストーリーを生成します。"
   },
   {
     "id": 427410,
@@ -15881,7 +16313,8 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/e9b8a70867b8a59bc7b7444176cdaa7e436df14b/capsule_231x87_alt_assets_7.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "協力サバイバルクラフト（1～6人用）、超常的な脅威に侵略された研究施設が舞台。地球で最も偉大な科学者たちとして団結し、独創的な道具や武器を作り、自分たちにできる唯一の方法で生き残らなければなりません：科学の力でぶちかます！"
   },
   {
     "id": 2124120,
@@ -15889,7 +16322,8 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/829adaaf608e5961c60a8e6dbb21368db35bffba/capsule_231x87_alt_assets_10_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "SULFURは、敵の裏をかき、財宝を見つけ、武器を強化し、さまざまな能力を活かして戦う、モダンな古き良きアクションアドベンチャーゲームだ。どこまでも深く探索し、答えを見つけて物語を結末に導こう。"
   },
   {
     "id": 2536520,
@@ -15897,7 +16331,8 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536520/9787caa79ad6ce3c9d882553fc0656f6af0f55c4/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "近代のアクションRPGジャンルを定義づけたダークファンタジーの名作を再発見できる完全リマスター版が登場。新クラス、新たなコンテンツ、快適性のアップグレード、刷新されたエンドゲームコンテンツを楽しめる。最大8名のプレイヤーで強力なスキルやアイテムのシナジーを繋げ、一大勢力として台頭し地獄の軍団を切り裂くことができる。"
   },
   {
     "id": 1285190,
@@ -15905,7 +16340,8 @@ const STEAM_GAMES = [
     "price": 3121,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/7f4b1a9cbe01d19fdcbf10ef5dce492098ef0ba8/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ボーダーランズ 4』は数十億種類の武器を駆使し、ど迫力な協力アクションで凶悪な敵を倒しまくる、ヒャッハー満載の大人気シューティングRPGゲーム最新作。新たに登場した4人のバッドアスなヴォルト・ハンターの1人となり、秘められた危険な惑星で自由を勝ち取ろう！"
   },
   {
     "id": 2887580,
@@ -15913,7 +16349,8 @@ const STEAM_GAMES = [
     "price": 3149,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887580/ae1a30ff23244fdf561d375d8cebd19e85f1ceb7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "崩壊した多元宇宙を舞台にした、この新しいリアルミリタリーシューターで、戦利品を求めて危険なレイドに参加したり、激しいPvPバトルに参加したりしよう。時間と空間を曲げる物質「アクティブマター」の支配権をめぐり、量子不安定ゾーンで戦え。"
   },
   {
     "id": 526870,
@@ -15921,7 +16358,8 @@ const STEAM_GAMES = [
     "price": 3150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/fe7cbb345c177f83f829a61f0e0ab951b42c7ab1/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Satisfactory』は、探検と戦闘の要素を併せ持つ、オープンワールドの一人称視点工場建設ゲームです。1人または友達と一緒に、未知の惑星を探索し、複数階層の工場を建設し、ベルトコンベアが織りなす理想の生産拠点を作りましょう！"
   },
   {
     "id": 3418570,
@@ -15929,7 +16367,8 @@ const STEAM_GAMES = [
     "price": 3150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418570/4a5d82a78d15f746fc25b0dc3e1632c7b72c6d55/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "どんな時も――夏の青さを、覚えていた。ビジュアルノベルスタジオ「Key」が贈る真夏の物語「Summer Pockets」に、新ヒロインや新ルートなどを追加しパワーアップした「Summer Pockets REFLECTION BLUE」がSteamに登場！"
   },
   {
     "id": 3788110,
@@ -15937,7 +16376,8 @@ const STEAM_GAMES = [
     "price": 3150,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/dd874a42b1e7f67f40077689fe1c0f5073eae16e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "やりたいことをスマホで入力。いちばんのアイデアに投票して、成否はダイスで決まる。最大8人で遊べるファンタジーパーティーゲーム！"
   },
   {
     "id": 2552430,
@@ -15945,7 +16385,8 @@ const STEAM_GAMES = [
     "price": 3168,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「キングダム ハーツ」シリーズの原点となる1作目から根幹となる6作品を収録した、『KINGDOM HEARTS -HD 1.5+2.5 ReMIX-』がSteamに登場！ 今、夢のような冒険へ。"
   },
   {
     "id": 3470960,
@@ -15953,7 +16394,8 @@ const STEAM_GAMES = [
     "price": 3168,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470960/7d0f876c074f85d9703e681657f24700474f0672/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "永遠と絆のRPG「テイルズ オブ エターニア」がリマスターとして復刻！迫りくる世界崩壊の危機ーーインフェリアとセレスティア、2つの世界の命運をかけた壮大な旅が、今始まる。"
   },
   {
     "id": 1912410,
@@ -15961,7 +16403,8 @@ const STEAM_GAMES = [
     "price": 3169,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/a189cb1a47d619baeb962ede3362330f81f24e5f/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "新たなる脅威がオーバーワールドを襲う..."
   },
   {
     "id": 1671210,
@@ -15969,7 +16412,8 @@ const STEAM_GAMES = [
     "price": 3184,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『UNDERTALE』のパラレルストーリー、『DELTARUNE』！ アクション満載のバトルは、戦うのも敵を逃がすのもキミ次第。初めて出会う顔、おなじみの面々… 愛すべきキャラクターたちと、ナゾの世界を旅しよう。Chapter 1～5まで配信中。つづきは無料アップデートとして追加！"
   },
   {
     "id": 1072420,
@@ -15977,7 +16421,8 @@ const STEAM_GAMES = [
     "price": 3190,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ドラゴンクエストビルダーズ２』が追加DLCとセットになってSteamに登場！ 「ブロック」で出来た世界で、「モノづくり」のチカラで物語を紡いでいくブロックメイクRPGです。"
   },
   {
     "id": 2447420,
@@ -15985,7 +16430,8 @@ const STEAM_GAMES = [
     "price": 3190,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2447420/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「A列車で行こう9 トレインコンストラクション」は、車両の形やペイントから細かいパーツまで一からデザインして、世界に一つだけのオリジナル車両を作る3D鉄道車両モデルカスタムソフトです。 誰しも、いつか頭の中に思い描いた自分だけの夢の車両があるはず。その車両を今、形にしてみませんか？"
   },
   {
     "id": 2661300,
@@ -15993,7 +16439,8 @@ const STEAM_GAMES = [
     "price": 3192,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661300/75319f2fdb61134e51d37337a1beb610f05225a3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Shrunk again, but the world is much larger. In this open-world, single-player or co-op survival adventure, craft weapons and armor, build your base, and traverse the playground on your buggy. But something else is out there—and it hasn’t forgotten you."
   },
   {
     "id": 2679460,
@@ -16001,7 +16448,8 @@ const STEAM_GAMES = [
     "price": 3192,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『メタファー：リファンタジオ』は、国王暗殺後に突如始まった選挙に巻き込まれ、新王の候補者となった少年の運命を描くファンタジーRPGです。世界を巡る日々の過ごし方は自由で、様々なクラスとパーティーを駆使した強敵たちとのバトルが待ち受ける。さあ“幻想でしかできない現実の旅”を始めよう。"
   },
   {
     "id": 1808500,
@@ -16009,7 +16457,8 @@ const STEAM_GAMES = [
     "price": 3195,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/542a243d39bd7ed791359be9e96c82f419b81475/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ARC Raiders』は、ARC と呼ばれる謎の機械によって荒廃した、危険に満ちた未来の地球を舞台とするマルチプレイヤー・エクストラクションアドベンチャーです。"
   },
   {
     "id": 1902690,
@@ -16017,7 +16466,8 @@ const STEAM_GAMES = [
     "price": 3217,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1902690/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「───きみの願いを、斬り捨てる。」これは江戸を駆ける、聖杯戦争。TYPE-MOON×コーエーテクモゲームスが贈る「Fate」完全新作アクションRPG"
   },
   {
     "id": 1371980,
@@ -16025,7 +16475,8 @@ const STEAM_GAMES = [
     "price": 3234,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/9d2efe7754b0843dddbf7c495fe55ccc69e99b6c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Ori and the Blind Forest』や『Ori and the Will of the Wisps』を開発し、数々の受賞歴を誇るMoon Studiosが贈る『No Rest for the Wicked』は、ハンドクラフトの世界を舞台にソウルライクな戦闘が繰り広げられる、ユニークかつ刺激的なアクションRPGだ。最大4人までの協力プレイに対応。"
   },
   {
     "id": 2399420,
@@ -16033,7 +16484,8 @@ const STEAM_GAMES = [
     "price": 3245,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/2da0772b63dcb1b58d3dea234fb578de1880f9c3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ル・マンは、感動、スピード、そして栄光に支えられ、進化し続ける物語です。 ル・マン アルティメット - FIA世界耐久選手権とル・マン24時間レースの公式ゲーム。"
   },
   {
     "id": 2288350,
@@ -16041,7 +16493,8 @@ const STEAM_GAMES = [
     "price": 3289,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288350/f4e90163f3475adbf18beff16803a157028cc4c9/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "圧倒的支持を得た葛葉ライドウの物語が、リマスター版として遂に復活！ 悪魔の力で謎を解き、爽快バトルで魔を祓え！"
   },
   {
     "id": 2288630,
@@ -16049,7 +16502,8 @@ const STEAM_GAMES = [
     "price": 3289,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288630/b0b2e58619fd257643618eea5458de9999a6c7ba/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『太鼓の達人』は曲のリズムに合わせて和太鼓を叩くバラエティリズムゲームです。 アニメやボーカロイドなど多数の楽曲と様々なゲームモードを収録。 ひとりでもオンラインでも太鼓の達人を楽しもう！"
   },
   {
     "id": 2052410,
@@ -16057,7 +16511,8 @@ const STEAM_GAMES = [
     "price": 3300,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2052410/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "彩（いろ）鮮やかに、声（おと）豊かに、TYPE-MOON正統派ビジュアルノベルが紡がれる。"
   },
   {
     "id": 553850,
@@ -16065,7 +16520,8 @@ const STEAM_GAMES = [
     "price": 3360,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/6dc42a8aad3bf3bdbf9c3d2d36998aa7330f956d/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "銀河最後の攻防戦。スピーディーで激しく、苛烈なサードパーソンシューター。「ヘルダイバー」の一員となり、危険が溢れる銀河を舞台に自由のために仲間と共に戦え。"
   },
   {
     "id": 1962700,
@@ -16073,7 +16529,8 @@ const STEAM_GAMES = [
     "price": 3370,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/437e39001ed8641f315890ceafa5f115a592a11b/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Unknown Worldsが開発を手掛ける『サブノーティカ２』は、未知の異星を舞台にした水中サバイバルアドベンチャーです。シングルプレイだけでなく、最大４人のマルチプレイで友達と一緒に遊ぶことも可能です。拠点のカスタマイズやツールの製作を通じて環境に適応し、生存を目指しましょう。未知の世界を探索し、深海に隠された謎を解き明かしてください。"
   },
   {
     "id": 926990,
@@ -16081,7 +16538,8 @@ const STEAM_GAMES = [
     "price": 3400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/926990/3530796098ce4c71cdcc656319211ddca0730987/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "野生のオオカミの人生を生きる"
   },
   {
     "id": 1113560,
@@ -16089,7 +16547,8 @@ const STEAM_GAMES = [
     "price": 3432,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113560/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『NieR Replicant ver.1.22474487139...』は、2010年4月に発売された『NieR Replicant』をベースとしたバージョンアップ作品です。2017年2月発売の『NieR:Automata』の世界が形成されることとなった始まりの物語が描かれます。"
   },
   {
     "id": 2668430,
@@ -16097,7 +16556,8 @@ const STEAM_GAMES = [
     "price": 3432,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668430/e53dff9bdec85db92271a774ffc0b848cc12f149/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "異国文化が溢れ平穏を取り戻したカルバード共和国で、特殊部隊が何者かに惨殺される猟奇的な事件が発生する。事件を引き起こした人物は一体誰なのか？ 裏解決屋（スプリガン）ヴァン・アークライドも意外な人物の来訪をきっかけに調査に乗り出すこととなる。"
   },
   {
     "id": 2730810,
@@ -16105,7 +16565,8 @@ const STEAM_GAMES = [
     "price": 3465,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730810/dc14446b0ea133dfe5cfb1de4aadfb1a64dfb5e8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『みんなのGOLF WORLD』は、過去シリーズ同様にゴルフの楽しさ、爽快感、奥深さを体験できることはそのままに、美麗なグラフィックで作り上げられた個性豊かなキャラクター達と世界各地をモチーフとしたコース、さらにみんなで盛り上がれる新モード等を加えたシリーズ最新作！"
   },
   {
     "id": 3575980,
@@ -16113,7 +16574,8 @@ const STEAM_GAMES = [
     "price": 3465,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3575980/8b4be198ee2ae89a1c436df0642d905be7c58fcd/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "東方Projectを題材にした、70人以上のキャラが登場する本格シミュレーションRPG。マップ上でユニットを操作し、多彩なスキルとド派手なスペルカードで戦略バトルを楽しもう。美麗な戦闘演出や重厚なストーリーも魅力。難易度選択もあり、初心者から上級者まで楽しめます。"
   },
   {
     "id": 1004640,
@@ -16121,7 +16583,8 @@ const STEAM_GAMES = [
     "price": 3480,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/12bdfff11d35dbd64055124bcdbf690f49d6ce46/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "1997年に誕生したタクティカルRPGの金字塔『ファイナルファンタジータクティクス』。 戦術性の高いバトルと重厚なストーリーを備えた本作が、新たな時代のプレイヤーたちに向けて、鮮やかに蘇る。"
   },
   {
     "id": 2828020,
@@ -16129,7 +16592,8 @@ const STEAM_GAMES = [
     "price": 3500,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/89db936966e2454dffea7b819a2f68c34e86d0ac/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "創造性、実用性、そして無限の自由度を誇る街づくりゲーム。都市デザインの傑作、持続可能な小さな町、あるいは未来的な大都市を創り出しましょう。プロシージャル生成される建物、グリッドにとらわれない区画設定、そして強力なエディターツールで、すべてがカスタマイズ可能。この街は、あなたの思いのままに。"
   },
   {
     "id": 2958130,
@@ -16137,7 +16601,8 @@ const STEAM_GAMES = [
     "price": 3500,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/8c7a92aa0413f0d103f60cb5af19efca58a26895/capsule_231x87_alt_assets_1.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "かつてない、自分だけの「ジュラシック・ワールド」を作ろう。シリーズ初登場となる幼体を管理し、世代を超えて大迫力の恐竜たちを育て上げよう。原始世界を再現した広大なパークを世界各地に建設・運営し、強力な新オプションを駆使して無限の想像力を解き放て!"
   },
   {
     "id": 2479810,
@@ -16145,7 +16610,8 @@ const STEAM_GAMES = [
     "price": 3510,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/eef4ad2b89e15c86478619af1cacdcfd71673e84/capsule_231x87_alt_assets_8_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "PvE中心の過酷なオープンワールド・タクティカルシューターで戦場に身を投じろ。舞台は派閥間の抗争によって引き裂かれ、隔離された東南アジアの島。エリートオペレーターとして出撃し、ソロまたは分隊で任務を完遂せよ。評判を高め、紛争を引き起こした「災害」の裏に隠された真実を暴き出せ。"
   },
   {
     "id": 1790600,
@@ -16153,7 +16619,8 @@ const STEAM_GAMES = [
     "price": 3564,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「ドラゴンボールZ Sparking!」シリーズ最新作が遂に登場！ シリーズ最大規模のキャラクターが登場し、かめはめ波や舞空術など、ドラゴンボールならではの技を駆使しながら闘う３D対戦アクション。 超戦士となって、天地を揺るがす限界突破のドラゴンボールバトルを体感せよ！"
   },
   {
     "id": 1979440,
@@ -16161,7 +16628,8 @@ const STEAM_GAMES = [
     "price": 3564,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979440/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "乾き切った砂漠の世界を救うワルでピュアな悪魔！ 「ドラゴンボール」原作者である鳥山明が手掛けた魅力溢れる世界を、 多彩なメカと広大なフィールドで描いたアクションRPG。"
   },
   {
     "id": 2456740,
@@ -16169,7 +16637,8 @@ const STEAM_GAMES = [
     "price": 3584,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/db7e09bed342057b3ae057d5a2fcfb94a37f0762/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「すべての人生が物語になる」あなたの望むとおりに「Zoi」の人生を動かしたり見守ることを通じて、あなただけの物語を紡いでみましょう。 自由かつ手軽なカスタマイズにより、キャラクターや建築など、夢に見た暮らしを創り上げ、細やかなシミュレーションの中で発生するさまざまな出来事により人生の喜びも悲しみも経験することができます。"
   },
   {
     "id": 2291060,
@@ -16177,7 +16646,8 @@ const STEAM_GAMES = [
     "price": 3592,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291060/7516c54b49237066e807d0f24b344c15da26670c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "絶望の未来を生きろ。西暦2024年。生き残った人々は懸命に復興を続けつつ、残存する脅威と戦っていた。そして３年の月日が流れた西暦2027年。希望なき新世界で、再び地球の運命に抗う時が来たのだ。"
   },
   {
     "id": 3008130,
@@ -16185,7 +16655,8 @@ const STEAM_GAMES = [
     "price": 3640,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/05b270c6a7ea4f3afc5adf92bfb35501e46e7b6a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "幾年にもわたって実験体とされてきたカイル・クレインとして、復讐を求めることとなる。オープンワールドとアクション・サバイバルホラーという唯一無二の組み合わせの中で、あなたを半人半獣にした男を追い詰めろ。"
   },
   {
     "id": 1340140,
@@ -16193,7 +16664,8 @@ const STEAM_GAMES = [
     "price": 3646,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340140/75ddfe886d2350986e5dfb16b075687e8f2548a5/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Welcome to the Special Administrative Region \"Aqua Eden\", an artificial island off the coast of Japan where casinos and more are legal."
   },
   {
     "id": 2138610,
@@ -16201,7 +16673,8 @@ const STEAM_GAMES = [
     "price": 3660,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138610/5f38a453f9b17b14c3e43f1c6323494963ab012f/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "戦後の好景気に沸く多民族国家《カルバード共和国》。民族問題や政治革命で揺れ動くその首都の片隅で、《裏解決屋（スプリガン）》を営むヴァンのもとに舞い込んだ “奇妙な依頼”。この事がやがて、共和国を震撼させる事態へ──。"
   },
   {
     "id": 2531310,
@@ -16209,7 +16682,8 @@ const STEAM_GAMES = [
     "price": 3671,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/29904ca69ae022479d64207cc40ce549d0a68acb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ゲーム・オブ・ザ・イヤーをはじめ300以上のゲームアワードを受賞した作品がPCに登場。進化したグラフィックでエリーとアビーの物語を楽しもう。ローグライクなサバイバル体験が可能なゲームモード「No Return」など、さまざまな新規機能も追加。"
   },
   {
     "id": 2054970,
@@ -16217,7 +16691,8 @@ const STEAM_GAMES = [
     "price": 3742,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "プレイヤーの想像に応える多彩なアクションと、1人プレイなのに“他の誰かと冒険する楽しさ”が味わえるゲーム体験。最新のグラフィックと物理演算、AIによって緻密に織り上げられた王道ファンタジーの世界には驚きと実在感が満ち溢れている。旅の仲間=ポーンと共に無二の冒険へ、さあ踏み出そう。"
   },
   {
     "id": 2246340,
@@ -16225,7 +16700,8 @@ const STEAM_GAMES = [
     "price": 3742,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "荒々しく獰猛な自然が、襲い来る。 刻一刻とダイナミックにその姿を変貌させるフィールド。二面性をもつ世界に生きる、モンスターと人々の物語。 進化したハンティングアクションと、途切れることのない没入感を追求した究極の狩猟体験が、あなたを待っている。"
   },
   {
     "id": 2362060,
@@ -16233,7 +16709,8 @@ const STEAM_GAMES = [
     "price": 3742,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/b2e8bd3f1274195006462c40613710470fd6bc7c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」"
   },
   {
     "id": 3727090,
@@ -16241,7 +16718,8 @@ const STEAM_GAMES = [
     "price": 3780,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3727090/e6f32d929aa54d405575c408eab6dc8e452bb740/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Horses of Hoofprint Bay』は、手描きで温かみのある2Dグラフィックの牧場経営シミュレーションです。馬のお世話をして筋力と自信をつけ、賞金のかかった競技に出場！かわいい仔馬を産ませ、美しい自然を駆け巡り、スタッフを雇って、夢の牧場を作りましょう！"
   },
   {
     "id": 4356430,
@@ -16249,7 +16727,8 @@ const STEAM_GAMES = [
     "price": 3784,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『NBA 2K27』で終わりなき興奮を駆け抜けろ。マイキャリア、マイチーム、マイNBAで24時間いつでも頂点を目指し、あなたが夢見たバスケットボールを現実のものに！"
   },
   {
     "id": 1888930,
@@ -16257,7 +16736,8 @@ const STEAM_GAMES = [
     "price": 3795,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "数々の賞を受賞し、高評価のドラマの原作となった『The Last of Us』の心揺さぶるストーリーを体験しよう。感染者と生存者がせめぎ合う荒廃したアメリカをジョエルとエリーと横断しよう。"
   },
   {
     "id": 2215430,
@@ -16265,7 +16745,8 @@ const STEAM_GAMES = [
     "price": 3795,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "嵐が、来る。『Ghost of Tsushima DIRECTOR’S CUT』のPC用完全版でオープンワールド時代劇アクションアドベンチャーへ足を踏み入れ、自身の道を切り開こう。本作はSucker Punch Productions、Nixxes Software、PlayStation Studiosの共同制作でお届けします。"
   },
   {
     "id": 1401590,
@@ -16273,7 +16754,8 @@ const STEAM_GAMES = [
     "price": 3828,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/01e324902da58cc2959b7a7a72049cc034d09f27/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "ディズニーの魔法で溢れた世界を探索しながら興味深いストーリーを堪能し、ディズニーとピクサーのヒーローやヴィランズとともに素晴らしい村を作り上げる、新しいライフシミュレーションアドベンチャーゲームの登場です。『ディズニー ドリームライトバレー』へようこそ！"
   },
   {
     "id": 3365030,
@@ -16281,7 +16763,8 @@ const STEAM_GAMES = [
     "price": 3828,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365030/7a541735180e55c98bd1421d2ab95a7ce09dbf35/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「等身大の少年少女のほんのちょっとの成長」をテーマとした錬金術RPG『ライザのアトリエ ～常闇の女王と秘密の隠れ家～』に新たなストーリーや アガーテ、キロ、ロミィの3名がプレイアブルキャラクターに追加など新規要素を多数盛り込んだDX版が登場！"
   },
   {
     "id": 3920610,
@@ -16289,7 +16772,8 @@ const STEAM_GAMES = [
     "price": 3828,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/cafcf3efc543db4547e03fa470a61190ea0b473c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "今度こそ離さない―― 妖しく羽化する、美しき恐怖。"
   },
   {
     "id": 3652140,
@@ -16297,7 +16781,8 @@ const STEAM_GAMES = [
     "price": 3834,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652140/51344043ca5647226cceb12cbe6ecc95c3c129d6/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「からくり道中」「ゆき姫救出絵巻」「奇天烈将軍マッギネス」などシリーズ13作品を収録したコレクションが登場！ 巻き戻し機能、クイックセーブ・ロードはもちろん、ミュージックモード、当時の取扱説明書を閲覧できるモードも搭載された本作で、懐かしのゴエモンワールドをお楽しみください"
   },
   {
     "id": 5124250,
@@ -16305,7 +16790,8 @@ const STEAM_GAMES = [
     "price": 3834,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/c44d21dfb57ed2e9d3781aca4b3e2e184b1f93d0/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。"
   },
   {
     "id": 5124290,
@@ -16313,7 +16799,8 @@ const STEAM_GAMES = [
     "price": 3834,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/787d0be268fcbc8c3da04ae299868b8462bec9e5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。"
   },
   {
     "id": 1340990,
@@ -16321,7 +16808,8 @@ const STEAM_GAMES = [
     "price": 3839,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340990/989dd7c46504dcf51e15e86e29c385c94be3d757/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『仁王』や『NINJA GAIDEN』を開発した“Team NINJA”が贈る、日本の幕末を舞台にしたオープンワールドアクションRPG。戦乱で引き裂かれた19世紀の日本で壮大な旅を始めよう。"
   },
   {
     "id": 2701660,
@@ -16329,7 +16817,8 @@ const STEAM_GAMES = [
     "price": 3839,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701660/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "多くのゲームファンに愛される不朽の名作『ドラゴンクエストIII そして伝説へ…』が新たな映像表現で生まれ変わる。ドットと3Dが融合した美しいHD-2Dの世界で、壮大な冒険へ旅立とう！"
   },
   {
     "id": 2864560,
@@ -16337,7 +16826,8 @@ const STEAM_GAMES = [
     "price": 3839,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864560/3fe915a5095f483da2b079ac8f73d74610f7588c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ファンタジーの世界で冒険・生活の両方が楽しめるRPG 「ルーンファクトリー」シリーズの最新作。 畑仕事や釣り、里の復興といった日々の生活を送ったり、冒険を重ねることで、様々な人と出会うことができます。 あなただけの里を作り、生活・冒険を楽しもう！"
   },
   {
     "id": 3014320,
@@ -16345,7 +16835,8 @@ const STEAM_GAMES = [
     "price": 3839,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014320/67b817b83633861c6330061838917bcc07be9852/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "全世界500万本を突破したRPG「オクトパストラベラー」シリーズ最新作。オルステラ大陸を舞台に、神の指輪を巡る復讐と復興の物語が描かれる。 あなた自身が主人公となる「キャラクターメイク」や、故郷を復興する「タウンビルド」など、シリーズ初の新システムも。"
   },
   {
     "id": 4004820,
@@ -16353,7 +16844,8 @@ const STEAM_GAMES = [
     "price": 3850,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4004820/5d8ef8f078a5ad3da353966e177a09ecb2730e9f/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Freestyle Football 2は、スピーディーな5対5の試合を楽しめるオンラインマルチプレイヤーサッカーゲームです。 各ポジションには固有の役割があり, 多様な戦略とスキルを駆使してチームを勝利へと導きます。 スタイリッシュなプレイと個性豊かなキャラクターたちが、ピッチを華やかなステージへと変えます。"
   },
   {
     "id": 1203620,
@@ -16361,7 +16853,8 @@ const STEAM_GAMES = [
     "price": 3872,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Enshrouded~霧の王国~』は、プレイヤーの自由と創造性が最も重要となる、ソロおよび協力プレイ対応のサバイバルアクションRPG。エンバーベール王国を飲み込み、腐敗をもたらす霧「シュラウド」に立ち向かおう。秘密に満ちた緻密に作り込まれた世界を探索し、自分だけのヒーローを育て上げ、テラフォーミングで地形を改造可能な土地で、どこでも、何でも作り上げることができる。"
   },
   {
     "id": 3123410,
@@ -16369,7 +16862,8 @@ const STEAM_GAMES = [
     "price": 3872,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123410/e5bf7f05f103cb1296d9a989fdf0f7450ab9d863/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "錬金術RPG『ユミアのアトリエ』は「記憶」と向き合い、迷いながらも信じる道を進むユミアたちの物語。広大なフィールドを駆け巡り、素材を集めて調合。作成したアイテムで戦闘や探索を有利に進めよう。フィールド上で拠点を作る「ハウジング」などの機能も充実。"
   },
   {
     "id": 1297900,
@@ -16377,7 +16871,8 @@ const STEAM_GAMES = [
     "price": 3894,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/65bac0ffa9e365a6591c984c1dd6273ccf502665/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あの伝説が戻ってきた：このクラシックなRPGのリメイク版で、鉱山の谷へ再び足を踏み入れよう。あなたの行動によって変化する丁寧に作りこまれたオープン・ワールドを楽しもう。"
   },
   {
     "id": 3159330,
@@ -16385,7 +16880,8 @@ const STEAM_GAMES = [
     "price": 3916,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/0b4a1b3873b2ff84c9bfe808f84d0266a3d8893a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "戦国時代の日本を舞台にした、壮大なアクションアドベンチャーがここに誕生！優れた忍のアサシンの奈緒江、そして一騎当千の兵の弥助となり、戦国の美しいオープンワールドを駆け巡れ。"
   },
   {
     "id": 4080220,
@@ -16393,7 +16889,8 @@ const STEAM_GAMES = [
     "price": 3920,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。"
   },
   {
     "id": 2246670,
@@ -16401,7 +16898,8 @@ const STEAM_GAMES = [
     "price": 3950,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246670/996309e035e1577e93327d6ba2fa545e20a91b2b/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「テイルズ オブ エクシリア」がリマスターとして復刻。医学生の少年「ジュード」と、精霊の主マクスウェルを名乗る謎の女性「ミラ」。2人の主人公の想いが重なる時、揺るぎなき信念が未来を切り開く——"
   },
   {
     "id": 2331020,
@@ -16409,7 +16907,8 @@ const STEAM_GAMES = [
     "price": 3950,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331020/7c543d35721d5f706fe1c26e2dd2b8b0e5948223/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「テイルズ オブ ベルセリア」がさらに遊びやすくなって再登場！すべてを奪った救世主への復讐――救世主の登場により秩序ある世界を取り戻しつつある王国を、一人の女性が駆け抜ける。"
   },
   {
     "id": 2634950,
@@ -16417,7 +16916,8 @@ const STEAM_GAMES = [
     "price": 3960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634950/26e314a7da5d9af3afbba68efc0ae3e04cce3e36/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "時代が変わっても色あせることのない、“最速”の称号。封鎖された未来の東京・夜の高速道路をカスタマイズした愛車で駆け抜けろ。ドライバーの精神力を削り合う「SPバトル」で、ライバルたちを打ち破れ。“勝つためのルールしか守らない”、唯一無二のレースゲーム。"
   },
   {
     "id": 3058630,
@@ -16425,7 +16925,8 @@ const STEAM_GAMES = [
     "price": 3960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/d0101397e0b5139be9b2a43be5ce28981ee674c1/capsule_231x87_alt_assets_8.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "世界で人気を誇るマルチプラットフォーム向けレーシング・シミュレーションのリアルさと機能をさらに進化させた『Assetto Corsa EVO』。モータースポーツの歴史を網羅する様々なクラスのマシンやサーキットが登場。"
   },
   {
     "id": 4818880,
@@ -16433,7 +16934,8 @@ const STEAM_GAMES = [
     "price": 3960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/bccad1c1a40d521ec1afc520c0cfe311d1dc1cd8/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on."
   },
   {
     "id": 3681010,
@@ -16441,7 +16943,8 @@ const STEAM_GAMES = [
     "price": 3968,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/19b0758706fefb5c06a6183365fd62dafe2bf914/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ダーク戦国アクションRPG「仁王」シリーズの三作目。自由度がありながらも緊張感も持ち合わせたオープンフィールドを舞台に、「サムライ」「ニンジャ」2つのバトルスタイルを駆使して手強い妖怪達に挑もう。"
   },
   {
     "id": 1867240,
@@ -16449,7 +16952,8 @@ const STEAM_GAMES = [
     "price": 3984,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/11d3bb7607c5568c61108fe70e7c670b4940269e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『WARDOGS』は、タクティカルな銃撃戦と連合部隊による戦闘に、建築と破壊のメカニクスが融合した、最大100人が参加可能なミリタリーサンドボックス型の大規模戦闘FPSだ。"
   },
   {
     "id": 3971950,
@@ -16457,7 +16961,8 @@ const STEAM_GAMES = [
     "price": 3984,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3971950/66a587ac94f822cbe272f6cbf3b0ec9d1a344947/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "繋がれ───真実に絆された世界で。 In Falsusは、緻密なカードシステムと多層的なシナリオが融合した、独自の魅力を秘めたリズムゲーム。近未来でメインキャラクター5人の視点を通して描かれる、密接に絡み合った物語と、それを色濃く映した個性豊かな楽曲群で、鮮烈な世界観を体験しよう。"
   },
   {
     "id": 2458530,
@@ -16465,7 +16970,8 @@ const STEAM_GAMES = [
     "price": 3987,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2458530/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "《魔女的夜宴》是日本超人气美少女游戏品牌YUZUSOFT（柚子社）的经典名作。女主角绫地宁宁由当红声优桐谷华配音，是该社历代作品中最具代表性的女主角之一。国际中文版拥有超越原版的1920X1080的高清画质。本作也曾在美少女游戏大赏和萌系游戏大赏中斩获众多奖项。"
   },
   {
     "id": 427520,
@@ -16473,7 +16979,8 @@ const STEAM_GAMES = [
     "price": 4000,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Factorioは無限に広がる2D世界に自動化された工場を建設し、次第に複雑になる様々なアイテムを製造するゲームです――想像力を駆使して工場をデザインしましょう。単純な要素を組みあわせ、精巧なラインを作りましょう。そしてあなたを敵視する生物から工場を守りましょう。"
   },
   {
     "id": 2129530,
@@ -16481,7 +16988,8 @@ const STEAM_GAMES = [
     "price": 4004,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/0e28f1b3446dd979013ca3df83a3ced5d7ca611b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Little Nightmares™ I & IIのクリエイターからお届けするダークで恐ろしい冒険。このホラー・アドベンチャーゲームは、ある兄弟が行方不明の友達を助け、故郷の島から逃げ出す物語を描いています。"
   },
   {
     "id": 2622380,
@@ -16489,7 +16997,8 @@ const STEAM_GAMES = [
     "price": 4004,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/8ebc4260af27bc55ba8b88982fd7eb7f970d43c9/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "本作は、『ELDEN RING』の敵や武器などの要素の一部を引き継ぎながら 全く異なるゲームデザインで再構築したアクションゲームです。 他プレイヤーと共闘し、圧倒的なシチュエーションに挑みます。"
   },
   {
     "id": 2344520,
@@ -16497,7 +17006,8 @@ const STEAM_GAMES = [
     "price": 4020,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "究極のアクションRPGアドベンチャー「ディアブロ® IV」でサンクチュアリのための戦いに参加しましょう。高い評価を獲得したストーリーキャンペーンと新シーズンのコンテンツを体験しましょう。"
   },
   {
     "id": 2001120,
@@ -16505,7 +17015,8 @@ const STEAM_GAMES = [
     "price": 4140,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "協力プレイアドベンチャーの限界をさらに押し広げる「スプリット・フィクション」が登場します。本作に広がるさまざまな世界を深く体験し、他では味わえない刺激的な瞬間を堪能しましょう。"
   },
   {
     "id": 3059520,
@@ -16513,7 +17024,8 @@ const STEAM_GAMES = [
     "price": 4140,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/343899f5928081baf1189ace48f13853e65738bb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "レーシングにおける究極の進化と共に、EA SPORTS™『F1® 25』2026シーズンエディションでグリッドを書き換えましょう。『F1® 25』と2026シーズンパックを1つのバンドルで手に入れて、最も完成されたFormula One®体験を楽しみましょう。"
   },
   {
     "id": 2623190,
@@ -16521,7 +17033,8 @@ const STEAM_GAMES = [
     "price": 4158,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/4efc3257aabd776d4624da40146fb021d1ef5b38/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "『The Elder Scrolls IV: Oblivion™ Remastered』の驚くべき新ビジュアルとより洗練されたゲームプレイとともに、かつてないシロディールを探索しましょう。"
   },
   {
     "id": 814380,
@@ -16529,7 +17042,8 @@ const STEAM_GAMES = [
     "price": 4180,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。"
   },
   {
     "id": 1627720,
@@ -16537,7 +17051,8 @@ const STEAM_GAMES = [
     "price": 4180,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Lies of P』は、ピノキオの物語を反転させ、ベル・エポック時代のダークかつエレガントな背景の中で、スリリングなソウルライクに仕上げた作品です。"
   },
   {
     "id": 1913370,
@@ -16545,7 +17060,8 @@ const STEAM_GAMES = [
     "price": 4200,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/61fc48fbfa2054f77b7684e0d5dc790c2f3bd66b/capsule_231x87_alt_assets_2.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "In OPERATOR, you will play as an elite Tier 1 operator undergoing dangerous clandestine operations all over the globe. With a strategic, measured, and unforgiving style of gameplay. You are the tactical advantage, Good luck."
   },
   {
     "id": 3365040,
@@ -16553,7 +17069,8 @@ const STEAM_GAMES = [
     "price": 4274,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365040/480419046817dd9d193124177e8558e08645e487/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "舞台は『ライザのアトリエ』から3年後。『ライザのアトリエ２ ～失われた伝承と秘密の妖精～』に、新たなストーリーやアンペル、リラの2名がプレイアブルキャラクターに追加など新規要素を多数盛り込んだDX版が登場！"
   },
   {
     "id": 831560,
@@ -16561,7 +17078,8 @@ const STEAM_GAMES = [
     "price": 4290,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "タクティカルアクションゲーム「無双OROCHI」シリーズの決定版『無双OROCHI３』に、さらなるやり込み要素を詰め込んだ、追加コンテンツ『無双OROCHI3 Ultimateアップグレードパック』をプラス。 究極の「無双OROCHI」が、ここに完成！"
   },
   {
     "id": 1888160,
@@ -16569,7 +17087,8 @@ const STEAM_GAMES = [
     "price": 4345,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ARMORED CORE VI FIRES OF RUBICON』は、パーツを自由にアセンブルしたオリジナルメカを操る「ARMORED CORE」シリーズ最新作です。 立体的なSF世界を縦横無尽に駆け、射撃や近接格闘のダイナミックな動きで敵を圧倒する本格メカアクションを楽しめます。"
   },
   {
     "id": 1668520,
@@ -16577,7 +17096,8 @@ const STEAM_GAMES = [
     "price": 4378,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668520/dce239cffde4fb16e7436143fb2b431c845135d4/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "前作『零の軌跡』に続き本作の舞台となるゼムリア大陸西部のクロスベル自治州。クロスベル警察の特務支援課に配属されたロイドたちの活躍により、自治州を揺るがす巨大な陰謀は阻止され、束の間の平和が訪れたかに思われたが…。さまざまな思惑が渦巻く中、ロイドたちの新たな戦いが始まる！"
   },
   {
     "id": 1295660,
@@ -16585,7 +17105,8 @@ const STEAM_GAMES = [
     "price": 4400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/56f256d5776521616d8842cd435f97b22de655cd/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "時代を超えて進化、あるいは存続する国家を導こう。『シドマイヤーズ シヴィライゼーション® VII』で新たな世界と物語を創ろう。あなたのターンで 歴史が生まれる。"
   },
   {
     "id": 3375780,
@@ -16593,7 +17114,8 @@ const STEAM_GAMES = [
     "price": 4400,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375780/c118a360f4185da6b5a62ac93d12b6bfd0235f24/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "2024年に生誕20周年を迎えたストーリーRPG「軌跡」シリーズ。その記念すべき第１作、『英雄伝説 空の軌跡FC（ファーストチャプター）』を完全フルリメイク！"
   },
   {
     "id": 1984270,
@@ -16601,7 +17123,8 @@ const STEAM_GAMES = [
     "price": 4455,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/165bf4f4ac19e57890629b2d12a5a37a21bdd1d6/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「デジモンストーリー」シリーズ最新作が遂に登場。今作は、世界崩壊の謎を追う中で、人間世界と異世界を跨ぐ冒険、多種多様なデジモンの収集と育成を楽しめるRPGです。"
   },
   {
     "id": 3734220,
@@ -16609,7 +17132,8 @@ const STEAM_GAMES = [
     "price": 4455,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "伝説的アーティスト、ヴィクトル・アントノフが描く終末西部劇の世界へと引きずり込む、ソウルライクFPS。そこは、砂塵と血、そして恐怖が支配する地。敵を観察し、弾を数え、火薬と祈りを武器に、己の戦い方を鍛え上げろ。ソロで挑むか、仲間と協力するかは自由。ガンマンよ、西部に行け。西部に行ってこの国と共に散れ。"
   },
   {
     "id": 3768760,
@@ -16617,7 +17141,8 @@ const STEAM_GAMES = [
     "price": 4455,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/3011880540e82c06fcca2226453210e713041d18/capsule_231x87_alt_assets_6.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ナンバーを勝ち取れ。007 ファーストライト は、IO Interactiveが贈る究極のスパイアクションアドベンチャー。MI6の訓練生として、若く聡明だが、時に向こう見ずすぎる男、ジェームズ・ボンドを操り、世界最高のスパイ誕生のストーリーを目撃せよ。"
   },
   {
     "id": 3322630,
@@ -16625,7 +17150,8 @@ const STEAM_GAMES = [
     "price": 4466,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3322630/2407e385d5d20307c818a3b97d37351f603a0b38/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ボードゲームとカードゲームが融合した伝説のゲーム「カルドセプト」。 斬新にして唯一無二のゲームシステムは、発売当初から多くのファンを熱狂させてきた。 プレイヤーはカードを自在に操る「セプター」となり、運と戦略を尽くしライバルたちと真剣勝負を繰り広げる。 10年の時を経て、新たな物語が動き出す。"
   },
   {
     "id": 4144680,
@@ -16633,7 +17159,8 @@ const STEAM_GAMES = [
     "price": 4466,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144680/9dab69ed3f72712975e8e5b00884ec476abd7af0/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "戦略性に満ちたゲームシステム、ド派手な必殺技やダイナミックな演出、個性溢れるキャラクターたちが魅力の激闘エンターテインメント、3D対戦格闘アクションゲーム『DEAD OR ALIVE 6』が再始動！"
   },
   {
     "id": 2584270,
@@ -16641,7 +17168,8 @@ const STEAM_GAMES = [
     "price": 4536,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/be45d87c9974a36f690480bceb01f03987a0c23a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "誰かの体を自らの武器に。Mortal Shell IIは、続編ながら前作をプレイしていなくても楽しめるアクションRPGで、アドレナリン全開の手強い戦闘が特徴だ。非凡な戦士の力を借りて偽りの神々を追放し、荒れ果てた世界を救済しよう。"
   },
   {
     "id": 2322010,
@@ -16649,7 +17177,8 @@ const STEAM_GAMES = [
     "price": 4554,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "クレイトスとアトレウスが、ラグナロクの危機迫る神話の世界で真実を求める旅路が、いまPCに登場。"
   },
   {
     "id": 2993780,
@@ -16657,7 +17186,8 @@ const STEAM_GAMES = [
     "price": 4606,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/6e7cbdf133101c5f146dccddcbae476fa8a28957/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ライフと呼ばれる14種類の職業を自由に切り替えて、ファンタジー世界で自由きままな生活を送るスローライフRPG。 魚を釣ったり、料理を作ったり、島を発展させたり、時には広大なフィールドで仲間と共にモンスターと戦うことも。 どんなライフを過ごすかはあなた次第！"
   },
   {
     "id": 2508780,
@@ -16665,7 +17195,8 @@ const STEAM_GAMES = [
     "price": 4620,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/6dbfd9c8bd0dd86889b9310a96198b993d592fd7/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「牧場物語」シリーズ最新作が登場！風が吹く山あいの町「そよかぜタウン」を舞台に、牧場で作物や動物のお世話をしバザールで収穫物を販売したり、町の住人たちとの交流を通じてもう一つの人生をおくることに。 そして目指すは世界一の大バザール！ さあ、あらたな牧場ライフをはじめましょう！"
   },
   {
     "id": 1776970,
@@ -16673,7 +17204,8 @@ const STEAM_GAMES = [
     "price": 4642,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1776970/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "『月に寄りそう乙女の作法』は有名な美少女ゲームブランド「Navel」が創設10周年を記念に制作した女装もの作品です。発売してから長い時間を立っても高い人気を保ち、続編や外伝作品『乙女理論とその周辺』などの派生作品も続々とリリースし、過去十年間業界に大きく影響を与えるシリーズ作品の一つです。"
   },
   {
     "id": 4128400,
@@ -16681,7 +17213,8 @@ const STEAM_GAMES = [
     "price": 4740,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128400/57ab688792b68f12926e23ff9c85aaf46cb0fbdd/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "世界中のプレイヤーと、リアルな野球を体感。 打球の軌道や選手たちが見せる必死なプレー、そして歓声に包まれる観客席。 圧倒的な表現で、本物の野球さながらのリアルさを実現。"
   },
   {
     "id": 1643320,
@@ -16689,7 +17222,8 @@ const STEAM_GAMES = [
     "price": 4770,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "チョルノービリのアノマリーゾーンへ足を踏み入れましょう。この広大なオープンワールドには、アノマリーやミュータント、敵対者たちが待ち受けています。危険で容赦のないこの地を探索し、物資を集めて生き延びましょう。アップデートごとに世界は進化し、現在はアップデート2.0で一新された世界が広がります。"
   },
   {
     "id": 3365050,
@@ -16697,7 +17231,8 @@ const STEAM_GAMES = [
     "price": 4785,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365050/67e14b209a45d6e09c59f4878b27e992fca8972c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "舞台は『ライザのアトリエ２』の物語から約1年後。成長したライザと仲間たちによる”最後の夏の冒険”が始まります。『ライザのアトリエ３ ～終わりの錬金術士と秘密の鍵～』に、新たなストーリーやクリフォード、セリ、キロの3名のがプレイアブルキャラクターに追加など新規要素を多数盛り込んだDX版が登場！"
   },
   {
     "id": 2075800,
@@ -16705,7 +17240,8 @@ const STEAM_GAMES = [
     "price": 4830,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075800/56484e8832119b4b37b3fa3a6a5ec23209cd835c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "シングルプレイヤーのターン制戦略ゲーム「STAR WARS ゼロ・カンパニー™」で、クローン大戦の衰退期を舞台にしたリアルかつ本格的なストーリーを通じて精鋭部隊を指揮しよう。"
   },
   {
     "id": 4078430,
@@ -16713,7 +17249,8 @@ const STEAM_GAMES = [
     "price": 4830,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/18d6e0c2538931ba38490c9276c9f5027f97ea83/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「スター・ウォーズ：ギャラクティック・レーサー™」で、無法はびこる銀河系外縁部で生まれた過激な新世代レースを体験しよう。帝国が滅び、銀河の再興が進む中で誕生した無認可の違法サーキット、ギャラクティック・リーグ。そこではシンジケートが混沌に資金を投じ、勝者と敗者が生み出されている。"
   },
   {
     "id": 3316940,
@@ -16721,7 +17258,8 @@ const STEAM_GAMES = [
     "price": 4875,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316940/1fe1a891081e3165c0d91045840bb7b5a7518c47/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "前ストーリーRPG「軌跡」シリーズ「黎の軌跡」で活躍した裏解決屋ヴァンをはじめ、星杯騎士ケビン（空の軌跡）、剣聖リィン（閃の軌跡）、ルーファス（創の軌跡）など、歴代シリーズのキャラを中心に新たな物語が展開！"
   },
   {
     "id": 3259600,
@@ -16729,7 +17267,8 @@ const STEAM_GAMES = [
     "price": 4890,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259600/752b72adba7a1fc4f9646d57560366725d18309a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "錬金術をテーマとしたRPG。2人の主人公がかつて災害に見舞われた故郷の復興と真実を求める姿を描く。戦略性あふれるタイムラインコマンドバトルや、簡単ながら奥深い調合などの王道の「アトリエ」のシステムに加え、ショップ経営やランダムダンジョンなどの要素も楽しめる！"
   },
   {
     "id": 949230,
@@ -16737,7 +17276,8 @@ const STEAM_GAMES = [
     "price": 4893,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/2b264fcfffbdc89083c626e70d8e5f0b352672a9/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ゼロから都市を建設し、大都市へと発展させましょう。緻密なシミュレーションと移り変わる経済で、創造性と問題解決能力を試しましょう。「Cities: Skylines II」のマップがお待ちしています。想像できれば、創造することができます。"
   },
   {
     "id": 1909950,
@@ -16745,7 +17285,8 @@ const STEAM_GAMES = [
     "price": 4895,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/17cb8fb2a1cf2b46791eaf3c32332c0ada2b2b5a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "右は災厄、 左は破滅― ​ 宿命を越えろ、鋼の守護者​ スーパーロボット大戦は、様々なアニメーションに登場したロボット達が作品の垣根を越えて一堂に会し、共通の敵と戦うシミュレーションRPGです。"
   },
   {
     "id": 2852190,
@@ -16753,7 +17294,8 @@ const STEAM_GAMES = [
     "price": 4944,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/1b0e684b1abc98caaa7dd2f7ba5008aa21c6698c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "モンスターハンターシリーズ RPG第3弾！ 生まれし双竜、そして運命は交差する。 「モンスターハンターストーリーズ」は、モンスターと絆を結び、育て、共存する「ライダー」となり「モンスターハンター」の世界を冒険できるRPGです。"
   },
   {
     "id": 3219030,
@@ -16761,7 +17303,8 @@ const STEAM_GAMES = [
     "price": 4960,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/ae52f1c72eca36a8a72eaef5fdd9b9f49625125c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『プラネット ズー 2』で、より自然な世界を築きましょう。世界各地に個性豊かな動物園を作り上げ、完全水生種や飛行する動物たちをはじめとする驚きに満ちた動物たちで満たしてください。その後動物園の枠を超えて、広大な野生動物保護区へ動物たちを送り出しましょう。"
   },
   {
     "id": 2893570,
@@ -16769,6 +17312,7 @@ const STEAM_GAMES = [
     "price": 4990,
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2893570/de8079bc206307f746664ac00169b7fc616182b2/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "継がれゆく、ロトの意志。"
   }
 ];
