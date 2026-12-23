@@ -1,14 +1,5 @@
 const STEAM_GAMES = [
   {
-    "id": 630060,
-    "title": "寇莎梅特：困世迷情 Consummate:Missing World",
-    "price": 60,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/630060/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "This is a cure Department of small fresh plot to the chamber of Secrets escape game, rich in 18 kinds of endings, a lot of funny content and hidden secrets."
-  },
-  {
     "id": 1232180,
     "title": "Sakuya Izayoi Gives You Advice And Dabs",
     "price": 60,
@@ -205,15 +196,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": false,
     "desc": "Pinkman is a fast-paced, action platformer about a lost man with pink skin and an incredible skill to fart."
-  },
-  {
-    "id": 3107930,
-    "title": "MEMOLOGY 2: OLD TIMES",
-    "price": 72,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107930/d0c63269123bb25da1c0d861a8355652180f9ec1/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Ready to take the ultimate internet culture exam? Face 100 questions about legendary memes, forgotten internet icons, and questionable cultural knowledge. Play solo or compete with friends and find out who spent their best years online."
   },
   {
     "id": 787070,
@@ -414,15 +396,6 @@ const STEAM_GAMES = [
     "desc": "Feed All Monstersは、かわいくて心温まるラインパズルゲームです。小さなモンスターたちにおいしい食べ物を届けるために、配達員をサポートしましょう。 すべてのモンスターに食べ物を与えるために、配達員それぞれに最適な道を見つけてください。"
   },
   {
-    "id": 1906040,
-    "title": "ボードゲームパーティー",
-    "price": 87,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1906040/5b890c8123be53399bd8f23f4ec5c7ac0fb3b7f4/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "チェス、ビリヤード、方眼紙に線を引いて陣地を取り合うドット&ボックスなど、17種類の3Dボードゲームを収録。パソコン1台でふたりで遊べます。ヨット、ブラックジャック、蛇とはしご、ドミノは最大4人まで。コンピューター対戦やオンライン対戦にも対応。"
-  },
-  {
     "id": 1392820,
     "title": "Milk inside a bag of milk inside a bag of milk",
     "price": 88,
@@ -432,15 +405,6 @@ const STEAM_GAMES = [
     "desc": "A short story about what sort of challenges everyday little things can be. Help the girl buy milk, be the first not to disappoint her."
   },
   {
-    "id": 2581050,
-    "title": "神椿市協奏中。",
-    "price": 88,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2581050/69034d65ee4b3f701e095d4bd262edb03f43632b/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『神椿市協奏中。』は崩壊した世界で目覚めたAIの少女たちが、「魔法」と呼ばれる特別な歌のちからで「世界の再生」を目指す、君と心を奏でるリズムゲームです。世界崩壊の真実。彼女たちの存在理由。そのすべては――協奏の果てに。"
-  },
-  {
     "id": 2746760,
     "title": "100 Hidden Kooky - Sand & Sun",
     "price": 88,
@@ -448,15 +412,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "ビーチで異常な行動をとる 100 人の隠れた愚かなキャラクターと追加の 100 個の日焼け止めボトルを見つけてゲームを完了します。 また、ミニチャレンジをプレイして、クエストの助けを求めてください。"
-  },
-  {
-    "id": 1546790,
-    "title": "Peace, Death! 2",
-    "price": 89,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546790/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Peace, Death! 2 is a midcore turn-based logic game where you send clients to Hell, Heaven, or Purgatory and help members of the Reapers Union as they work towards their great cause!"
   },
   {
     "id": 327400,
@@ -486,15 +441,6 @@ const STEAM_GAMES = [
     "desc": "「明朝の猫たちへようこそ」、明代の蘇州市で可愛い猫を探す旅に出かけましょう！600匹の手描きの猫と歴史的な背景やキャラクターとの交流を楽しみながら、古代の芸術の美しさに没入してください。"
   },
   {
-    "id": 2868110,
-    "title": "Street of the Cats",
-    "price": 90,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868110/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "猫好きのためのリラックスできる隠し物ゲームで猫を探して見つけよう。すべての猫を見つけられるかな？"
-  },
-  {
     "id": 2887320,
     "title": "Cats of the Qing Dynasty",
     "price": 90,
@@ -513,22 +459,22 @@ const STEAM_GAMES = [
     "desc": "200年以上前の清朝の宮殿で、かわいい猫たちを探しましょう！"
   },
   {
+    "id": 3700760,
+    "title": "すみっこのエッゴ",
+    "price": 90,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3700760/68eee15f3c6a590a293cbbfedcd1057f812e6d97/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "デスクトップで、友だちと一緒にエッゴを育てよう！卵から始まり、特別なパートナーへと成長する。別の星の宝物を集めながら、仕事や勉強をそっと見守る存在だ。見た目は自由に着せ替え可能。友だちのエッゴと恋をして、新しい卵が生まれることも。エッゴと一緒に、毎日を楽しもう。"
+  },
+  {
     "id": 395170,
     "title": "ドットホラーストーリー (DISTRAINT: Deluxe Edition)",
     "price": 92,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/395170/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
-    "desc": "ドットホラーストーリーはパソコン用2D心理ホラーアドベンチャーゲーム。有名企業と手を組むためにプライスは年老いた女性の財産を奪う。まさにその瞬間、彼は自分の人間性の代償を知る。"
-  },
-  {
-    "id": 1781840,
-    "title": "里帰り | Satogaeri",
-    "price": 93,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781840/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true,
-    "desc": "「里帰り | Satogaeri」は、2000年代晩夏の日本の田舎を舞台に巻き起こる恐怖を題材とした、Jホラーのウォーキングシミュレーターゲームです。"
+    "desc": "ドットホラーストーリーはパソコン用2D心理ホラーアドベンチャーゲーム。有名企業と手を組むためにプライスは年老いた女性の財産を奪う。まさにその瞬間、彼は自分の人間性の代償を知る。"
   },
   {
     "id": 1377360,
@@ -540,15 +486,6 @@ const STEAM_GAMES = [
     "desc": "——目が覚めたら三百年後！？ある雷雨の夜、若き料理人レーランは、敵の襲撃から逃れるため、森の中を駆けていた。偶然飛び込んだ大木のうろの中で、深い眠りについた不思議な美少女と出会うが、わけもわからぬまま意識を失い、目が覚めた時、そこはすでに三百年後の世界だった……"
   },
   {
-    "id": 1722020,
-    "title": "古銭プッシャーフレンズ",
-    "price": 94,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1722020/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "江戸時代を舞台にした、一人でもみんなでも楽しめるオンライン協力プレイ型のコインプッシャーゲームです。小判を集めて、ジャックポットを目指しましょう。さらに、景品を集めることで、新たなコンテンツが解放されたり、コインが増えやすくなったりします。最大5人同時プレイ可"
-  },
-  {
     "id": 1804610,
     "title": "Recollection",
     "price": 94,
@@ -556,15 +493,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "本作は自然の美しさをテーマにした、穏やかで独特の雰囲気を持つ「ウォーキング＆ウォッチング・シミュレーター」です。目と注意力を駆使して、様々なゲームプレイ体験を楽しみましょう。星をつなぎ、草が伸びるのを眺め、鳥と一緒に飛び、たくさんの奇跡が私たちの日常にあふれていることを思い出してください。"
-  },
-  {
-    "id": 4876150,
-    "title": "角栓シミュレーター",
-    "price": 94,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4876150/2d861727594ea5094f7e51172e05848cf6a25333/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "角栓をつまんで、引いて、スポッと抜く。キモちいい角栓取りシミュレーター。"
   },
   {
     "id": 971680,
@@ -639,15 +567,6 @@ const STEAM_GAMES = [
     "desc": "少女『スミレ』の、たった一日の小さな大冒険。愉快な住人や動物たちと過ごす限られた時間の中で、失くしたものを見つける不思議な旅に出かけよう。"
   },
   {
-    "id": 2642570,
-    "title": "ピンボール地獄LOKANTA",
-    "price": 98,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2642570/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『ピンボール地獄LOKANTA』はローグライクとピンボール要素を取り込んだRPGゲームです。プレイヤーが財団を反抗するため、手の中の玉を使ってかかってくる無数の敵を倒し、材料を集めて玉を強化しながら、この地獄の世界を救っていく。"
-  },
-  {
     "id": 3320,
     "title": "Insaniquarium Deluxe",
     "price": 99,
@@ -693,6 +612,15 @@ const STEAM_GAMES = [
     "desc": "Sizeableは小さなジオラマに隠された柱を見つけるためにオブジェクトのサイズを変化させてジオラマ内の環境を変える謎解きゲームです！"
   },
   {
+    "id": 202750,
+    "title": "Alan Wake's American Nightmare",
+    "price": 100,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202750/cd6499e5fc0a23dcb37b1aa47153698f4ad2a47a/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "A thrilling new storyline, hordes of creepy enemies, serious firepower and beautiful Arizona locations, combined with a fun and challenging new game mode!"
+  },
+  {
     "id": 743390,
     "title": "ドットホラーストーリー２ (DISTRAINT 2)",
     "price": 100,
@@ -702,15 +630,6 @@ const STEAM_GAMES = [
     "desc": "君はプライス。自らの人間性を売って大手企業 (マクデード、ブルトン&ムーア) との提携を勝ち取った男だ。 ドットホラーストーリー２は最初のゲームの出来事からの続きです。希望を取り戻し、自分の目的を見つける不幸な物語。"
   },
   {
-    "id": 367450,
-    "title": "Poly Bridge",
-    "price": 101,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367450/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "新しい橋建設シミュレーターで貴方の工学的創作性を開放しましょう。キャンペーンで物理演算されたパズルを楽しんだあと、サンドボックスモードにて自分の橋とパズルを作ることもできます！"
-  },
-  {
     "id": 1118200,
     "title": "People Playground",
     "price": 101,
@@ -718,15 +637,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": false,
     "desc": "Shoot, stab, burn, poison, tear, vaporise, or crush ragdolls in a large open space."
-  },
-  {
-    "id": 1856030,
-    "title": "Fresh Start Cleaning Simulator",
-    "price": 101,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1856030/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『Fresh Start』はシングルプレイ用の、のんびりとしたゲームです。あなたの任務は、世界をきれいにして、自然に元の美しく色鮮やかな姿を取り戻させること。周りの動物たちを助け、パズルを解き、植物を育てながら、世界が変わっていく様を見届けましょう。"
   },
   {
     "id": 621830,
@@ -745,15 +655,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "これは時間概念のない玄幻大陸で冒険するゲームで、プレイヤーが怪物の手から妻を救い出す物語を描いています。ゲームでは、プレイヤーは操作、脳力、知力などを駆使して、ドキドキする冒険を始めます。これは単なる親密度関係のゲームではなく、挑戦と温情に満ちた旅です。"
-  },
-  {
-    "id": 1819230,
-    "title": "UDONGEIN X",
-    "price": 104,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1819230/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "東方Projectの鈴仙・優曇華院・イナバを操作し、14ステージ分の横スクロール弾幕アクションを勝ち抜いて行きましょう！"
   },
   {
     "id": 265890,
@@ -783,15 +684,6 @@ const STEAM_GAMES = [
     "desc": "Click on the right star, solve the puzzles and be enchanted by these beautiful Japanese landscapes. CATch the Stars: Japan is a beautiful minimalist puzzle with a relaxing, pleasant and original soundtrack."
   },
   {
-    "id": 266210,
-    "title": "片道勇者",
-    "price": 108,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/266210/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "片道勇者はローグライクに横スクロールという概念を持ち込むことで新しいゲーム性を完成させたとともに、クラス解放や装備の持ち越しといった周回プレイの要素などのやり込み要素もあるゲームです。"
-  },
-  {
     "id": 774171,
     "title": "Muse Dash",
     "price": 108,
@@ -799,15 +691,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "爽快なランアクションと音ゲーを融合した世界 ★★★ —— 《 Muse Dash 》へようこそ!!"
-  },
-  {
-    "id": 1626890,
-    "title": "坏小孩",
-    "price": 108,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1626890/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "A pixel game that tells the story of bad elementary school students in the 1990s. The game is full of nostalgic elements of the 90s, while adding light puzzle solving and platform jumping elements."
   },
   {
     "id": 5206420,
@@ -869,7 +752,7 @@ const STEAM_GAMES = [
     "price": 115,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960910/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "目まぐるしく変わる展開から目が離せないサイコスリラーをぜひ体験してください。「折り紙殺人鬼」という通り名しかわからない殺人者を追う狩りの幕開けです。それぞれ別の手がかりから事件を追う4人のキャラクターたちは、殺人鬼によって新たな犠牲者の命が奪われるのを阻止するため、決死の試練へと挑むことになります。"
   },
   {
@@ -954,33 +837,6 @@ const STEAM_GAMES = [
     "desc": "『Inventorix』は、インベントリを構築しながら金を稼ぐローグライクゲーム。アイテムやエイリアンを並べてその特性をクリエイティブに組み合わせ、天文学的な富を築き謎の宇宙の借金を払おう！"
   },
   {
-    "id": 642020,
-    "title": "Gordy and the Monster Moon",
-    "price": 117,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/642020/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Gordy and the Monster Moon is a bite-sized exploration-driven game about a pumpkin astronaut going on spooky adventures."
-  },
-  {
-    "id": 1264350,
-    "title": "夜弦之音 - Echoes of Nocturnal Chords",
-    "price": 117,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1264350/c7e4e0c71fc2cc629bd96808df5af92cfa092163/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "On a rainy night, Xiaoyin disappears searching for the legendary “Miracle Grass.” Yixuan follows clues into a trap-filled cave where bodies, monsters, lies, and warmth intertwine. Multiple endings guide you through fairy tale and reality, revealing a fate woven from hope and loss."
-  },
-  {
-    "id": 1651540,
-    "title": "Memories with my Kitten",
-    "price": 117,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1651540/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Remember the trips with your cute kitten in this beautiful photo album in puzzle format."
-  },
-  {
     "id": 1726890,
     "title": "Hidden Kittens: Kingdom of Cats",
     "price": 117,
@@ -1035,15 +891,6 @@ const STEAM_GAMES = [
     "desc": "The original castle sim, Stronghold HD allows you to design, build and destroy historical castles. Engage in medieval warfare against the AI in one of two single player campaigns or online with up to 8 players."
   },
   {
-    "id": 250500,
-    "title": "Super Amazing Wagon Adventure",
-    "price": 119,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250500/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Super Amazing Wagon Adventure is a fast-paced 2d shooting game with a random story. You control a group of three migrants traveling west along a wagon trail. The game consists of short scenes that are sequenced together in a semi-random way to tell a crazy adventure story."
-  },
-  {
     "id": 373770,
     "title": "LiEat",
     "price": 119,
@@ -1076,7 +923,7 @@ const STEAM_GAMES = [
     "price": 120,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282800/f05202e348f2962f82673c6cef0acd8b5b704026/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "「100％おれんじじゅ～すっ！」は橙汁作品のオールキャストが登場するボードゲームです。「空飛ぶ赤いワイン樽」、「きゅぴシュ～」、「スグリ」、「ソラ」といった作品のキャラクターに加えて、本作の新キャラクターたちがすごろくで対戦し勝利を目指します。"
   },
   {
@@ -1105,15 +952,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "shapezは、形状を抽出し、納得のいく生産ラインで自動化する、気軽でミニマルな工場建設ゲームです。雑化していく形状に合わせ、果てしなく広がるマップで工場を成長させよう。限界は想像力の果てにある！"
-  },
-  {
-    "id": 2411910,
-    "title": "ミニボン",
-    "price": 120,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2411910/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『ミニボン』は、装備のDIYと放置プレイを中心にした、戦闘・育成・戦略の要素を統合した、軽度なローグゲームです。外見を自由かつ個性的にカスタマイズと爽快な戦闘を同時に体験できます。"
   },
   {
     "id": 3717330,
@@ -1188,15 +1026,6 @@ const STEAM_GAMES = [
     "desc": "何処かのあたたかな世界に住む狐のナユ。そんなナユと小さな冒険にでかけましょう♪誰でも楽しめるクリッカーライクなゲームです。"
   },
   {
-    "id": 2598800,
-    "title": "サイオニックセントリー : インフィニット",
-    "price": 124,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2598800/921bb382a629ff067ceb001d4e870d397a4c96ed/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『サイオニックセントリー：インフィニット』は、ルージュライクな三人称視点の美少女アクションシューティングです。 プレイヤーを選ばない爽快な反撃システムがゲーム運営の核となる。 戦闘中に敵の弱点を観察し、それを破壊することがゲーム戦略の焦点です。"
-  },
-  {
     "id": 264200,
     "title": "One Finger Death Punch",
     "price": 125,
@@ -1222,15 +1051,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "『Rusty Lake Hotel』はラスティレイクとキューブエスケープシリーズのクリエイターによる、不可思議なポイント＆クリックアドベンチャーです。"
-  },
-  {
-    "id": 1346010,
-    "title": "RiMS Racing",
-    "price": 130,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1346010/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "エンジニアリングとメカニクスの要素がリアルなライディングへの挑戦に組み込まれた、初のバイクシミュレーションゲーム！パーツ交換、そしてリアルタイムのデータ分析で、世界で最もパワフルなマシンにさらなる性能を。"
   },
   {
     "id": 2060480,
@@ -1296,6 +1116,15 @@ const STEAM_GAMES = [
     "desc": "Car Mechanic Simulator 2018には、車の修理、塗装、チューニング、ドライビングに関する挑戦が詰まっています。 新しい納屋発見モジュールとジャンクヤード・モジュールで、クラシックでユニークな車を探しましょう。 カーエディターで自前の車を追加することもできます。"
   },
   {
+    "id": 2160220,
+    "title": "Shipwrecked 64",
+    "price": 138,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2160220/capsule_231x87.jpg",
+    "overwhelming": true,
+    "ja": false,
+    "desc": "A recovered copy of a lost game from the late 1990s about a Beaver named Bucky and his friends trying to escape from an island they crashed upon."
+  },
+  {
     "id": 695110,
     "title": "Twickles",
     "price": 139,
@@ -1332,15 +1161,6 @@ const STEAM_GAMES = [
     "desc": "Serious Sam Classic: The Second Encounter is a high-adrenaline single-play and 16-player co-operative arcade-action FPS and Gamespot's Game of the Month February 2002!"
   },
   {
-    "id": 1949190,
-    "title": "Necrosmith",
-    "price": 140,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1949190/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "これはネクロマンサー・シミュレーター。死者を様々な部品から組み立てながらタワーをアップグレードし、様々な種族の能力を組み合わせて敵の大群を突破して「選ばれし者」を蹂躙しよう。とはいえ、死者どもは、その、とても頭が悪いが。"
-  },
-  {
     "id": 1969080,
     "title": "A Building Full of Cats",
     "price": 140,
@@ -1357,15 +1177,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "KUNKUN Defender は、プレイヤーがウイルスの発生地域でゾンビの侵略に抵抗し、ヘリコプターが救助に来るまで戦うFPS + タワーディフェンスゲームです。"
-  },
-  {
-    "id": 4494970,
-    "title": "恐怖夜話",
-    "price": 140,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4494970/917ca1bb30684be50890ef3c5958166819d55c31/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "サッカー部の合宿の日の夜。先生が語り始めたのは、山と海で起きた2つの不可解な体験談だった。 「山中で遭遇した異様な存在」「シートに詰められた遺体」 ただの怪談のはずが、語られる記憶の中には奇妙な「違和感」が潜んでいて——。 約1時間で濃厚な恐怖を味わえる、短編サイコロジカルホラーノベル。"
   },
   {
     "id": 50,
@@ -1449,6 +1260,15 @@ const STEAM_GAMES = [
     "desc": "Glass Masqueradeにようこそ。私達は、20世紀のアールデコ＆スタンドグラス職人からヒントを得た、芸術的なパズルゲームをお届けしています。隠されたグラスの欠片を組み合わせると、「世界時代展示会」に世界中の様々な文化が詰め込まれた時計とテーマが現れます。"
   },
   {
+    "id": 935880,
+    "title": "Glass Masquerade 2: Illusions",
+    "price": 145,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/935880/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "Welcome to the Glass Masquerade sequel - an artistic puzzle game inspired by stained glass artisans and Wonderland depictions of the 20th century. You need to combine hidden glass pieces to solve every riddle and free yourself from a tangled dream."
+  },
+  {
     "id": 1070550,
     "title": "Don't Escape Trilogy",
     "price": 145,
@@ -1476,15 +1296,6 @@ const STEAM_GAMES = [
     "desc": "このタイトルのオンライン機能はサービスを終了しました。 滑からな一人称視点アクションを実装した「ミラーズエッジ™ カタリスト」で、アクションアドベンチャーが新たなレベルへ。そして、自由のために戦うフェイスのストーリーにプレイヤーは没入していく。"
   },
   {
-    "id": 1536980,
-    "title": "Glass Masquerade 3: Honeylines",
-    "price": 145,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1536980/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "ガラスの仮面舞踏会の続編が始まります！真新しく質感のあるガラスの破片で描かれた、グラスアートの美しい世界に浸ってください。新しいプレイモードとさまざまなフラグメントカットを使って、さまざまな文化やテーマから閃きを得たジグソーパズルを組み立てましょう。"
-  },
-  {
     "id": 2479960,
     "title": "Animal Planner",
     "price": 145,
@@ -1492,24 +1303,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "箱入り娘パズルですが、駒は可愛い動物です！巧妙に席を配置し、小動物たちのおかしいニーズに満たすパズルゲームです。"
-  },
-  {
-    "id": 3845830,
-    "title": "Glass Masquerade 4: Constellations",
-    "price": 145,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3845830/ca43bfd8f84824a0c29b33f2a4f5f5911be9ac0e/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "次回作の Glass Masquerade にご期待ください！天文図に描かれた様々なテーマの星座に分かれた、美しいステンドグラスアートの世界に浸りましょう。"
-  },
-  {
-    "id": 245450,
-    "title": "Wizardry 8",
-    "price": 147,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/245450/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "A New Wizardry for a New GenerationThe universe is in the throes of violent upheaval and change. Vast and mysterious forces are preparing for the final confrontation. A small group of heroes from distant lands must plunge into the heart of the maelstrom, to uncover long-forgotten secrets, and bring about a new era."
   },
   {
     "id": 20900,
@@ -1535,7 +1328,7 @@ const STEAM_GAMES = [
     "price": 149,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1153640/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "かつてサークルの最強の戦士だった彼女は、今や最重要指名手配犯だ。ナラと戦闘機のフォーセイクンとして銀河系を渡り、サークルに対抗するレジスタンス勢力を結集し、宇宙を抑圧から解放せよ。"
   },
   {
@@ -1544,17 +1337,8 @@ const STEAM_GAMES = [
     "price": 150,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1156990/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "絶海の孤島『シロナガス島』を舞台としたミステリーアドベンチャーゲーム。ニューヨークで探偵業を営む男『池田戦』は、特殊な能力を持つ少女『出雲崎ねね子』と共に島へと向かう。果たしてシロナガス島に隠された真実とは……?すべての謎を解き、呪われた島から脱出せよ!"
-  },
-  {
-    "id": 4168750,
-    "title": "One More 6ix",
-    "price": 150,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4168750/671bb1d80fee84d7bc52f35a1ece1b0d64375a2e/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "運はほとんど味方してくれない、半放置型ダイスクリックゲーム。 危険な取引、謎の電話、突然降ってくる借金。 9回連続で「6」を出すために、あなたは何を失う覚悟がありますか？"
   },
   {
     "id": 431240,
@@ -1638,15 +1422,6 @@ const STEAM_GAMES = [
     "desc": "Detective Grimoire has been called to investigate a murder. The owner of a small tourist attraction, seemingly killed by the mythical creature his attraction is based around... Explore the area, inspect the crime scene, grill suspects, solve puzzles, hunt for clues & uncover the secret of the swamp!"
   },
   {
-    "id": 1291790,
-    "title": "Lakeview Cabin 2",
-    "price": 160,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291790/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "The ultimate 2D horror is back! Dive deep into the diverse world of horror movies! Nothing can prepare you for the R-rated challenges you will face!"
-  },
-  {
     "id": 3021850,
     "title": "Monster Meals",
     "price": 160,
@@ -1681,6 +1456,15 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "特定の人に向けて、誕生した、ゲーム。特定の人を、傷つけるために。"
+  },
+  {
+    "id": 2873080,
+    "title": "存在/しないあなた、と私",
+    "price": 164,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2873080/5f9cae08a52bd67bfbe46a0e2bc07a7823da6295/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "「ゲーム」を媒体として、「あなた/少女」の世界を表現します。 「ビジュアルノベル」を表現形式として、「あなた/少女/世界」の真実を探求します。"
   },
   {
     "id": 448510,
@@ -1778,7 +1562,7 @@ const STEAM_GAMES = [
     "price": 174,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3263320/ddf1a53ff14f4df38835bf2eb5338fc1cc160bab/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "ちょっと変わった建設作業員コンビになって、楽しい2人協力アクションゲームに挑戦しよう！壊れやすい窓ガラスを運びながら、チャレンジ満載のカラフルなステージを進もう。声をかけ合い息を合わせて、障害物をかわし、パズルを解こう。ガラスを割らずに仕事をやり遂げられるかな？"
   },
   {
@@ -1827,15 +1611,6 @@ const STEAM_GAMES = [
     "desc": "パズルゲームをご満悦くさだい。"
   },
   {
-    "id": 1255650,
-    "title": "Geometry Arena",
-    "price": 175,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1255650/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "A free-form arena-shooter Roguelite with heavy emphasis on building an overpowered character! You play as a little shape that shoots other shapes! Strengthen your character by mixing and matching mods and upgrades, and experiment with a limitless rune upgrade system!"
-  },
-  {
     "id": 1407420,
     "title": "Milo and the Magpies",
     "price": 175,
@@ -1872,15 +1647,6 @@ const STEAM_GAMES = [
     "desc": "スライドタイルを並べ替えて、子猫が出口にたどり着けるようにパスを作成します。"
   },
   {
-    "id": 1949960,
-    "title": "Super Kiwi 64",
-    "price": 175,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1949960/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Super Kiwi 64 is a 3D-Platformer and Collect-a-Thon, in a low poly late 90s console look."
-  },
-  {
     "id": 3006240,
     "title": "ポリリリリズム",
     "price": 175,
@@ -1897,24 +1663,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "追放の運命は、終わりなき川のようにアンを遠く見知らぬ土地へと流します。アンの心には、いつかサムかSUが自分を見つけてくれるだろうという揺るぎない信念の炎が燃えています。しかし、その前にアンは、この場所を離れる方法を見つけなければなりません。"
-  },
-  {
-    "id": 3472890,
-    "title": "ジョイアクアリウム",
-    "price": 175,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3472890/a40019c6110c5936a4a1417e5352e1e9c1f08951/capsule_231x87_alt_assets_0_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『ジョイアクアリウム』は、気軽に楽しめる魚育成ゲーム。プレイヤーは稚魚を育てて高く売り、得たお金で水草や流木などを追加したり、水槽を自由にレイアウトできる（色調やサイズも調整可能）。さらに、設備やフィルター、壁紙、音楽など、カスタマイズ要素も充実している！"
-  },
-  {
-    "id": 2421540,
-    "title": "白猫骑士物语/ White Cat Knight",
-    "price": 176,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2421540/6efcbb003f83dcab325a124888e4252bea16f5e6/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "「白猫騎士物語」 は軽量な 2D プラットフォームゲームです。このゲームではプレイヤーは勇敢な白猫騎士を演じ、危険かつ不思議な旅に出ます。主人公は没落した騎士で、自身の人生の目的を再び見つけるために旅に出たところ、偶然にも様々な神秘的な事件に巻き込まれてしまいます。"
   },
   {
     "id": 2729000,
@@ -1953,13 +1701,13 @@ const STEAM_GAMES = [
     "desc": "Find All 6: Netherlandsは、エキサイティングな冒険が楽しめるオランダが舞台のゲームです！オランダのユニークな風景、歴史的都市、有名なランドマークを探索しよう。隠されたアイテムを探し出して、絵画の世界を彩ろう。"
   },
   {
-    "id": 1630110,
-    "title": "Gungrave G.O.R.E",
+    "id": 1076200,
+    "title": "Roguebook",
     "price": 179,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1630110/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true,
-    "desc": "韓国のStudio IGGYMOBが贈る、スタイリッシュな三人称アクションシューティング『Gungrave G.O.R.E.』。情け容赦ないアンチヒーロー、“復活のガンマン”となって撃って撃って撃ちまくれ！ \""
+    "desc": "Faeriaの開発チーム並びにMagic: The Gathering™のデザイナーであるRichard Garfieldによる特殊なシステムを搭載したデッキ構築型ローグライクゲームに挑め。ヒーロー2人によるチームを編成し、強力なコンボを解き放ってRoguebookの伝説を打倒せよ！"
   },
   {
     "id": 346010,
@@ -1994,7 +1742,7 @@ const STEAM_GAMES = [
     "price": 184,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/407130/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "Tank Mechanic Simulatorとは第二次世界大戦の戦車、戦車の乗員と彼らが戦記への貢献についてのゲームです。"
   },
   {
@@ -2014,15 +1762,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "A Walk with Yiayiaは事故で自信を失ってしまったギリシャ人のおばあさんを、散歩に連れ出す様子を描いたアドベンチャー・ビジュアルノベルです。ゆったりした美しい空間で、登場人物の魅力的な会話が展開されます。周囲で発生する様々なクエストを乗り越えて、あなただけの冒険をお楽しみ下さい。"
-  },
-  {
-    "id": 1916970,
-    "title": "Tree Simulator 2023",
-    "price": 184,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1916970/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "It's exactly what it sounds like! Have you ever wanted to be a tree? Do you like odd numbers? How about multiplayer, weather, seasons and more!? Well then this is the game for you! Come on down to a place where you will never want to leaf. Relax and be the best tree you can be. 1-250 players."
   },
   {
     "id": 3648240,
@@ -2104,15 +1843,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "リオデジャネイロ、イスタンブール、東京など、20か所の象徴的な場所に隠れている2000匹のネコを見つけよう！ このかわいい手描きの隠しネコゲームは、元祖バイラル「隠れネコ」ゲームのクリエイター Travellin Cats による作品です。 全部見つけられるかな？"
-  },
-  {
-    "id": 3073470,
-    "title": "あの日、私の出力は7兆",
-    "price": 192,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3073470/6642518ce3b716b3c9b9f09e048a22def84e348f/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "A strategic pixel-style dungeon-crawling game where you can purchase hundreds of different weapons and armors in the shop, mix and match freely to create the best battle strategy for you, enhance your output capability, defeat bosses, and strive towards the astonishing goal of 70 trillion output."
   },
   {
     "id": 40970,
@@ -2223,30 +1953,12 @@ const STEAM_GAMES = [
     "desc": "新感覚サバイバルホラーゲーム『ダークウッド』。昼は自由に世界を探索し、夜は隠れ家に身を潜めて夜明けを祈れ。"
   },
   {
-    "id": 391720,
-    "title": "Layers of Fear (2016)",
-    "price": 198,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391720/d4111ee7692c809e7991a52e26ca5026bee1ca03/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "雰囲気作りとシナリオに重きを置いた一人称サイコホラー。自らの人間性を犠牲にしてでも傑作を完成させようとする画家として、変わりゆくビクトリア朝の洋館を探索せよ。"
-  },
-  {
-    "id": 418190,
-    "title": "ふしぎの城のヘレン+",
-    "price": 198,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418190/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "～少しだけ考えるRPG～ 美しいドット絵とタイムカウント性のバトルが魅力のRPG。4～5時間ほどでクリアできるボリュームながら、その完成度は極めて高い短編RPG。"
-  },
-  {
     "id": 427510,
     "title": "侍道3",
     "price": 198,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427510/012f8a7faf82cc33770bd0ea884b34bb1cf20e22/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "時は戦国。物語の舞台となるのは“祇州天奈（ぎしゅうあまな）”。 振興の戦国大名 藤森主膳により支配されている祇州天奈の地において、 国を治める国主、旧勢力を復興すべく活動する野武士、そして貧困に喘ぎながらも、土とともに暮らす農村の民――、それぞれの思いが交差し今、物語は紡ぎ出される。 戦で傷ついた主人公の進む道は大きく3つに分かれます。 国主に身を寄せるか、旧勢力の復興に力を貸すか、それとも貧困に喘ぐ村を救うのか―。プレイヤーの選択により、物語は幾重にも紡がれていきます。"
   },
   {
@@ -2268,15 +1980,6 @@ const STEAM_GAMES = [
     "desc": "Craft, Steal, Brawl and Escape! It’s time to bust out of the toughest prisons in the world as you return to the life of an inmate in The Escapists 2, now with multiplayer! Have you got what it takes to escape?"
   },
   {
-    "id": 653950,
-    "title": "Your Smile Beyond Twilight:黄昏下的月台上",
-    "price": 198,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653950/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "A story about forced smiles, coming to terms with the past, and love—but most of all, redemption."
-  },
-  {
     "id": 1238060,
     "title": "Dead Space™ 3",
     "price": 200,
@@ -2295,6 +1998,24 @@ const STEAM_GAMES = [
     "desc": "個性的なローグライク採掘アクションで繰り広げられる、押し寄せるエイリアンモンスターからの防衛戦。地中を掘り進めて資源を採掘し、役立つガジェットを集め、装備類をアップグレードして生存率を高めよう。ドームが破壊される前に急いで引き返すのも忘れずに！"
   },
   {
+    "id": 2211730,
+    "title": "KILLBUG",
+    "price": 200,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2211730/capsule_231x87.jpg",
+    "overwhelming": true,
+    "ja": false,
+    "desc": "『キルバグ』は、エンドレスアリーナを舞台にしたペースの速いファーストパーソンシューティングゲーム。貪欲な虫の大群を切り裂いて撃ち、リーダーボードでの栄光を目指して戦いながら、滑らかな空中移動メカニズムを習得しよう。"
+  },
+  {
+    "id": 2909110,
+    "title": "Nuclear Nightmare",
+    "price": 200,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909110/8e20853706c9b2f1406100cd2bb35176a2a914c9/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false,
+    "desc": "Venture forth as part of a specialized team of fellow players tasked with retrieving classified materials, evading the black goo virus, and the nightmarish entities it has spawned. With time running out before the US government initiates a devastating nuclear strike to contain the spreading menace."
+  },
+  {
     "id": 3083300,
     "title": "Proverbs",
     "price": 200,
@@ -2311,15 +2032,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "漢字や熟語を書き取る漢字クイズゲーム。 遊びやすい『エンタメ』から、難語が待ち受ける『ガチ』、同じレベルで挑み続ける『ラッシュ』、スコアアタックのオマケモード『書取一閃』まで、あなたの漢字力を試せます。"
-  },
-  {
-    "id": 1301620,
-    "title": "Cross Princess",
-    "price": 201,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1301620/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Single route visual novel. Belle is actually a boy, an accident lets him and a bright girl named Bambi begin to live together, a warm and healing friendship + love story."
   },
   {
     "id": 1673190,
@@ -2349,13 +2061,13 @@ const STEAM_GAMES = [
     "desc": "Hop into Orbo's shoes! Run, jump and drill around your boss's office, make some new friends, and uncover terrifying secrets about the company you work for in this comedically surreal 3D platformer!"
   },
   {
-    "id": 606150,
-    "title": "Moonlighter",
+    "id": 565170,
+    "title": "Blade Strangers",
     "price": 205,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606150/0ce5d10f8dfca4114ddc7579f1edc0e700bd3deb/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/565170/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false,
-    "desc": "Moonlighter は、とある店を営むウィルの平凡な日常生活と英雄になりたいと願う彼の冒険心を描く、 RPG とローグライク要素を加えたゲームです。"
+    "desc": "A malevolent force known only as Lina is devouring data from a vast, interdimensional network of servers overseen by sentient computers called ”motes.” In desperation, the motes summon heroes from a variety of parallel game worlds to face off against each other in one-on-one combat."
   },
   {
     "id": 980300,
@@ -2367,15 +2079,6 @@ const STEAM_GAMES = [
     "desc": "The world's fastest brawler is back. Experience cinematic kung-fu in the most epic stickman fighter ever made. Staying true to the original, you play with only two buttons. Every press matters, do not button mash!"
   },
   {
-    "id": 1041840,
-    "title": "Fight Angel Special Edition",
-    "price": 205,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1041840/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "Fight Angelは自由度の高いカスタマイズ、リアルな胸の動きを演出する物理効果、そして衣服破壊システムを搭載した女性キャラクターのみの格闘ゲーム。あなた自身のパートナーと共に、挑戦者と戦いましょう！ これは特別版です。"
-  },
-  {
     "id": 1199030,
     "title": "Tainted Grail: Conquest",
     "price": 205,
@@ -2385,15 +2088,6 @@ const STEAM_GAMES = [
     "desc": "A unique, infinitely replayable, story-driven hybrid between a deck-building Roguelike and an RPG game. Explore the ever-changing maps, fight with deadly enemies, and learn what happened to the cursed island of Avalon."
   },
   {
-    "id": 1213700,
-    "title": "Spirit of the North",
-    "price": 205,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1213700/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "北の魂は、息を呑むようでミステリアスなアイスランドの風景にインスパイアされた、シングルプレイヤーの3人称視点アドベンチャーゲームです。この物語は、北欧の言い伝えにある様々な話を基にしています。"
-  },
-  {
     "id": 1388770,
     "title": "Cruelty Squad",
     "price": 205,
@@ -2401,15 +2095,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": false,
     "desc": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world"
-  },
-  {
-    "id": 1414470,
-    "title": "閻魔 : ツバキ伝",
-    "price": 205,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1414470/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『閻魔 : ツバキ伝』はメトロイドヴァニア・スタイルの2Dアクションゲームです。半妖の退魔師ツバキとなり、幻想的な地下世界での探険と戦闘を経て、閻魔から依頼された事件を解決しましょう。"
   },
   {
     "id": 1468720,
@@ -2466,15 +2151,6 @@ const STEAM_GAMES = [
     "desc": "謎は異星の海底へと沈む。AIとして彼女を導く新感覚アドベンチャー 。"
   },
   {
-    "id": 973250,
-    "title": "Altered",
-    "price": 210,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/973250/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Solve difficult puzzles in a soothing atmosphere by altering your characters in multiple ways, forcing you to think outside the box."
-  },
-  {
     "id": 1239690,
     "title": "Retrowave",
     "price": 210,
@@ -2498,7 +2174,7 @@ const STEAM_GAMES = [
     "price": 210,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2378620/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true,
+    "ja": false,
     "desc": "『Anomaly Agent』は、サイバーパンク2Dアクションゲームです。プレイヤーは80年代のレトロなシンセウェーブ音楽に囲まれながら、時間と空間を超えた冒険に挑み、様々な奇妙な敵と戦い、世界が完全に混沌に陥る前にすべてを救うことになります。"
   },
   {
@@ -2570,7 +2246,7 @@ const STEAM_GAMES = [
     "price": 215,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "好みのスタイルで自由に戦え。29つの巨大なマルチプレイヤーマップを探索し、数々のビークル、武器、ガジェットで白熱の戦闘に挑め！戦場で過ごす1秒1秒が無数のアイテムのアンロックとランクアップを可能にする。さあ今すぐ戦いを始めよう。"
   },
   {
@@ -2590,15 +2266,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "プレミアム・コンテンツで戦場を支配せよ"
-  },
-  {
-    "id": 1578860,
-    "title": "亿万恋人 Billionaire Lovers",
-    "price": 217,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578860/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "You’re a broke college graduate. Your rich, distant uncle has just shown up and given you 100 million dollars! And right at this moment, four handsome men come into your life. Could this be… the romance you’ve been waiting for!? But wait, there’s something behind their smiles that says otherwise…"
   },
   {
     "id": 433340,
@@ -2633,8 +2300,17 @@ const STEAM_GAMES = [
     "price": 220,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/b00c729a886eca256812f55c3c9df64cff0dde8d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "自然の恵みと冷たい機械の侵略の狭間で引き裂かれた世界で、ひとりの少女と仲間は、互いの絆に頼って生き延び、大切なものを守らなければならない。彼らの希望、喪失、そして愛の物語は、旅が終わったあともずっと皆の心に残るだろう。"
+  },
+  {
+    "id": 3215170,
+    "title": "NEEDY GIRL OVERDOSE タイピング オブ ザ ネット",
+    "price": 220,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3215170/4b6f97bc2ac2980191f9838397cf2de3e1f4f906/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "『NEEDY GIRL OVERDOSE タイピング オブ ザ ネット』は、承認欲求強めな女の子（超絶最かわてんしちゃん）とのコールアンドレスポンス形式でネットスラングを入力していくタイピングゲームです。"
   },
   {
     "id": 222420,
@@ -2651,7 +2327,7 @@ const STEAM_GAMES = [
     "price": 222,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222440/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "『KOF 2002』をフルチューンアップした『THE KING OF FIGHTERS 2002 UNLIMITED MATCH』がSTEAMに登場！徹底したゲームバランスの再調整を施し、新技や復活技を大量に追加。さらに各種グラフィックやBGMなど全てを一新！KOFシリーズ最多のプレイキャラクターが参戦する“無限の闘い”がSTEAMで始まる！"
   },
   {
@@ -2750,7 +2426,7 @@ const STEAM_GAMES = [
     "price": 230,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/859570/cc3c90360bfb7048cdb676a9d703a7c5f842a2dc/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true,
+    "ja": false,
     "desc": "『秘密の隣人』は、サスペンスたっぷりのマルチプレイヤーホラーゲームです。隣人の不気味な地下室から友達を助けようとする子供たち。しかし問題が一つ。子供の一人は、隣人が偽装した姿なのです。"
   },
   {
@@ -2790,15 +2466,6 @@ const STEAM_GAMES = [
     "desc": "年季の入った汽車でオープンワールドの島を探検し、時間をかけて汽車をアップグレードし、チャールズという邪悪なスパイダー汽車と闘おう。"
   },
   {
-    "id": 2009860,
-    "title": "Tower Escape",
-    "price": 230,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2009860/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『Tower Escape』 は邪悪な死霊術士となり、死の世界より召喚したミニオンを出口へと導く、ローグライク・タワーオフェンスゲーム。強力な「ジェム」や「レリック」を回収してミニオンの軍団を独自に強化し、塔からの脱出を目指せ！"
-  },
-  {
     "id": 2442020,
     "title": "Dangeresque: The Roomisode Triungulate",
     "price": 230,
@@ -2831,7 +2498,7 @@ const STEAM_GAMES = [
     "price": 232,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/967050/3970442a6058b9bba86a1a665df828bb8ab9ccfb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "PAH社のために超自然的な生物を鎮め、弱体化させ、捕獲するオンライン協力型ホラーゲームです。各ステージには異なるストーリー、ユニークなモンスター、そして複数のエンディングが用意されています。シングルプレイはもちろん、最大6人の友達と一緒にプレイすることも可能です。楽しいエフェクト付きの近接ボイスチャット機能も搭載されています。"
   },
   {
@@ -2869,15 +2536,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "いかなる素晴らしい旅も、多大な努力なしに成し遂げることはできません。Outwardの世界では、夜の寒さや感染した傷は、暗闇に潜む捕食者のように危険です。ソロプレイまたは協力プレイで、広大なオーライの世界を探検しましょう。「Definitive Edition」には、DLCとクオリティ・オブ・ライフの改善の両方が含まれています。"
-  },
-  {
-    "id": 1149940,
-    "title": "Lock 'n Load Tactical Digital: Core Game",
-    "price": 234,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1149940/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "Lock 'n Load Tactical is fast and Furious tactical combat that is fast to learn. In LnLT you get squads, weapon teams, armored vehicles, fixed-wing aircraft, and, in the modern-era games, helicopters. Individuals such as Leaders, Medics, Snipers, Chaplains, Advisors, and, of course, Heroes."
   },
   {
     "id": 3591360,
@@ -2925,13 +2583,13 @@ const STEAM_GAMES = [
     "desc": "『A Castle Full of Cats』は、お城の中の呪われたネコを全員探し出す、探索型探し物ゲームです。愛の力でネコたちを1匹残さず助け出せ！♥"
   },
   {
-    "id": 2281360,
-    "title": "古銭プッシャーフレンズ２",
+    "id": 2296990,
+    "title": "ボクたちはここにいた　エクスペディション - 友情船",
     "price": 235,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2281360/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2296990/0438f573e786c66d97c07a1b43c73d7392b4df40/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
-    "desc": "江戸時代を舞台にした、オンライン協力プレイ型のコインプッシャーゲーム「古銭プッシャーフレンズ」のシリーズ2作目です。他のプレイヤーと協力して妖怪を退治したり、どくろの大群を退けたり、ジャックポットを目指したりしましょう。ゲームを進めると様々な強化や装備で能力アップできます。"
+    "ja": true,
+    "desc": "オンラインで友達と協力し、廃墟となった遊園地のパズルを一緒に解いて、友情を試してください。この手軽にプレイできるスタンドアロン版のWe Were Hereエクスペリエンスで、知力を試される課題に力を合わせて挑戦しましょう。"
   },
   {
     "id": 2642890,
@@ -2941,15 +2599,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": false,
     "desc": "This is a fictional story in which you will embark on a thrilling escape experience with a man named KunKun.The game contains scare elements. If you lack courage, please exit in a timely manner."
-  },
-  {
-    "id": 2806350,
-    "title": "霊迷の湯",
-    "price": 235,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2806350/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "あなたは人気旅館「黎明の湯」の新人アルバイト。毎朝、各客室を見回って「霊現象」が発生していないかを確認しよう。1つも見逃さずに無事にバイトを乗り切ろう。"
   },
   {
     "id": 3083520,
@@ -2988,15 +2637,6 @@ const STEAM_GAMES = [
     "desc": "『小さな冒険家の宝探し』はアイテム探しをメインとしたゲームです。「事故」で地球に不時着した宇宙人の仲間たちを助ける物語を軸に、あちこちに散らばったアイテムやパーツ、さらにははぐれてしまったクルーたちを探し出しましょう。"
   },
   {
-    "id": 3909860,
-    "title": "夏まつり",
-    "price": 235,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3909860/d8d76da666e642baf3103c23a810a483fab2ed26/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "夏祭りシミュレーションホラーゲーム"
-  },
-  {
     "id": 4015260,
     "title": "Slinkie Dinkie",
     "price": 235,
@@ -3022,15 +2662,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "スペースロックブレイカー は宇宙で小惑星を採掘する短いインクリメンタルゲームです。武器で小惑星を採掘し、新しい素材をアンロックし、鉱石をプリンクマシンに落として処理し、巨大なスキルツリーでアップグレードにクレジットを使いましょう。"
-  },
-  {
-    "id": 4815880,
-    "title": "ノノグラム探偵",
-    "price": 237,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4815880/400f40b0d13d37dae4d382b3a44ee9adac991eba/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "ノノグラムを解いて探偵になろう！ イラストパズルを完成させて手がかりを見つけ、謎を追いながら、ちょっと変わった悩みを抱える依頼人たちのユニークな事件を解決しよう。"
   },
   {
     "id": 5025010,
@@ -3078,15 +2709,6 @@ const STEAM_GAMES = [
     "desc": "時は2034年。終末のモスクワの廃墟、その地下にある地下鉄のトンネルでは、人類の生き残りが外側 – そして内側から恐るべき脅威にさらされている。ミュータントたちが地下では墓地をうろつき、荒廃した地表では毒に侵された空の下狩りをしている。"
   },
   {
-    "id": 383150,
-    "title": "Dead Island Definitive Edition",
-    "price": 238,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383150/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Welcome to the zombie apocalypse experience of a lifetime – and now more beautiful than ever. Caught in the midst of an epic zombie outbreak on the tropical island of Banoi, your only thought is: Survive!"
-  },
-  {
     "id": 990380,
     "title": "METAL EDEN",
     "price": 238,
@@ -3094,15 +2716,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "本作はSF世界で繰り広げられるアドレナリン全開のFPSだ。最新鋭のハイパーユニットであるアスカが送り込まれたのは、軌道都市メビウスの住人たちのコアを救出する命懸けの任務。今や危険な死地と化したメビウスにてサイバネを駆使して都市防衛部隊を蹴散らし、道を切り拓けば、「エンジニア」たちと対峙し、METAL EDENの世界の秘密を解き明かすことができるだろう。"
-  },
-  {
-    "id": 1186640,
-    "title": "Pumpkin Jack (パンプキン・ジャック)",
-    "price": 238,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1186640/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Pumpkin Jackは、伝説のパンプキン・ロードことジャックを操って遊ぶ、不気味でスリルあふれる3Dプラットフォーマー・ゲームです。この世ならざる世界で大冒険を繰り広げ、悪の力で善を打ち倒せ！"
   },
   {
     "id": 571880,
@@ -3132,13 +2745,13 @@ const STEAM_GAMES = [
     "desc": "Hotline Miami is a high-octane action game overflowing with raw brutality, hard-boiled gunplay and skull crushing close combat."
   },
   {
-    "id": 296490,
-    "title": "GemCraft - Chasing Shadows",
+    "id": 1182620,
+    "title": "Impostor Factory",
     "price": 240,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/296490/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1182620/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false,
-    "desc": "An epic, challenging tower defense game with an emphasis on strategy and replayability. Summon gems of immense magical potency and harness their unique abilities against a seemingly endless horde of monsters. The archdemon seeks to swallow the world, and you must journey to stand against her."
+    "desc": "A bonkers time-loop tragicomedy murder mystery thriller featuring multiple casualties and a suspicious cat, from the creator of To the Moon & Finding Paradise."
   },
   {
     "id": 1338580,
@@ -3177,15 +2790,6 @@ const STEAM_GAMES = [
     "desc": "RPGが大好きで『Caves of Lore』を作りました。完成まで6年かかり、プログラミング、美術、物語作りをたくさん学びました。最後まで遊んだら、ぜひ教えてください！Cavesには奥深い戦闘、クラシックなドット絵、そして（もちろん！）たっぷりのLORE（世界の伝承や設定）が詰まっています！📖"
   },
   {
-    "id": 3250010,
-    "title": "霜夜ゆく",
-    "price": 240,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3250010/5d573be6d3e6bb80f616245a56c533dadee8a594/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "『霜夜ゆく』は方程式アドベンチャーゲームです。 密航者の〈少女〉と協力しながら、不用品を探して投棄しましょう。そして彼女を載せたことで発生した余剰重量——見た目よりいくらか、だいぶん、その、なんというか、かなり重いその重量を補いましょう。そして、まだ宇宙が完全に冷たく、冷え切ってはいないことを証明しましょう。さぁ、パイロット、あなたの出番です。"
-  },
-  {
     "id": 4572790,
     "title": "スイカゲーム",
     "price": 240,
@@ -3193,15 +2797,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "全世界で1300万ダウンロード突破の大人気パズルゲームのオリジナル版！"
-  },
-  {
-    "id": 4650440,
-    "title": "スイカゲーム ぷらねっと",
-    "price": 240,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4650440/6f72c80352b8643960f0a61ef5f95d9702b9499a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "回って、狙って、スイカをめざせ！ 累計1,300万ダウンロードを突破した「スイカゲーム」の新作が、舞台を宇宙に移して新登場！"
   },
   {
     "id": 944020,
@@ -3222,6 +2817,15 @@ const STEAM_GAMES = [
     "desc": "Final chapter of the trilogy. In a world where memory can be controlled, everyone is selling their souls. \"I\" have left everything behind, except the girl named Yin who still remains in my mind. At the end of my life, should I die with a beautiful fantasy, or go in search of sad memories of her?"
   },
   {
+    "id": 3969510,
+    "title": "LINK Penguins",
+    "price": 244,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3969510/5f169606ca94fe6de5f3f473a64f4e5760005066/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "【最大8人】協力して橋を作り、渡り、宝島をめざせ！橋の材料は木でも机でもピアノでも何でもあり！投げてくっつけて橋づくり！"
+  },
+  {
     "id": 38400,
     "title": "Fallout: A Post Nuclear Role Playing Game",
     "price": 245,
@@ -3229,15 +2833,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": false,
     "desc": "You've just unearthed the classic post-apocalyptic role-playing game that revitalized the entire CRPG genre. The Fallout® SPECIAL system allows drastically different types of characters, meaningful decisions and development that puts you in complete control. Explore the devastated ruins of a golden age civilization."
-  },
-  {
-    "id": 38420,
-    "title": "Fallout Tactics: Brotherhood of Steel",
-    "price": 245,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/38420/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Tactical Squad-Based Combat comes to the Fallout® Universe! You are the wretched refuse. You may be born from dirt, but we will forge you into steel. You will learn to bend; if not you, will you break. In these dark times, the Brotherhood - your Brotherhood - is all that stands between the rekindled flame of civilization and the howling,..."
   },
   {
     "id": 268990,
@@ -3321,15 +2916,6 @@ const STEAM_GAMES = [
     "desc": "魔法使いが塔を建設して強化するのを手伝う、放置ゲーム！ 塔で魔法の研究や精霊の召喚、建築物の建設をして、世界に影響を与えましょう。"
   },
   {
-    "id": 3400040,
-    "title": "心霊物件",
-    "price": 245,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3400040/025186165313bae8a99f91b97fc2af0ba6dd1763/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "格安アパートで始まる新生活。 夜中の奇妙な現象と隣人の不審な行動が主人公を追い詰めていく。"
-  },
-  {
     "id": 3511030,
     "title": "ミニ・コージールーム：ローファイ",
     "price": 245,
@@ -3348,21 +2934,12 @@ const STEAM_GAMES = [
     "desc": "Discover the 19th and 20th centuries with countryballs!"
   },
   {
-    "id": 4316340,
-    "title": "リズムサバイバー",
-    "price": 247,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4316340/8b70a066a50a1bca63acb6ba0c997e34c26feaed/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "音楽がすべてを決める、ネオン×カワイイのサバイバーズライク。楽器が武器になり、歌詞がランを変える。降ってきた言葉はすべてパワーに。4つのバイオームで10分間生き残り、ボスを倒そう。収録の52曲で遊ぶか、自分の曲を持ち込もう。"
-  },
-  {
     "id": 312780,
     "title": "侍道4",
     "price": 248,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312780/0291ec608c6c0c6c337f3838606425b67c59dbbd/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "『侍道4』の舞台となるのは、日本に黒船が来航し、開国を迎えてから数年たったとある港町・“阿弥浜（あみはま）” 古くから続く漁業と旅籠、そして開国から始まった異国との貿易で町はおおいに賑わっていた。 町には欧米を意識した建物が立ち並び、開国によって拓かれた新たな時代を予感させた。 …しかし、その華やかさの陰で人々の想いは錯綜する。"
   },
   {
@@ -3389,7 +2966,7 @@ const STEAM_GAMES = [
     "price": 250,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001570/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "【ゲーム紹介】 お腹が空いた？焼肉食べたい？でもカロリーが気になる？ そんな時には「焼肉シミュレーター」！牛タン、ハラミ、上カルビ、カルビがアナタを待っています！ 「焼肉シミュレーター」ならいくら焼いてもカロリーゼロ！思う存分焼いちゃいましょう！ ※ライス、ビールは必要に応じて各々ご用意ください。"
   },
   {
@@ -3429,6 +3006,15 @@ const STEAM_GAMES = [
     "desc": "『ギャルトムラ』は包丁と銃器で、異変に包まれた葉意背多村にカチこむオールドスクールFPSです。 あなたは血染寺・\"ブラッドサッカー\"・ユイとなって村に潜入し、事態の収拾に当たらねばなりません。 高速移動し、包丁をぶん回し、ショットガンを撃ちまくって怪異を振り払え！！！！ わたしが、カミをころす。"
   },
   {
+    "id": 2342950,
+    "title": "God Of Weapons",
+    "price": 251,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2342950/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "『God of Weapons』でスリリングな冒険に出発しよう。このアクション・ローグライクゲームでは、ゾールの塔を登り、世界に最後の光を取り戻さなければならない。塔の各レベルでモンスターの猛攻を切り抜けるために武器やアクセサリーを入手し、慎重にインベントリに保管する必要がある。"
+  },
+  {
     "id": 102600,
     "title": "Orcs Must Die!",
     "price": 252,
@@ -3456,13 +3042,13 @@ const STEAM_GAMES = [
     "desc": "Teacup is a short and wholesome narrative adventure game with a focus on exploration and non-linear progression. Help a small and shy frog on her journey to find the ingredients she needs for her tea party!"
   },
   {
-    "id": 274170,
-    "title": "Hotline Miami 2: Wrong Number",
-    "price": 255,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274170/capsule_231x87.jpg",
+    "id": 4895030,
+    "title": "Backrooms Clicker",
+    "price": 252,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4895030/3a1a79b0b05f166c472f8109b54bfa70d7813b02/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
-    "desc": "Hotline Miami 2: Wrong Number is the brutal conclusion to the Hotline Miami saga, set against a backdrop of escalating violence and retribution over spilled blood in the original game."
+    "ja": true,
+    "desc": "リミナルスペースの厚い壁は、悲鳴を通さない。『Backrooms Clicker』はアナログホラー放置クリッカー。クリックでアノマリーからエコーを吸い上げ、防護服のエージェントを強化し、エンティティの待ち受ける深層域へ送り込む。戦果を確保するか、すべて失うか。"
   },
   {
     "id": 284850,
@@ -3472,15 +3058,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "あなたの運命が真実の愛のささやきと血で書かれている、魅惑的な伝説と魔法の世界へ足を踏み入れましょう"
-  },
-  {
-    "id": 1389200,
-    "title": "Cramped Room of Death",
-    "price": 255,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1389200/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "A puzzle adventure in close quarters! Use your spear to defeat enemies and collect treasure, but plan your moves carefully—each room has tight turns, deadly traps and no margin for error."
   },
   {
     "id": 245170,
@@ -3497,7 +3074,7 @@ const STEAM_GAMES = [
     "price": 257,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774361/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "Blasphemousは、悪夢の世界Cvstodiaを舞台に巧みなハック&スラッシュの戦闘を繰り広げる、残酷なアクションプラットフォーム・ゲームです。探索を続け、能力をアップグレードし、己の道に立ちはだかる敵の群れを無慈悲に断罪せよ。そして永遠の地獄から抜け出すのだ。"
   },
   {
@@ -3506,7 +3083,7 @@ const STEAM_GAMES = [
     "price": 257,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/11b2c1dd531149d24a276ea0abae5f05b966f781/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "未知なるアマゾン・ジャングルの極限環境を舞台にしたオープンワールドのサバイバル・シミュレーションに飛び込もう。現実のサバイバルテクニックを駆使して、クラフト、狩り、戦闘、資源収集、その場しのぎのシェルターの設置、要塞の建設などを行おう。"
   },
   {
@@ -3517,15 +3094,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": false,
     "desc": "『The Survivalists』は秘密と危険がいっぱいの冒険を楽しめるオンライン協力プレイ対応のサバイバルアクションゲームだ！『The Escapists』のサンドボックスセットを利用した世界で数々の困難に立ち向かいながら、ときにはサルたちを訓練して最後まで生き残ろう。"
-  },
-  {
-    "id": 1053710,
-    "title": "The Red Lantern",
-    "price": 257,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1053710/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "The Red Lantern is a narrative, dog sledding game about survival. You play as the Musher who, along with her team of 5 sled dogs, must find her way home. Care for your dogs, discover their stories, and learn how to navigate the unknowns of the Alaskan wilderness and prepare for your new life."
   },
   {
     "id": 1227690,
@@ -3564,15 +3132,6 @@ const STEAM_GAMES = [
     "desc": "This is a martial arts action role-playing game. The core of the game is battle-oriented, and it combines many fighting elements. If you are a player who pursues blood and is brave enough to challenge the limits, it will definitely inspire your adrenaline and bring you the best combat experience."
   },
   {
-    "id": 604330,
-    "title": "The Crown of Leaves",
-    "price": 260,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/604330/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false,
-    "desc": "Roui, a resilient city dandy, a half-educated jeweler and the author of scientific magic articles, was met with a colossal failure and must return to his homeland Latori."
-  },
-  {
     "id": 805590,
     "title": "ARMORED HEAD",
     "price": 260,
@@ -3609,6 +3168,15 @@ const STEAM_GAMES = [
     "desc": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode."
   },
   {
+    "id": 1228520,
+    "title": "[Chilla's Art] The Convenience Store | 夜勤事件",
+    "price": 262,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1228520/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "夜勤事件は、コンビニの夜勤で働く女子大生に関するJホラーゲームです。"
+  },
+  {
     "id": 9420,
     "title": "Supreme Commander: Forged Alliance",
     "price": 264,
@@ -3618,15 +3186,6 @@ const STEAM_GAMES = [
     "desc": "The last days of man are at hand.. Two years after the Infinite War the once great warring nations now lie in ruins, and humanity’s hope for a brighter future is nothing but a bitter memory. A new, seemingly unstoppable enemy, supported by the zealots of The Order, now seeks to eradicate mankind: UEF, Aeon Loyalist, and Cybran alike."
   },
   {
-    "id": 3101010,
-    "title": "ウンコテクニカ",
-    "price": 264,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101010/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "レトロネオン調のグラフィック＆クールなサウンドを堪能しながら 自動走行するウンコをジャンプさせてゴールの便器に導くスタイリッシュウンコアクション。"
-  },
-  {
     "id": 1037190,
     "title": "Shipped",
     "price": 270,
@@ -3634,24 +3193,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "海戦にはお友達をチャレンジ!!舵を取て、プッシュして、放て!! 生き残るにはスクリーンでお船を居くてランドを避けて!! 8人まで。"
-  },
-  {
-    "id": 2746910,
-    "title": "蜀末：三国血月伝",
-    "price": 270,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2746910/65a869e7e02cfe5aad7cff0458beffe55f019a33/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "蜀末：三国血月伝は、プレイヤーが蜀の将軍の役割を担うターン制のローグライク カード ゲームです。ダンジョンを探索し、宝物を集め、カードのコレクションを蓄積します。カードと宝物の独特な組み合わせを作り、さまざまな敵に打ち勝ちます。"
-  },
-  {
-    "id": 4350360,
-    "title": "釣りスタ ワールドツアー",
-    "price": 273,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4350360/2768dd4cd2526ce251b7dc51c103e0da25f87bb1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "釣りスタ ワールドツアーは、40ヵ所の釣り場、70種以上の道具、180種以上の魚を収録した釣りゲームです。 雰囲気の違う様々な場所を旅して、そこに潜む魚に出会い、釣りを楽しむことができます。"
   },
   {
     "id": 5455340,
@@ -3711,9 +3252,9 @@ const STEAM_GAMES = [
     "id": 2276980,
     "title": "FACEMINER",
     "price": 276,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2276980/33421dc3f52d0f55c495ebd8327cc39bc18ecda6/capsule_231x87_alt_assets_0_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2276980/7b5bd4ee8edca7f4e6d1841ed0b13964171186ca/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "人々の生体データを収集する闇の帝国を作り上げよ。「FACEMINER」は1999年を舞台に展開される、ハードコアスリラー・クリッカーゲームだ。あなたはデータの処理、マイニングインフラの強化を通じて、AIによる監視社会を築く導き手となる。ディストピアで不気味な物語に彩られた、異質な経営シミュレーション。"
   },
   {
@@ -3843,15 +3384,6 @@ const STEAM_GAMES = [
     "desc": "ハウスフリッパー は、ワンマンリノベチームになるユニークな機会です。廃墟となった建物を購入、修理、再建する事でセカンドライフを与え、利益を得て売りましょう！"
   },
   {
-    "id": 738520,
-    "title": "Breathedge",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738520/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "広大な宇宙を生き延びましょう！ 不死身のニワトリと共に、突然の宇宙船事故に隠された謎を解き明かすのです。 生き残って宇宙船の残骸を調査するためには、様々なツールのクラフトやビークルの運転、そして宇宙ステーションの管理さえも必要になってきます。"
-  },
-  {
     "id": 768450,
     "title": "NUTS",
     "price": 280,
@@ -3870,22 +3402,22 @@ const STEAM_GAMES = [
     "desc": "番号があなたに何をすべきかを教えさせる"
   },
   {
-    "id": 829590,
-    "title": "CryoFall",
+    "id": 1098510,
+    "title": "LOST EGG",
     "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829590/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1098510/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true,
-    "desc": "『CryoFall』は、遠い未来の忘れられた惑星を舞台にコロニーを作っていく、複数人プレイ用SFシミュレーションサバイバルゲーム。テクノロジー、農業、取引、産業、サイバネティクス、探査をはじめ、様々なことをマスターしよう！"
+    "desc": "キミドリソフトの300円シリーズ第一弾！生卵の儚さと、勇敢さを描いたハードアクションアドベンチャーゲーム。様々なステージを、切ない音楽とともに転がり抜けた先にあるフライパンを目指す。"
   },
   {
-    "id": 985830,
-    "title": "SUCCUBUS",
+    "id": 1155970,
+    "title": "Roadwarden",
     "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/985830/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1155970/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false,
-    "desc": "Become a demonic priestess of lust and use her unique skills to take revenge on your enemies. Regain your kingdom making hell tremble under your hooves! Leave no one alive if they won't bend the knee."
+    "desc": "Roadwarden is an illustrated text-based RPG that uses isometric pixel art and combines mechanics borrowed from RPGs, Visual Novels, adventure games and interactive fiction."
   },
   {
     "id": 1190000,
@@ -3929,26 +3461,8 @@ const STEAM_GAMES = [
     "price": 280,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1597400/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "あの儚くも勇敢な卵が、新たな力を手に入れて帰ってきた。 生卵の儚さと、勇敢さと、ときどき友情を描いたハードアクションアドベンチャーゲーム。 様々なステージを、切ない音楽とともに転がり抜けた先にあるフライパンを目指す。"
-  },
-  {
-    "id": 1654660,
-    "title": "En Garde!",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1654660/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "En Garde! – the swashbuckler action game! Battle graceless guards and nefarious noblemen in fast-paced fights full of spectacle. Use the environment, your wit and your blade to teach them all a lesson!"
-  },
-  {
-    "id": 1929360,
-    "title": "タンブルウィードデスティニー - 荒野を転がるあの子の宿命",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1929360/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "\"荒野とか西部劇とかで転がってるコロコロのあの子\" そう、どことなく可愛らしいあの子です。あの子がタンブルウィードです。 この作品は、タンブルウィードの宿命(さだめ)を勝手な想像で描いたタンブルライフシミュレーターです。"
   },
   {
     "id": 1955330,
@@ -3969,15 +3483,6 @@ const STEAM_GAMES = [
     "desc": "Zhao Sheng, a retired postman, has been suffering from dementia over the past years. He insists that his partner Qi Mei is waiting for him under a peach tree. Zhao Sheng’s family didn't want him to leave with any regrets and decided to go and find that peach tree he had been talking about..."
   },
   {
-    "id": 2114370,
-    "title": "たこパ サバイバル",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114370/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "タンパク質、炭水化物、脂質をバランスよく摂取して生き延びてください。 たこ焼きに入れる具材によって栄養バランスが変化します。 カロリーがオーバーするとお腹いっぱいで食べられなくなりますので、スクワットでカロリーを消費してください。"
-  },
-  {
     "id": 2144590,
     "title": "Take me, Vitaly",
     "price": 280,
@@ -3994,24 +3499,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "楽しくって創造力にあふれたパズルゲーム。ちょっとフシギなロボットとなって、トモダチにバッテリーを運ぼう。"
-  },
-  {
-    "id": 3014150,
-    "title": "1/8192",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3014150/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "仏教の曼荼羅空間で運の禅問答に挑む旅。 墓石や仏像が彩る幽玄の世界で、8192分の1の涅槃に到達せよ。"
-  },
-  {
-    "id": 3249580,
-    "title": "焼肉パーティーサバイバル",
-    "price": 280,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3249580/6c20062176bd0d82ad83ef77e797a8a76a5c7764/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "焼肉屋さんの食材だけでどれだけ生き延びられるか挑戦するゲームです。栄養バランスを考えて生き延びて、出来るだけたくさん食べてください。おなかがいっぱいになったら、スクワットでおなかを減らしてください。"
   },
   {
     "id": 3416070,
@@ -4048,6 +3535,15 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "ホロライブのドタバタかくれんぼアドベンチャー！ かわいさ全開！推しと一緒にファンを探そう！"
+  },
+  {
+    "id": 3946950,
+    "title": "Click the Button",
+    "price": 283,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3946950/322299ee17e59eafc395a1b9d023612bd7a17f87/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "Click the Buttonは、ボタンをクリックして素晴らしい報酬をもたらす宝箱を受け取るインクリメンタルゲームです。スキルを向上させて最強になりましょう。"
   },
   {
     "id": 322170,
@@ -4158,15 +3654,6 @@ const STEAM_GAMES = [
     "desc": "Multiplayer Platform Golfでゴルフアドベンチャーに飛び込もう！物理ベースのゴルフと3Dプラットフォームゲームを最大12人のマルチプレイヤーマッチで楽しもう。レベルエディターでコースを作成し共有し、Steam Workshopでコミュニティマップを探索しよう。ティーオフの時間です！"
   },
   {
-    "id": 2484160,
-    "title": "It was a human.",
-    "price": 290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2484160/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "佐賀県嘉瀬市のホテルでバラバラ殺人事件が発生した。被害者は身元不明の男性2人。容疑者は現場で糸ノコギリを手に呆然としていた女性・勇魚虎魚。軍人であるあなたは彼女を尋問し、動機と犯行方法を聞き出さなければならない"
-  },
-  {
     "id": 2704110,
     "title": "Aliya: Timelink",
     "price": 290,
@@ -4174,15 +3661,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": false,
     "desc": "The player connects to a girl in distress in space thousands of years later? How will they resolve the crisis and discover the truth? Through the mechanism of real-time synchronization, the game breaks through the dimensional wall and creates an immersive dialogue across time and space."
-  },
-  {
-    "id": 2751050,
-    "title": "clickyland",
-    "price": 290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2751050/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『clickyland』は、クリックがメインのリソースとなるタワーディフェンス集落ビルダーです。クリックでリソースを回収し、敵と戦い、村を管理していきます。ですが、毎日使えるのは20クリックだけなので、賢く使いましょう！はたして、あなたは100日目に到達できるでしょうか？"
   },
   {
     "id": 2812120,
@@ -4194,15 +3672,6 @@ const STEAM_GAMES = [
     "desc": "Clock Rogueはプレイヤーの体内時計で戦う戦闘が特徴のローグライクアクションです。 自分だけの『時計』を構築し、ハリネズミの体内を守り抜きましょう！"
   },
   {
-    "id": 2843550,
-    "title": "GhoulScrapers",
-    "price": 290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2843550/5e634780aa95b090fe2a03b7600601a7a11ce9b2/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Ghoulscrapers is a precision platformer where you play as Eggroll, the new employee at Ghoulscrapers. You owe the government one gazillion dollars and it's your job to pay the debt before it's too late!"
-  },
-  {
     "id": 3081690,
     "title": "Chromatic Conundrum",
     "price": 290,
@@ -4210,6 +3679,15 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "『Chromatic Conundrum』は、光を操作して解いていく一人称視点のパズルゲームです。さまざまな色を組み合わせ、影を作り出して、得体の知れない世界を照らしながら進んでいきましょう。"
+  },
+  {
+    "id": 3228180,
+    "title": "Click Mage",
+    "price": 290,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3228180/129e09c08bc95bf118c8769e661ea401a0f78c6f/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "『Click Mage』はユニークな2D素材集め・建設ゲーム。美しいドット絵グラフィックで描かれたのどかな孤島で素材を採掘・加工し、クリックパワーのアップグレードや建設を堪能しよう。"
   },
   {
     "id": 3247500,
@@ -4228,15 +3706,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "タピるお茶屋は、タピるお茶屋を経営しながら管理する、ほのぼのとしたホラーゲームです。タピオカティーを作り、お客さんに提供し、メニューを広げていきましょう。"
-  },
-  {
-    "id": 3912370,
-    "title": "BEERCRUSH",
-    "price": 290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3912370/23fef3317c4213b9d5b6d08968975799dadc310f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "Enter the world of John Beer in this psychotic, fast-paced roguelike where you drink beer to stay alive! Dash as fast as you can through unique and crazy worlds to break the vicious cycle. So what are you waiting for!? LIVE LIFE. EVERY GOLDEN MINUTE OF IT!"
   },
   {
     "id": 4152840,
@@ -4264,15 +3733,6 @@ const STEAM_GAMES = [
     "overwhelming": false,
     "ja": true,
     "desc": "夏の海辺を舞台に、ジグソーパズルで一枚一枚の写真を復元し、さまざまな女の子との出会いと会話を解放していくゲームです。ライトなパズル＋恋愛シミュレーションで、複数ヒロインに加え、フルボイスに対応しています。"
-  },
-  {
-    "id": 4372000,
-    "title": "Flower Survivors",
-    "price": 290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4372000/1edd7e0de047dcc457c8cc2b4d65cf93a290c0bf/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "美少女ヒーローたちと共に、無限に押し寄せる敵から生き残るハイパーカジュアル・アクションRPG、それが『Flower Survivors』です。"
   },
   {
     "id": 80360,
@@ -4329,33 +3789,6 @@ const STEAM_GAMES = [
     "desc": "Kukoro: Stream chat games is a collection of +20 games, from 2D shooters to tactical RPG mini-games, with a high engage for your Twitch community. You and your audience will be able to play with you in real time receiving the individual relevance they deserve, growing your channel day by day."
   },
   {
-    "id": 1734070,
-    "title": "東方紅夜狂宴 ~Red Empress Devil.",
-    "price": 294,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1734070/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "「東方紅夜狂宴 ~Red Empress Devil.」は、弾幕シューティング系ローグライクアクションゲームです。紅魔館を舞台に幻想郷の住人たちが暴れまわる！"
-  },
-  {
-    "id": 4632100,
-    "title": "PLACE TO FIT",
-    "price": 294,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4632100/455fb2c4d9afc8de2deaf18c42284a8e4c88e3f7/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "『PLACE TO FIT』は、片付け・収納をテーマにした物理パズルゲームです。 あなただけのアイデアで、限られたスペースにすべてのモノを収めましょう。 向きや重ね方を工夫すれば、思いがけないモノまでぴったりフィット！"
-  },
-  {
-    "id": 5355280,
-    "title": "Only Luck",
-    "price": 294,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5355280/11c61129767dbe860204401bb87ed253a8a6cf76/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "サイコロ5個がすべて6？確率は7776分の1。それが10分の1になったら？『Only Luck』はピクセルアートのサイコロクリッカー。クリックで投げる力をため、最大9個のサイコロを振り、1100種類のレアな役を集めてプレステージチップを稼ごう。テーブルを強化し、幸運のルーレットを回し、ルールをねじ曲げて、ありえない出目を当たり前にしよう。"
-  },
-  {
     "id": 1304680,
     "title": "Voidigo",
     "price": 295,
@@ -4406,7 +3839,7 @@ const STEAM_GAMES = [
     "price": 297,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374040/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "ひと回り大きくなったワールドで冒険！住み慣れた世界を離れて、Portal Knightsの未知なるファンタジーの世界へ踏み出そう！このアクション満載の工作系アドベンチャーを、奇妙で3Dなサンドボックスの世界を、友達と一緒にプレイしよう。冒険を工作、英雄を作成、究極のPortal Knightsになろう！"
   },
   {
@@ -4442,7 +3875,7 @@ const STEAM_GAMES = [
     "price": 298,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/232090/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true,
+    "ja": false,
     "desc": "In KILLING FLOOR 2, players descend into continental Europe after it has been overrun by horrific, murderous clones called Zeds that were created by rogue elements of the Horzine Corporation. 6-player Co-Op & 12-player VS Zed-slaughtering mayhem."
   },
   {
@@ -4464,21 +3897,12 @@ const STEAM_GAMES = [
     "desc": "2329年のニューヨークを舞台にした、ディストピアの世界へようこそ。そこでは永遠の命の代償を誰かが支払わなくてはならない。このインタラクティブなノワールストーリーで、刑事のジェームズ・カラとして高度な技術を駆使して捜査を進めながら、あらゆるリスクを背負い、この都市の支配層を狙うシリアルキラーを追いかけろ。"
   },
   {
-    "id": 2508940,
-    "title": "神話構想スターノート",
-    "price": 298,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508940/7027a0dffd9f5402685aea8d06dfdda7eeb4150f/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "『STARNAUT』は簡単操作ローグライクアクションゲーム！8つの武器を装備し、無限に現れる敵を倒し続けろ！15分～30分の1プレイで地球再生、目指してます！マウス、キーボード、コントローラーに対応。"
-  },
-  {
     "id": 451340,
     "title": "Gold Mining Simulator",
     "price": 299,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/451340/fea3cd5b8bcea0709481c67297a1d6a7ce053e1a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "金鉱夫になろう。熱心に作業をし、地中深くまで採掘し、この世界を探検しよう。あなたはアラスカで最も裕福な人間になることができるでしょう。様々な専門的なの機械を使い、多くのゴールドを見つけよう。"
   },
   {
@@ -4527,15 +3951,6 @@ const STEAM_GAMES = [
     "desc": "最期の時が近づき、はるか遠く、激しい嵐の中にそびえる巨大な城。コミュニケーションを活用するcoopアドベンチャーで城に潜む闇の真実を暴き出そう。"
   },
   {
-    "id": 785780,
-    "title": "OF MICE AND SAND -REVISED-",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/785780/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "銀河のさいはて。サバクの惑星に生きるネズミたち。移動要塞サバクフネにのりこんで。めざせ！まぼろしの黄金郷！！"
-  },
-  {
     "id": 945360,
     "title": "Among Us",
     "price": 300,
@@ -4572,40 +3987,13 @@ const STEAM_GAMES = [
     "desc": "兄弟で楽しい冒険にでかけて、夢の世界を探索して、魔法の生物と仲良くなりましょう。想像の世界の中で迷ってしまったトトとギャルは、パズルを解いて家に帰らなければなりません。この気まぐれなパズルアドベンチャーゲームは、まるでアニメをプレイしているかのような気分にさせてくれます！"
   },
   {
-    "id": 1683370,
-    "title": "Blocky Dungeon",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1683370/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "A weird mix of block-placing puzzle and roguelike, where you build a dungeon and explore it at the same time! Defeat enemies, clear lines and collect loot. Explore the different dungeons, complete quests and try to survive as long as you can!"
-  },
-  {
     "id": 1785150,
     "title": "Friends vs Friends",
     "price": 300,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1785150/90a887c1038fd0d3510e79d024e929743f88cbf6/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "銃撃戦とデッキ構築を組み合わせた、乱戦必死の対戦型オンラインシューティングゲーム。キャラクターを選び、カード型の装備をアレンジして、魂をかけた戦いに挑め！"
-  },
-  {
-    "id": 1877650,
-    "title": "Zero Orders Tactics",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1877650/e875564599d8c6e12df2ff90b5a4caa190e1163d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "🌋⚔ ターン制のパズルストラテジーで、あなたは神です。ユニットを操作するのではなく、戦場を操作します！地形を操作し、ユニットを入れ替え、命令を一切出さずに彼らが戦いに勝利するのを見守りましょう！ ランダムな要素は一切なく、すべてが予測可能です。戦場は変化し続けます。あなたの一手ごとに。"
-  },
-  {
-    "id": 2690610,
-    "title": "XELAN FORCE",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2690610/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "FC実機同等のサウンド、色数も制限し、現代のゲームの表現を極力排除した、8BIT風縦スクロールシューティングゲームです。 オフェンスタイプとディフェンスタイプで変わるプレイ感、キャラバンモード、隠しアイテム探しなど、何度も楽しんでいただけるゲームを目指しました。"
   },
   {
     "id": 2698780,
@@ -4613,7 +4001,7 @@ const STEAM_GAMES = [
     "price": 300,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2698780/4a9e09d2dc1a9493f7425ae8e36555cd4ce67dbe/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "オープンワールドで夢の家を計画、設計、建築、装飾しよう。壁を壊し、レイアウトをスケッチし、屋内や庭を隅々まで作り、飾り付けよう。オープンワールドで、一人でも、最大4人の友だちとでも、リノベーションに取り組もう。ハンマーを手に、夢の家を作り始めよう！"
   },
   {
@@ -4635,24 +4023,6 @@ const STEAM_GAMES = [
     "desc": "やあ、Terry Cavanaghだよ！ 僕の名前はDicey Dungeons、Super Hexagon、VVVVVVとかのゲームで見覚えがあるかもしれないね。今回は、これまでに僕が作った「その他もろもろ」を紹介するよ！"
   },
   {
-    "id": 2876250,
-    "title": "神無迷路",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2876250/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "世界と隔絶した地下の研究施設、蘇生したかつての幼なじみ、閉鎖環境での連続殺人。神の気配もない深淵、迷路のごとく交錯し拡がる平行世界。幻のような幸せへの扉、何処にあるでしょうか。"
-  },
-  {
-    "id": 3205000,
-    "title": "異変麻雀",
-    "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3205000/a2f37fbcabe0be12c7e6f73d4a1c02899fd87a5e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "---あなたは永遠に続く奇妙な麻雀から脱出することができるか 『異変麻雀』は、麻雀中に起こる「異変」を見逃さない様に対局を行う「異変」を指摘する局と、 特殊な状況下であがりきることができるかを問われる「麻雀パズル」の局を攻略していく麻雀ゲームです。 「異変」を指摘する局は、 鳴いているのにリーチしている、対面からチーしているなど「異変」を見つけたら問題のある副露牌や捨て牌をクリックで指摘しましょう。 「麻雀パズル」の局は、 「あがるか流局で進行」等のクリア条件が提示されるので、適切な鳴きや打牌選択を行いクリア条件を満たせるように局を進めましょう。 どちらも適切に対処できなければ東一局へ逆戻り。"
-  },
-  {
     "id": 3522640,
     "title": "Saga & Seeker",
     "price": 300,
@@ -4662,13 +4032,13 @@ const STEAM_GAMES = [
     "desc": "物語を消費する側から、物語を生み出す側へ。『Saga & Seeker』は、好きなキャラクターとの物語を何度でも生み出せる「物語錬成ゲーム」。あなたの書き込んだ文章がそのまま物語の一部になる、想像力で遊ぶ没入型エンターテインメントです。"
   },
   {
-    "id": 4081900,
-    "title": "7つの腐ったオレンジ",
+    "id": 4368560,
+    "title": "タンポポは耐える。",
     "price": 300,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4081900/7ae3a2d4b29342eeaeffece7225a267401ad88f7/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4368560/82574c04c566cffaaa83cf815235b0b72da4b7f8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true,
-    "desc": "乱子と友人のアストリッドは、学園のクリスマスコンサート直前に楽譜が紛失した事件の調査を依頼されます。事件解決の鍵を握る7人の容疑者に、時間切れになる前に素早く質問をしてみましょう！"
+    "desc": "道端に生を受けたど根性タンポポ。彼（彼女）は、日々光合成し、様々な試練に耐えながら必死に生きる。 彼（彼女）は、雨ニモマケズ、風ニモマケズ、雪ニモ夏ノ暑サニモマケヌ。彼（彼女）は、時には猫に襲われる。時には人間に襲われる。しかし彼（彼女）は、くじけずに耐えて、生き抜く。そして、彼（彼女）は綿毛となってふわふわと風に揺られて空に旅立つ。これはタンポポライフシミュレーションアドベンチャー。"
   },
   {
     "id": 20920,
@@ -4676,17 +4046,8 @@ const STEAM_GAMES = [
     "price": 302,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20920/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
-    "desc": "未知なる混乱の時が来た。強大な勢力同士が力を求めて激しくぶつかり合う。北方諸国は戦に備え戦力を動員するが、それでも残忍な陰謀を止めるには数が足りない。"
-  },
-  {
-    "id": 212680,
-    "title": "FTL: Faster Than Light",
-    "price": 303,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/9eb97114b0c5b54ddf16393f28646ff3cb813a9f/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true,
-    "desc": "「宇宙船シミュレーション型ローグライクゲーム」である本作は、栄光と苦い敗北に満ちた、予測不可能な銀河の冒険に、プレイヤーを誘います。"
+    "desc": "未知なる混乱の時が来た。強大な勢力同士が力を求めて激しくぶつかり合う。北方諸国は戦に備え戦力を動員するが、それでも残忍な陰謀を止めるには数が足りない。"
   },
   {
     "id": 307690,
@@ -4730,7 +4091,7 @@ const STEAM_GAMES = [
     "price": 304,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1525700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "Tavern Masterは、中世の酒場を経営するゲームです。小さな部屋、わずかなテーブルとベンチから始めて、厨房、客室、忠実なスタッフなどを備えた巨大な酒場へと成長させていきましょう！"
   },
   {
@@ -4752,15 +4113,6 @@ const STEAM_GAMES = [
     "desc": "Staffer Rebornは、1960年代のアメリカが舞台である超能力推理ゲームです。 死と蘇生のループに陥った超能力者、そして彼の依頼を受けた探偵の話を描きます。"
   },
   {
-    "id": 2708450,
-    "title": "Oh Deer",
-    "price": 308,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708450/05246c36533ac8f83615d451fe3408e99b3fd358/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "ハンター1人、最大4人の友達がシカに変装しています。 このスリリングなかくれんぼゲームでは、すべての動きが最後かもしれません。 あなたは群れに紛れるか、目立ちますか？ オー、シカ..."
-  },
-  {
     "id": 552500,
     "title": "Warhammer: Vermintide 2",
     "price": 309,
@@ -4775,8 +4127,17 @@ const STEAM_GAMES = [
     "price": 309,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "WRCは、オフロード・シミュレーションゲームの人気シリーズです。最新作は、これまで以上にリアルなゲーム体験と豊富なコンテンツを誇ります。3つの新しいラリー、35個の新しいスペシャルステージ、カスタム選手権の作成、一から再設計されたエンジン音。"
+  },
+  {
+    "id": 790740,
+    "title": "チックタック：二人のための物語（Tick Tock: A Tale for Two)",
+    "price": 310,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/790740/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "二人が迷い込んだのは、時計じかけの奇妙な世界。時計の針が進むにつれ、より複雑になる暗号を解読しここから生きて脱出しなければならない。手分けして手掛かりを探し、話し合って組み合わせよう。意思疎通が二人の命運を握る鍵。必要なのは二つのデバイス、そして音声通話手段だけ。"
   },
   {
     "id": 1297160,
@@ -4786,15 +4147,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "愛する人に傷つけられた時、あなたはどうしますか？手放すことについての古典的なラブストーリー。"
-  },
-  {
-    "id": 2844700,
-    "title": "ドキドキAI尋問ゲーム 完全版",
-    "price": 311,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2844700/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "話題の対話式AI「ChatGPT」を本格活用した短編尋問ゲーム！ あなたは【有能な警察官】となり、殺人事件の容疑者である【AI】を尋問します。尋問の言葉はあなたの自由。【AI】の反応は「ChatGPT」がリアルタイムに生成します。"
   },
   {
     "id": 1140270,
@@ -4842,6 +4194,15 @@ const STEAM_GAMES = [
     "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting and quests with choice & consequence."
   },
   {
+    "id": 248390,
+    "title": "Craft The World",
+    "price": 315,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248390/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false,
+    "desc": "Craft the World は、Dungeon Keeper、Terraria、Dwarf Fortress の要素を取り入れたユニークなサンドボックス戦略ゲームです。ランダム生成された世界を探索し、ドワーフの要塞を建設し、資源を集め、必要なアイテム、武器、そして防具を作り出します。 あなたは少数のドワーフ族を指揮し、特定の場所を掘る、敵のクリーチャーを攻撃する、家や他の建物を建てるという命令を与えます。ドワーフたちを適切に食事を与え、衣服を提供し、世界の敵との戦いでは魔法で支援しなければなりません。最初はドワーフが一人しかいませんが、経験値が増えるにつれてドワーフの数は急速に増加します。"
+  },
+  {
     "id": 2112520,
     "title": "her tears were my light",
     "price": 315,
@@ -4849,15 +4210,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "タイムとスペースのラブストーリー"
-  },
-  {
-    "id": 2276930,
-    "title": "Chillquarium",
-    "price": 315,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2276930/9883ab0d3d26d8d0bb55bc0ec0058b1393ed2403/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "Chillquariumはゆったりくつろいでプレイできる放置型ゲーム。現実時間と共に成長する魚を買い、育て、売るとお金が稼げます。ゲームを進め、レアでエキゾチックな魚や超レアな魚をコレクションし、シンプルな初心者向け水槽を思い描く夢の水槽に改造しましょう！"
   },
   {
     "id": 3872710,
@@ -4901,17 +4253,8 @@ const STEAM_GAMES = [
     "price": 316,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3913270/01b0a5f43c7c84656c4f3494a9efddad9719692c/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false,
+    "ja": true,
     "desc": "Slimewardは、プレイヤーが村を建設・強化し、英雄を募集して、ある日家の前に現れたモンスター「スライム」を倒す放置ゲームです。"
-  },
-  {
-    "id": 3957810,
-    "title": "Beghost",
-    "price": 316,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3957810/9e71e08efd21e23eabb34cca32789a4fef591e7a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false,
-    "desc": "BEGHOST is a narrative-heavy 2D action-adventure game set in the bowels of a haunted dungeon. Uncover the dungeon's darkest secrets with your ghost girl companion Bee, as you navigate your way through enemies, traps, and more, in a desperate attempt to escape!"
   },
   {
     "id": 4450800,
@@ -4941,15 +4284,6 @@ const STEAM_GAMES = [
     "desc": "this is a game about magnifying horses."
   },
   {
-    "id": 4733520,
-    "title": "TRUE LOVE'S CURSE",
-    "price": 316,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4733520/af41202e1b6d0767cb83c0769e8c145c12d74985/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "呪いをかけながら物語を楽しむ異世界ノベルゲーム。魔法のお店の店長になって真実の愛のキスでしか解けない呪いをかけよう！"
-  },
-  {
     "id": 5245810,
     "title": "ForgeTax",
     "price": 316,
@@ -4975,15 +4309,6 @@ const STEAM_GAMES = [
     "overwhelming": true,
     "ja": true,
     "desc": "うっかり坤坤の巣に入り込んでしまったあなた、そこには非常に恐ろしい悪魔坤坤がいて、獲物を驚かせるのが大好きです。部屋に異変を感じたら、すぐに逃げ出してください。"
-  },
-  {
-    "id": 4652340,
-    "title": "Cloudrooms",
-    "price": 318,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4652340/cb743f9af4b8bd08fcc08fc542d30d8560bbf328/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "雲の上に浮かぶ廊下に閉じ込められた。突き当たりに扉があるこの廊下で、その扉を開けるたびに待ち受ける環境を探索し、異常を見つけ、警報を使い、ループを断ち切れ。"
   },
   {
     "id": 1292940,
@@ -5022,24 +4347,6 @@ const STEAM_GAMES = [
     "desc": "Cat Bait — かわいいピクセルグラフィックスのカジュアルゲーム。 餌猫を操作し、敵を避け、猫の仲間のユニークな能力を活用しましょう。"
   },
   {
-    "id": 3177970,
-    "title": "バイオウィーバー",
-    "price": 319,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3177970/3ed6b3d528f1781795f711d59cf225155e130d54/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "バイオウィーバー』は、トレジャーハンティングとキャラクターメイキングをメインコンテンツとしたRPGゲームです。このゲームでは、基本的なプログラミングロジックを使ってスキルを深くカスタマイズできるだけでなく、クラフトシステムを使ってさまざまな属性や機能を持つ器官を深く作り上げることができます"
-  },
-  {
-    "id": 3955660,
-    "title": "Dangerous Mountain Together",
-    "price": 319,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3955660/a5c229e0a19013924a767f3d79590defc7467e34/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true,
-    "desc": "Team up in this chaotic 2-4 player co-op car adventure! Navigate dangerous mountain roads while tethered together, pulling each other back from disaster. Climb steep hills, survive wild weather, and reach the top without tumbling into the abyss!"
-  },
-  {
     "id": 730820,
     "title": "The Curse of Monkey Island",
     "price": 320,
@@ -5076,6 +4383,15 @@ const STEAM_GAMES = [
     "desc": "パッチーズは初めて行われる犬猫合同授業デーに引っ張り出された！ 彼に必要なのは忌々しい首輪を外していくつか騒ぎを起こすことだ！ 彼は犬と猫が仲良く過ごせると証明するのか、それともこれをPurrfect Apawcalypseにしてしまうのか？"
   },
   {
+    "id": 1913670,
+    "title": "メタルブラック™ Sトリビュート",
+    "price": 320,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1913670/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "ニューロンを集めてビームをレベルアップ！エネルギー解放！！圧倒的演出の横スクロールシューティング『メタルブラック』の家庭用バージョンがオンラインランキングを搭載して復活。2人同時プレイ可能！"
+  },
+  {
     "id": 3114010,
     "title": "CAPTURED",
     "price": 320,
@@ -5085,36 +4401,13 @@ const STEAM_GAMES = [
     "desc": "家の中の終わりのない廊下に閉じ込められ、部屋が次第に見慣れないものに感じられてくる。違いを見つけ、異常現象を記録し、邪悪な存在から離れていよう。"
   },
   {
-    "id": 3926770,
-    "title": "ウィッチリング",
-    "price": 320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3926770/179f91c72713d0cce1a24c0e6fe0b22c1d96f0f1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 378540,
-    "title": "The Surge",
-    "price": 322,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/378540/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1927720,
     "title": "Monument Valley",
     "price": 322,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1927720/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1133590,
-    "title": "Stilt Fella",
-    "price": 325,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ありえない環境と幻想的なパズルのなかで、沈黙の姫アイダと一緒に赦しの旅に出かけましょう。瞑想的で心安らぐこのパズルゲームのなかでモニュメントを操作し、進化する道を創ることで、超現実的で新しい神秘的な世界を探索してください。"
   },
   {
     "id": 33100,
@@ -5122,15 +4415,8 @@ const STEAM_GAMES = [
     "price": 327,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33100/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 3193730,
-    "title": "Seek",
-    "price": 327,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3193730/fbd3a3e0d81dc2c27d7fb0eb15fa9365c9868b39/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false,
+    "desc": "The endless darkness and the somber, long passages of a military complex have become the abode of evil, thousands of blood-thirsty creatures fill its offices, storehouses and mysterious laboratories. About 1,000 monsters on each map, showing up to 100 monsters simultaneously on one playing screen."
   },
   {
     "id": 4513480,
@@ -5138,7 +4424,8 @@ const STEAM_GAMES = [
     "price": 327,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4513480/933357e8526a37eba2e64700dd19238cf859475d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "Jump jump jump as much as you can in this silly 1-button Rogue-Like about skipping rope! Power up your jump ropes to help Scarlet jump higher, survive longer, and reach absurdly high scores! boing boing boing boing boing boing boing boing"
   },
   {
     "id": 1306750,
@@ -5146,7 +4433,8 @@ const STEAM_GAMES = [
     "price": 328,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1306750/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "苏醒之时，他正处于昏暗的木屋之中。自己的身份、过去的经历，全都无法想起。很快，他发觉自己正处于一个异常的空间，到处都是谜题和陷阱，还有一些古怪的居民。在前行的途中，也不断与同样被困在此处的人成为了同伴。道路的前方，是救赎，还是绝望？这是一个围绕着“诅咒”与“救赎”的故事。"
   },
   {
     "id": 1355090,
@@ -5154,7 +4442,8 @@ const STEAM_GAMES = [
     "price": 328,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1355090/7c02d644b8572063f54ce868256dd42fe10d48a3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『RAILGRADE』は、地球外の植民地で鉄道を利用して資源を輸送し、産業を発展させる経営シミュレーション。インフラ崩壊後の惑星の管理者として、工業生産を回復させる任務を担おう。"
   },
   {
     "id": 2653790,
@@ -5162,7 +4451,8 @@ const STEAM_GAMES = [
     "price": 329,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2653790/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あなたは無限に続く地下通路に閉じ込められている。 周囲をよく観察し、「８番出口」まで辿り着こう。"
   },
   {
     "id": 2903560,
@@ -5170,23 +4460,8 @@ const STEAM_GAMES = [
     "price": 329,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2903560/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 33230,
-    "title": "Assassin's Creed 2",
-    "price": 330,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 335420,
-    "title": "ルナティックドーン 前途への道標",
-    "price": 330,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/335420/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あなたは永遠に走り続ける電車に閉じ込められている。 周囲の異変に注意しながら、脱出する方法を見つけよう。"
   },
   {
     "id": 1004770,
@@ -5194,7 +4469,8 @@ const STEAM_GAMES = [
     "price": 330,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004770/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Maiden & Spell （メイデン・アンド・スペル）とは、空中魔法少女弾幕対戦ゲーム。 Maiden（少女）を選び、Spell（魔法）を使いこなし戦え！"
   },
   {
     "id": 285740,
@@ -5202,7 +4478,8 @@ const STEAM_GAMES = [
     "price": 333,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285740/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Kitty Powers’ Matchmaker is a hilarious dating simulator with a difference. Manage your own matchmaking agency with the guidance of your fabulous boss, drag queen diva Kitty Powers!"
   },
   {
     "id": 1061090,
@@ -5210,7 +4487,8 @@ const STEAM_GAMES = [
     "price": 335,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1061090/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Jump Kingで、超難関チャレンジのプラットフォームに挑戦しよう！超ホットベイビーの伝説を求め、慎重に上を目指せ。ジャンプ一回のミスで、とんでもない結果が待っている…"
   },
   {
     "id": 1557740,
@@ -5218,7 +4496,8 @@ const STEAM_GAMES = [
     "price": 335,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1557740/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "Roundsはプレイするごとに激しさを増していく、1対1のローグライト・シューティングゲーム。各ラウンドの負けプレイヤーは、より対抗できるビルドを作るための巧妙なアップグレードを解放できます。"
   },
   {
     "id": 22330,
@@ -5226,7 +4505,8 @@ const STEAM_GAMES = [
     "price": 336,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22330/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "パブリッシャーアップデート - これは2009年にリリースされた『Elder Scrolls IV: Oblivion Game of the Year Edition』のプロダクトページです"
   },
   {
     "id": 1765350,
@@ -5234,7 +4514,8 @@ const STEAM_GAMES = [
     "price": 336,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1765350/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "你知道候鸟吗？候鸟有夏候鸟和冬候鸟之分。夏候鸟就是「春天来北方，秋天去南方」的鸟，他们一年四季都生活在很温暖的环境里，而冬候鸟……则是春天就飞向北方，飞到又远又冷的地方生活，冬季才返回的鸟。尽管它们可能会在同一个地方各自度过一生中一半的时光——却从来没有机会在一起。"
   },
   {
     "id": 2682270,
@@ -5242,7 +4523,8 @@ const STEAM_GAMES = [
     "price": 336,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2682270/a7bcf18cbc770874c11047b253a6b3fc912711ab/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Pight は、マインクラフトのレッドストーンシステムにインスパイアされたミニマルなパズルゲームです。ピストンや様々な種類のブロックを駆使して、明かりを灯すことを目指します。約10レベルごとに追加される新しいギミックにより、奥深いパズル体験を楽しむことができます。"
   },
   {
     "id": 4581880,
@@ -5250,15 +4532,8 @@ const STEAM_GAMES = [
     "price": 336,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4581880/fc49f25d8548978738158dfe19ba084e955c0f16/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5641170,
-    "title": "Idle Isle",
-    "price": 336,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5641170/af28363fcc57afcbf624583aa6aa7460590b405d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "🌐 言語不要 【規則は絶対。破れば即、＂死＂】無人の雑居ビルからの脱出を目指す、一人称視点の短編脱出デスゲーム。ランダムに変化する規則を絶対に守り抜き、ギミックを突破して脱出せよ。"
   },
   {
     "id": 5685030,
@@ -5266,7 +4541,8 @@ const STEAM_GAMES = [
     "price": 336,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5685030/f4a1ae542389178ec1cfe3f50c6b7d874872fa04/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "こんな週末を過ごしたいと思ったことはありませんか？ 新品の画面の保護フィルムを無限にはがしたり、歯の間に溜まった歯石を取る。汚れたカーペットを勢いよく洗い、モヒカンをバリカンで剃る。枝豆から豆を取り出し、退職届を上司にたたきつける。ドパガキファイナルフラッシュは、そんな瞬間だけを70以上のモードに詰めた、待てない人のための子守唄です。"
   },
   {
     "id": 239140,
@@ -5274,7 +4550,8 @@ const STEAM_GAMES = [
     "price": 337,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/2f76ff4a0212ecf8d7a2096f91cd2a0e9235e3ee/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "血肉に飢えたゾンビがはびこるポストアポカリプスの世界で、一人称視点のオープンワールド・アクションサバイバルゲームに飛び込もう。未知のウイルスの蔓延により崩壊した都市を探索しよう。物資をあさって武器を作成し、無数の感染者に立ち向かえ。"
   },
   {
     "id": 246620,
@@ -5282,7 +4559,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246620/6360836e806dacf895d368663da4bb7c626bb661/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Plague Inc: Evolved は高度な戦略と恐ろしくリアルなシミュレーションのユニークな組み合わせです。病原体が患者第1号に感染しました。あなたは致命的かつグローバルな伝染病を進化させることによって人類の作り出す難関を越えながら、人類の歴史に終末をもたらさなければなりません。"
   },
   {
     "id": 261030,
@@ -5290,7 +4568,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261030/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "The Walking Dead: Season Two continues the story of Clementine, a young girl orphaned by the undead apocalypse. Left to fend for herself, she has been forced to learn how to survive in a world gone mad."
   },
   {
     "id": 274190,
@@ -5298,7 +4577,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274190/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Broforce』は激しいアクションが特徴的な横スクロールのラン＆ガンゲームだ。過剰な武力行使を専門とする資金難の強力な準軍事組織の指揮を執れ！"
   },
   {
     "id": 311690,
@@ -5306,7 +4586,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311690/ad1f0b1866199c2e5f3b4ee900f419c31f9e7348/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "幾多の挑戦者たちが挑んでは命を落とした迷宮、ガンジョン。最深部に眠る究極の秘宝「過去を始末する銃」を手に入れるため、今日もヒーロー達は立ち上がる…自らの過去を塗り替えるために。コミカルでハードな弾幕シューティング系ダンジョン探索ゲーム！"
   },
   {
     "id": 323190,
@@ -5314,7 +4595,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/45bfdc7f6b60b2acab44cc96c488f938219c42fd/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Frostpunkは初の社会サバイバルゲームです地球上に最後に残った街の指導者として、その市民とインフラを管理することが求められます。社会の存続を確かなものとするために、どのような決断を下すのか？岐路に立たされた時、どのような選択をするのか？その中で、あなたは何者となるのか？"
   },
   {
     "id": 552620,
@@ -5322,7 +4604,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552620/8cd236f1e3598533111e269fd7d3fc3a48d83075/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "ATOMは、古典的なRPGやゲームブックに影響を受けた、オールドスクールのロールプレイングゲームです。"
   },
   {
     "id": 611760,
@@ -5330,7 +4613,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611760/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Survive through four days at the end of the world in this post-apocalyptic point-and-click thriller where your choices could keep you alive... or not."
   },
   {
     "id": 635260,
@@ -5338,7 +4622,17 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/635260/e5bb4ea22789e95a47b658fc4f6eefd0e2847780/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "CarX Drift Racing Online is your chance to immerse yourself in the real world of drifting. Get together with friends, tune your car and burn some tires!"
+  },
+  {
+    "id": 673880,
+    "title": "Warhammer 40,000: Mechanicus",
+    "price": 340,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false,
+    "desc": "〈帝国〉の最も活発、かつ強い権力を持つ組織の一つ、帝国技術局(アデプトゥス・メカニカスを指揮しよう。貴方の決断が部隊の運命、ひいては〈帝国〉の運命を決定づける。はたして貴方は＜万機神：オムニシア＞の祝福を受けることができるだろうか。"
   },
   {
     "id": 683320,
@@ -5346,15 +4640,26 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Grisは人生での辛い体験によって、自分自身の世界に迷い込んでしまった1人の女の子です。"
   },
   {
-    "id": 913060,
-    "title": "Jet Lancer",
+    "id": 809230,
+    "title": "Unity of Command II",
     "price": 340,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/913060/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/809230/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false,
+    "desc": "Unity of Command II is the sequel to one of the most critically acclaimed strategy games of all time; a game critics called 'the perfect gateway' into computer war games."
+  },
+  {
+    "id": 910880,
+    "title": "Mad Tower Tycoon",
+    "price": 340,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/910880/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "Design your own skyscraper with more than 100 Floors. Rent offices, apartments or shops and build a financially lucrative skyscraper. Build cinemas, bars or a theater to satisfy your visitors and create an effective transport system with elevators and stairs."
   },
   {
     "id": 997010,
@@ -5362,7 +4667,17 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/997010/c4fae841f9d6551766104dacdb661f1e17801f1d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Brighton にようこそ！このアメリカの架空の都市で 警察に所属し、 警察官としての日々を体験してみましょう。"
+  },
+  {
+    "id": 1063580,
+    "title": "Aeon's End",
+    "price": 340,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1063580/0bc290da8992c7addcec27bc811c9450c696cefc/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false,
+    "desc": "Deck building with a twist! Lead a team of mages against the Nameless in this magic-based card battle game and save the city of Gravehold!"
   },
   {
     "id": 1122340,
@@ -5370,7 +4685,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1122340/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": false,
+    "desc": "理想のレストランを建築し、運営しましょう！ メニュー、仕入れ、装飾、スタッフ、設備、客…それに忘れちゃいけないのが、そう、料理！レストランで日々を過ごし、ミシュランガイドで賞を受賞しましょう。"
   },
   {
     "id": 1144770,
@@ -5378,7 +4694,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144770/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "『Sludge Life』は、ヘドロに囲まれて汚染された島をブラブラと自由に探検するオープンワールド形式のアクションゲームだ！自分の地位と名声を示すためにヘドロに覆われた島を歩き回ろう！"
   },
   {
     "id": 1282730,
@@ -5386,7 +4703,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282730/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true,
+    "desc": "死神が無限のループへと世界を投げ入れ、命あったものは終わることのない混沌へと落ちていった。敵や建造物、環境を配置する不思議なカードデッキを手にして、勇敢なヒーローと共にループ世界を冒険しよう。"
   },
   {
     "id": 1659040,
@@ -5394,7 +4712,17 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/cf7f4c04996da0d9576ea493ba78ed9c032c3d59/capsule_231x87_alt_assets_17.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "究極の暗殺者の世界に飛び込もう。HITMAN 暗殺の世界には、メインキャンペーン、コントラクトモード、エスカレーション、エルーシブターゲット・アーケード、そしてローグライク作品をイメージしたゲームモード HITMAN: Freelancerを含むHITMAN、HITMAN 2、HITMAN 3のすべてが収録されています。"
+  },
+  {
+    "id": 2361340,
+    "title": "Friends World",
+    "price": 340,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2361340/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true,
+    "desc": "カカオ フレンズ ディフェンス ゲームが VR でリリースされました。 FRIENDSの多彩なスキンやVRディフェンスゲームを楽しもう！"
   },
   {
     "id": 2478970,
@@ -5402,7 +4730,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/f927574d6540b84ccb18922e46d85865bb8d6799/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "愛をこめて忠実再現されたオリジナル版ララ・クロフトの冒険を、追加されたチャレンジモードと共に堪能しよう"
   },
   {
     "id": 5076510,
@@ -5410,7 +4739,8 @@ const STEAM_GAMES = [
     "price": 340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5076510/1a9d2edbc484757838d2624a98565026a5e1a024/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "モンむすたちを集めて、育成して、バトル！モンむす同士の組み合わせとスキル修得で、最強のチーム編成を目指そう！非同期対戦モード「オートバトルラッシュ」では、他プレイヤーが登録したチームに挑むことも可能！"
   },
   {
     "id": 493490,
@@ -5418,15 +4748,8 @@ const STEAM_GAMES = [
     "price": 342,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493490/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 421660,
-    "title": "Harmonia",
-    "price": 343,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421660/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "ja": true,
+    "desc": "City Car Driving は、現実感の強い自動車運転シミュレーターです。ゲームをしながら、実際交通に似たような環境に入って、様々な道路条件の中で自動車運転の基本的なスキルが身に付けられます。"
   },
   {
     "id": 3001200,
@@ -5434,7 +4757,8 @@ const STEAM_GAMES = [
     "price": 344,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3001200/4816968a42f357c8207c102c7b0fa545b4e608c2/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "反乱レースはシングルプレイのスピードランドライブ・プラットフォーマーだ。チャラ男を捧げ、車でパルクールさながらの大胆なスタントを楽しもう。"
   },
   {
     "id": 362890,
@@ -5442,15 +4766,8 @@ const STEAM_GAMES = [
     "price": 345,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362890/43d771edf0b80b27d7e0b52e05f6ac3ac903fc11/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 393520,
-    "title": "Iconoclasts",
-    "price": 345,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/393520/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『ハーフライフ』を再び体験しよう。"
   },
   {
     "id": 423580,
@@ -5458,7 +4775,8 @@ const STEAM_GAMES = [
     "price": 345,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/423580/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Project Highrise is a skyscraper construction and management sim..."
   },
   {
     "id": 518790,
@@ -5466,7 +4784,17 @@ const STEAM_GAMES = [
     "price": 345,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/14e6519b249755697f33e37102f49a0d4f255ac6/capsule_231x87_alt_assets_13_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あなたの行動一つひとつに反応してくれるダイナミックなオープンワールドで、本格的なハンティングゲームを体験しましょう。獲物を追跡し、予測不能な状況に備えながら、一人またはフレンドと一緒に狩りを極めましょう。"
+  },
+  {
+    "id": 1796220,
+    "title": "Laika: Aged Through Blood",
+    "price": 345,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1796220/d0cea11c4f9c0218a15fe99b5ec2c0453ddab1ca/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false,
+    "desc": "『Laika: Aged Through Blood』は、西部の荒野を舞台に繰り広げられる\"モーターヴァニア\"。終末をむかえ荒野と化した世界で、侵略を受けている種族がいた。これはその種族、そして母親であり戦士でもあるコヨーテの果てしない復讐の物語。"
   },
   {
     "id": 792710,
@@ -5474,7 +4802,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/792710/ffc7700a2a844dd4d6410deb0eec37aa37c50fda/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "プラットフォーマー式ゲームメーカー、レベルヘッドで自分のレベルを作り、プレイし、そして共有して競い合いましょう。レベルエディターが持つ深く直感的なシステムで挑戦的なレベルを作成し、それらを世界中に共有してフォローを獲得しましょう！"
   },
   {
     "id": 1500740,
@@ -5482,7 +4811,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1500740/06347bdc38c73f3f3d13cbd12878150ac829e8e2/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Have you ever wanted to be a snail? Now you can be! Explore the vast Snearth with snail friends! Join monthly Snail Parties! MMOS (Massive Multiplayer Online Snails)! BECOME a snail (in a simulation)!"
   },
   {
     "id": 1921900,
@@ -5490,7 +4820,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1921900/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "For every action, there is a reaction... For every choice, a result... Dive deep into your subconscious as you wander the halls of The Testing Chamber & join hundreds of thousands of other players in one of the biggest & most successful social experiments ever performed."
   },
   {
     "id": 1942280,
@@ -5498,7 +4829,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/6165a15f07dda4b755fd1b29aefd411710318119/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Brotatoは、トップダウン アリーナ シューターのローグライトです。一度に最大6つの武器を駆使してポテトを操作し、エイリアンの大群を撃退していきます。さまざまな特性とアイテムから選択して、自分だけのビルドにし、助けが来るまで生き残りましょう。"
   },
   {
     "id": 2678990,
@@ -5506,15 +4838,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2678990/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2702490,
-    "title": "TETRACHROMA",
-    "price": 348,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2702490/b2c624f059b13854914ec239c4c6bb473492a5cb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true,
+    "desc": "おいでませ、みなみ通りへ！ 自分だけの町なみを作れる、カジュアルでのんびりした経営シミュレーションです！ 建物をアンロック&カスタマイズしたり、村のみんなにめいっぱいたのしんでもらえる場所を作ってクエストをこなし、通りに愛をあふれさせましょう！"
   },
   {
     "id": 3044030,
@@ -5522,7 +4847,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3044030/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "古いイングリッシュパブに閉じ込められている。脱出を試みながら異常を発見し、ぞっとする物語を解き明かせ。終わりのないループに生き残りながら恐怖に立ち向かえ、「ザ・テンベルズ」の無限ループを生き延びろ。"
   },
   {
     "id": 3087650,
@@ -5530,7 +4856,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087650/4f97eecb70c401ca39a99cecbb7e7699583e8d03/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "みんなヒーローになれます！猫を救う活動の一員となり、里親探しを応援しましょう！どんな猫にも愛されるチャンスがあるはずです❤️"
   },
   {
     "id": 3191050,
@@ -5538,15 +4865,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3191050/3a98bd9ea6a6fc6004ed10f8710bc0b9cbf423e7/capsule_231x87_alt_assets_10.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3503440,
-    "title": "Astro Prospector",
-    "price": 348,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3503440/36f89b6019d1916eaac060e691a88cf740d4fb1d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "A BRAZILIAN BOOMER SHOOTER GAME MADE USING THE ID TECH 2 ENGINE! SHOOT, JUMP, EMBARK ON A JOURNEY THROUGHOUT THE STATE OF RIO DE JANEIRO, HELL AND EVEN HEAVEN! SAVE BRAZIL!"
   },
   {
     "id": 3596670,
@@ -5554,23 +4874,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3596670/1f2411159261fe5629fcc99004bf3795619d0508/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3659180,
-    "title": "？？がつくった映画館",
-    "price": 348,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3659180/f0b27d4071c8502ef14fd7bb0f75f1e374c82fe1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3949730,
-    "title": "打炮的女孩",
-    "price": 348,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3949730/ae34e93a1ffc8d435cb86bb00bfac6ef8599b401/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ハムスターによく似た殲滅兵器「もちお」を育てて国を守る、終末国土防衛アドベンチャー。撫でて育てて迫りくる敵を撃破し、やさしい終末世界を戦い抜きましょう。"
   },
   {
     "id": 4298880,
@@ -5578,7 +4883,8 @@ const STEAM_GAMES = [
     "price": 348,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4298880/a4b4bd3099801146a4b4a71bbb78a402899c974e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Timber Rush は、すべての一振りがアップグレード、混沌、そして莫大な数値へと爆発する高速インクリメンタル・ローグライトです。"
   },
   {
     "id": 3570370,
@@ -5586,7 +4892,8 @@ const STEAM_GAMES = [
     "price": 349,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3570370/8ed4403f7b8171b4f3500898b9790c027680c122/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "借り物の魔法を宿す、声なき小さな存在。囁き返す一軒家。誤って言問えば、こちらの名を呼ぶ何かが目覚めるかもしれない。"
   },
   {
     "id": 301300,
@@ -5594,7 +4901,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301300/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "They came without warning, squawking menacingly, their ruffled feathers darkening the sun. Invading intergalactic chickens, out to punish humanity for our oppression of their earthly brethren. Now they're back, and they're having Earth for dinner!"
   },
   {
     "id": 353090,
@@ -5602,7 +4910,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/353090/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Chicken Invaders puts you at the forefront of a battle against invading intergalactic chickens, bent on revenge for our oppression of Earth chickens. This time, the chickens have hatched a devious plan to block out sunlight and freeze Earth to death!"
   },
   {
     "id": 361420,
@@ -5610,7 +4919,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/7d4b9d3d63fba4a91535a30dc636e98ba81b7f28/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "まるで本当に触っているようなユニークなやり方で新しい不思議な世界を体験し、粘土を手でこねるかのように環境自体を変化させましょう。基地を建設し、リソース管理をマスターし、生産ラインを自動化し、ソロで、またはフレンドと一緒に宇宙のミステリーを解き明かしましょう。"
   },
   {
     "id": 541570,
@@ -5618,7 +4928,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/541570/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": true,
+    "desc": "義顔の少年が主人公の、不穏な冒険譚。不可解な連続殺人事件をきっかけに、サールと3人の友人たちは町全体を覆う邪悪な存在に気づいてしまう。"
   },
   {
     "id": 732430,
@@ -5626,7 +4937,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/732430/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "Superflight is an intense, easy to learn wingsuit game with an infinite number of beautiful procedurally generated maps. A great game to relax for half an hour and chase your latest highscore!"
   },
   {
     "id": 1146370,
@@ -5634,15 +4946,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1146370/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 2313160,
-    "title": "闇鍋人狼",
-    "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2313160/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false,
+    "desc": "Master of Magic is a classic, one of the most popular strategy games of the 90s. It is a 4X fantasy strategy game that allows you to play as an extremely powerful wizard, leading your troops and overcoming your magical opponents."
   },
   {
     "id": 2442060,
@@ -5650,7 +4955,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442060/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "各チャンネルには異なる悪夢が存在し、それらを体験、探索して住民が失踪した小さな町で何が起こったのか真実を明らかにするホラーチャンネル閲覧ゲームです。"
   },
   {
     "id": 2442460,
@@ -5658,7 +4964,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/13946bdc9a3de7aa03e83b180f824084899ed876/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "ダイスが運命を左右する、人間味と感動に満ちたSF世界が舞台のRPG。あなたは脱走したアンドロイド。その身体には故障を抱え、首には賞金をかけられ、過去の記憶も一切ない。船を手に入れ、仲間を見つけ、依頼をこなしながら、広大な〈スターワードベルト〉を旅して生き抜こう。"
   },
   {
     "id": 2722200,
@@ -5666,7 +4973,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2722200/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『Sugar,sugar,sugarcoat』は、学園が舞台の恋愛シミュレーションノベルゲームです。少女たちと交流を重ね、愛を得ましょう。そしてあなたはその愛を、愛しの悪魔に捧げなければなりません。"
   },
   {
     "id": 2923230,
@@ -5674,31 +4982,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2923230/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2979780,
-    "title": "さよ",
-    "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2979780/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3060170,
-    "title": "Chained in the Backrooms",
-    "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3060170/82504223d2e0c6788f16dfde090e24419f3cc67a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3165210,
-    "title": "Vtuberにクソコメを送るタイピングゲーム",
-    "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3165210/a3573d6bac00424f386d6be948acb7a8b7ecdc58/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true,
+    "desc": "Rules & Rodentsはネズミの主人公を捕まえた悪者のトラップや仕掛け逆手に取って城の脱出を目指す迷宮入り必須のパズルアドベンチャーゲームです！ルールを支配するパワーを使って敵や環境を利用して城から脱出しましょう！"
   },
   {
     "id": 3282210,
@@ -5706,15 +4991,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3282210/59d0ef617f6270ba140bc523ca0c76ebc5170c87/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3489670,
-    "title": "The Happyhills Homicide 2: Out For Blood",
-    "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3489670/592ce302593fec7c612eb875cad3aaee9742b18c/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "ja": true,
+    "desc": "この列車は19世紀経由、21世紀行きです。ご乗車の際はクリックをお願いします。列車は9両編成で、それぞれの時代を表す車両となっております。火にご注意ください。発車時間が近づいておりますので、火から離れてお待ちください。"
   },
   {
     "id": 3946740,
@@ -5722,7 +5000,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3946740/2887687174ef72d40c995002505834d92aa6b426/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "A candy alchemist finds a candy golem in her basement workshop..."
   },
   {
     "id": 4038320,
@@ -5730,7 +5009,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4038320/e64004df69e932be7ece4071562418e9804b58d6/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "カードをめくって金を稼ぎ、手札を強くし、新デッキを買い、強力なアップグレードを解放し、新しいカードを見つけ出すユニークなインクリメンタル放置クリッカー。あなたは道化師を倒してカーニバルから脱出できるか？"
   },
   {
     "id": 4484100,
@@ -5738,15 +5018,17 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4484100/cc9c6f4cb39cc4d590824a84655fc4dbc05137f4/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「麻雀」を一から学ぶ体験型学習ゲーム！麻雀を全く知らない人にオススメ！とららと一緒に麻雀のルールを1つずつゆっくり学んでいこう！"
   },
   {
-    "id": 4489770,
-    "title": "Orbitmine",
+    "id": 5163250,
+    "title": "呪ショッピング",
     "price": 350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4489770/5db94d5203a5ce49333f0c150a386c4b4f81edf2/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5163250/9f35803efba478c2a47aebe78f08e5b0bb12d050/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "主人公が大手通販サイト『NOROIショッピング』で買い物を楽しんでいると、段々と奇妙な商品たちが並び始める。その商品のことを調べていくと、とある事件の全貌が見えてくる…"
   },
   {
     "id": 5292590,
@@ -5754,7 +5036,8 @@ const STEAM_GAMES = [
     "price": 350,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5292590/e33cbebead951585396a74ddb93908ebc9432985/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "あなたは長い眠りから目覚めたロボット。『PW7A』と名付けられたこのゲームは、それ以外がなにもわからないところからスタートします。プレイヤーのひらめきを力に変えて道を切り開く、小規模2Dドット絵パズルアドベンチャー。"
   },
   {
     "id": 370360,
@@ -5762,7 +5045,8 @@ const STEAM_GAMES = [
     "price": 355,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/370360/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": false,
+    "desc": "TIS-100 is an open-ended programming game by Zachtronics, the creators of SpaceChem and Infinifactory, in which you rewrite corrupted code segments to repair the TIS-100 and unlock its secrets. It’s the assembly language programming game you never asked for!"
   },
   {
     "id": 730840,
@@ -5770,7 +5054,8 @@ const STEAM_GAMES = [
     "price": 355,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730840/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Make burgers, shakes and more in this exciting food-making game that has been enjoyed by millions of fans everywhere."
   },
   {
     "id": 730870,
@@ -5778,7 +5063,8 @@ const STEAM_GAMES = [
     "price": 355,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730870/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "Make tasty food items to serve hungry customers in this fast-paced food making game!"
   },
   {
     "id": 1801110,
@@ -5786,7 +5072,8 @@ const STEAM_GAMES = [
     "price": 355,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1801110/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "『違う冬のぼくら』は2人プレイ専用のパズルアドベンチャーゲームです。プレイヤーはそれぞれ家出をした2人の少年となり、協力して壁を乗り越え、「どこか遠く」を目指します。旅を通して友達と一緒に、あの日の友情を取り戻しに行きましょう。"
   },
   {
     "id": 1425000,
@@ -5794,7 +5081,8 @@ const STEAM_GAMES = [
     "price": 356,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1425000/24e47e9112b09ee2f48e8deb48aed7426e390299/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": true,
+    "desc": "「エンドレス アリス」は、Rogueliteのランダム要素とライトなRPG育成が特徴のゲームです。プレイヤーは異なる戦闘スタイルを持つキャラクターを選んで冒険し、ランダム要素を組み合わせて自分を強化していきます。一人でのプレイも可能ですが、最大4人での協力プレイにも挑戦できます。"
   },
   {
     "id": 412020,
@@ -5818,7 +5106,23 @@ const STEAM_GAMES = [
     "price": 358,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/978300/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 3744080,
+    "title": "Mining Merchant",
+    "price": 359,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3744080/cf5055642f16ae05d6cc108d3bb7e2bca4bc0ef1/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 4082750,
+    "title": "Log Riders",
+    "price": 359,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4082750/875ae577ddce983789a129f0eccfcfbffda997bd/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 6000,
@@ -5845,6 +5149,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 460630,
+    "title": "Trouble Witches Origin - Episode1 Daughters of Amalgam -",
+    "price": 360,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460630/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 487430,
     "title": "KARAKARA",
     "price": 360,
@@ -5853,34 +5165,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1121780,
-    "title": "Astria Ascending",
+    "id": 1473350,
+    "title": "(the) Gnorp Apologue",
     "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121780/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1667320,
-    "title": "PRODUCER 2021",
-    "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1667320/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2015240,
-    "title": "Dwarven Realms",
-    "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2015240/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2265190,
-    "title": "Tactics Greed",
-    "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2265190/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1473350/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -5889,22 +5177,6 @@ const STEAM_GAMES = [
     "title": "孔雀の神女",
     "price": 360,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2616200/4137ddd7eb4ccc13934184ab7251e20ad7b7aa73/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3847100,
-    "title": "アイアイ喫茶店",
-    "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3847100/6a18e7d356953f983bd532c65effcf6f5a418da7/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4630030,
-    "title": "PieceMonsters",
-    "price": 360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4630030/66e4338ea504527568538bea76a722c71c86185f/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -5949,11 +5221,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 348550,
-    "title": "GUILTY GEAR XX ACCENT CORE PLUS R",
-    "price": 370,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/348550/capsule_231x87.jpg",
-    "overwhelming": true,
+    "id": 4413290,
+    "title": "The Poker Saint",
+    "price": 369,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4413290/bdd8eeae977434a097f46c68ef1412e3466c8ef1/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": true
   },
   {
@@ -5963,14 +5235,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 545060,
-    "title": "バレットソウル - インフィニットバースト -",
-    "price": 370,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/545060/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 628770,
@@ -5989,10 +5253,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2131800,
-    "title": "Gimmick! Special Edition",
-    "price": 370,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131800/capsule_231x87.jpg",
+    "id": 1299400,
+    "title": "Understand",
+    "price": 371,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1299400/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6005,12 +5269,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4656060,
-    "title": "マイ・プラネット─MOON CHILD─",
+    "id": 4438540,
+    "title": "リミットレスサバイバー",
     "price": 371,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4656060/a530074f34207edae5c8b67d6b46fd8617496e06/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4438540/aa6e9956f5ec855126e25ef3ce5d3c30ea71c59a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 597220,
@@ -6021,19 +5285,19 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1477170,
-    "title": "帝国の崩壊",
-    "price": 372,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1477170/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1794680,
     "title": "Vampire Survivors",
     "price": 374,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/6f2de6d6936990a96ab082be0b89136d137df13e/capsule_231x87.jpg",
     "overwhelming": true,
+    "ja": true
+  },
+  {
+    "id": 4661070,
+    "title": "HANDS OVER",
+    "price": 374,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4661070/56201bf39ebb698bd429ca26dd7477a1175addb8/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": true
   },
   {
@@ -6058,14 +5322,6 @@ const STEAM_GAMES = [
     "price": 375,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3441280/17e4dbb42b1a5edb3c7e5f0f464eb48dbe6d975f/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 378750,
-    "title": "さよなら海腹川背",
-    "price": 376,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/378750/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -6109,27 +5365,19 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4083190,
+    "title": "トルービズの秘薬師",
+    "price": 376,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4083190/a2c44d73b7ef873a47fc1729131fb4b55953ce3e/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 4327530,
     "title": "ギルド探求団へようこそ！",
     "price": 376,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4327530/461834ef2e6326452902234c42f066bee7c464de/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 4485850,
-    "title": "古銭プッシャー外伝",
-    "price": 376,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4485850/ebfc53dfba60ac193c4146df7b519bae5e341ede/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1356180,
-    "title": "麻雀 和 -Nagomi-",
-    "price": 377,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1356180/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -6179,14 +5427,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47780/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 843260,
-    "title": "The Bard's Tale Trilogy",
-    "price": 380,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/843260/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 914710,
@@ -6258,7 +5498,7 @@ const STEAM_GAMES = [
     "price": 385,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 699170,
@@ -6298,7 +5538,7 @@ const STEAM_GAMES = [
     "price": 385,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283400/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1515210,
@@ -6314,7 +5554,7 @@ const STEAM_GAMES = [
     "price": 385,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240080/644f9143d83cc37f500943ef759feda213a8a3c8/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2798600,
@@ -6325,18 +5565,18 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2853730,
-    "title": "スカル アンド ボーンズ",
-    "price": 385,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/db7a2515a3860aa3cb772cfb4fa00a69359469a7/capsule_231x87_alt_assets_4.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3054610,
     "title": "アーティファクトシーカー",
     "price": 385,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3054610/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 5329940,
+    "title": "SCROLLS: Tidy up the Library of Olympus!",
+    "price": 385,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5329940/89d28ca4d34d3678fb655d210d7f77aa6dee4e77/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6378,7 +5618,7 @@ const STEAM_GAMES = [
     "price": 390,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/704270/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1262540,
@@ -6386,7 +5626,7 @@ const STEAM_GAMES = [
     "price": 390,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262540/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1684350,
@@ -6437,10 +5677,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 908990,
-    "title": "鋼鉄のヴァンパイア",
+    "id": 302710,
+    "title": "BlazeRush",
     "price": 392,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/908990/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302710/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6451,14 +5691,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1226530/capsule_231x87_japanese.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 1260810,
-    "title": "東方華彩乱戦2",
-    "price": 392,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260810/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 1456880,
@@ -6477,10 +5709,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4960800,
-    "title": "なかったことに",
-    "price": 392,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4960800/975d387db1b9e22a6c7d6c6f0ef1108e24638612/capsule_231x87_japanese.jpg",
+    "id": 3972320,
+    "title": "Loot Loop",
+    "price": 393,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3972320/2b4af6a7ee31e0ff34e4af4dbbf98ac5cdc14830/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6514,7 +5746,7 @@ const STEAM_GAMES = [
     "price": 395,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/71250/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1173830,
@@ -6586,7 +5818,7 @@ const STEAM_GAMES = [
     "price": 396,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 209000,
@@ -6610,30 +5842,6 @@ const STEAM_GAMES = [
     "price": 396,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368340/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 725270,
-    "title": "Necrobarista",
-    "price": 396,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/725270/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2257840,
-    "title": "アリーナー・ストーリー ～盗賊と姬骑士編～",
-    "price": 396,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2257840/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3084910,
-    "title": "Jelly Troops",
-    "price": 396,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3084910/0b1aab13d18ea3b2818a6f06213f5a69cce59c77/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -6641,14 +5849,6 @@ const STEAM_GAMES = [
     "title": "Alice's Gaze",
     "price": 397,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4529120/5ec8aced8e9a5a9a280617a87abdd61587f6820b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4951260,
-    "title": "バナナキングダム",
-    "price": 397,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4951260/ac575b11e4a191c4e1e28be6b08637461e06f4d0/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6701,18 +5901,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1042670,
-    "title": "Orangeblood（オレンジブラッド）",
+    "id": 2166690,
+    "title": "Savage: Ultimate Boss Fight",
     "price": 399,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1042670/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1124080,
-    "title": "勇者よ急げ！Brave's Rage",
-    "price": 399,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1124080/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2166690/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6757,12 +5949,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1013750,
-    "title": "Legal Dungeon",
+    "id": 1080020,
+    "title": "Electrician Simulator",
     "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1013750/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1080020/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1262560,
@@ -6770,7 +5962,7 @@ const STEAM_GAMES = [
     "price": 400,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262560/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1337010,
@@ -6785,14 +5977,6 @@ const STEAM_GAMES = [
     "title": "ECHOLOCAUTION",
     "price": 400,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1545250/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1622350,
-    "title": "偽猫物語",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622350/d51ae16f9d1cdb9610b1506af9dbeb3dcfcbf4b8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -6821,14 +6005,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2825530,
-    "title": "Beholder: Conductor",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2825530/333aaec4f5cabc88f26a23281031431b5ba27dc0/capsule_231x87_alt_assets_4.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2837950,
     "title": "花輪少年",
     "price": 400,
@@ -6837,26 +6013,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2841740,
-    "title": "Your letter has been rejected.",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2841740/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3097560,
     "title": "Liar's Bar",
     "price": 400,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3097560/de5fadeac50760c4cb15ccd0d2b14a8662f00b75/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3176060,
-    "title": "Emissary Zero",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3176060/6261008c24d4d83788ff7c14415e92aeb03d4514/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -6885,14 +6045,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3701370,
-    "title": "おじいちゃん!ごはんつくって!",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3701370/b97d97b9341ee977d676f595354ced748ef550dc/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4053520,
     "title": "Holo vs Robo",
     "price": 400,
@@ -6901,27 +6053,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4981040,
-    "title": "恐怖夜話 第二夜",
-    "price": 400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4981040/e96c76c6dfeb7a3603e8ec3ea3cf932dd14d08ff/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5044770,
     "title": "デスゲームの報告書",
     "price": 400,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5044770/fdf7b0e64120e666b77adbbe823e29a6b4f9d078/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 4478640,
-    "title": "バックパック・ダンジョン",
-    "price": 402,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4478640/233d99c91c90b188fe973db32b172191178b70e6/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -6957,14 +6093,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1281790,
-    "title": "SHEEPO",
-    "price": 404,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1281790/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 318130,
     "title": "Doom & Destiny",
     "price": 405,
@@ -6973,26 +6101,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2834490,
-    "title": "不香の花 - Snow Flower",
-    "price": 405,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2834490/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3509770,
     "title": "片腕のザリガニ - one-armed crayfish",
     "price": 405,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3509770/03d010f0dff27e93a2eed5967e020060351659e9/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4800570,
-    "title": "二万分の一の雨粒達 - One in 20,000 raindrops",
-    "price": 405,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4800570/a20469555b15c2a2f15d4ac094e8deb172050f46/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -7029,14 +6141,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3216200,
-    "title": "恐怖の森　森淵",
-    "price": 406,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216200/cad13bb12f194631817ac03aedad45136c426b5e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3376990,
     "title": "カブトパーク",
     "price": 406,
@@ -7049,22 +6153,6 @@ const STEAM_GAMES = [
     "title": "The Test: Reality Check",
     "price": 406,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3447410/f90cc48f016fa779e9c085f95dfc915d1f080657/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 4005560,
-    "title": "Maktala: Slime Lootfest",
-    "price": 406,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4005560/92157730f0221fa1e04b8219fe71c8c437d96920/capsule_231x87_alt_assets_0.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 325120,
-    "title": "Notch - The Innocent LunA: Eclipsed SinnerS",
-    "price": 408,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/325120/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
   },
@@ -7106,14 +6194,6 @@ const STEAM_GAMES = [
     "price": 410,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814370/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1032670,
-    "title": "FOCUS on YOU",
-    "price": 410,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1032670/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -7125,42 +6205,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1115690,
-    "title": "Yes, Your Grace",
-    "price": 410,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1115690/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1338770,
     "title": "Sniper Ghost Warrior Contracts 2",
     "price": 410,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1338770/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1418570,
-    "title": "Zen Trails",
-    "price": 410,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418570/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1953520,
     "title": "WRC Generations – The FIA WRC Official Game",
     "price": 410,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1953520/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 850320,
-    "title": "PHOGS!",
-    "price": 412,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850320/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -7178,13 +6234,13 @@ const STEAM_GAMES = [
     "price": 414,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221680/84e612e826e79c986f3f61bdc5dba8b4dc000a04/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
-    "id": 239160,
-    "title": "Thief",
-    "price": 415,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239160/capsule_231x87.jpg",
+    "id": 337000,
+    "title": "Deus Ex: Mankind Divided",
+    "price": 416,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -7269,14 +6325,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3389860,
-    "title": "Puff Love Story",
-    "price": 418,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3389860/79b8c9a8b7c67f0f9d457e59cfeac043e347f3a1/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 22320,
     "title": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
     "price": 420,
@@ -7285,26 +6333,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 506500,
-    "title": "Party Panic",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/506500/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 559650,
     "title": "Witch It",
     "price": 420,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/559650/6baf92066c6d4bc759b5f00f5f50c3c4a9a05692/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 651670,
-    "title": "Star Renegades",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/651670/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -7349,14 +6381,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2134770,
-    "title": "SteamWorld Build",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2134770/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2179170,
     "title": "A Tower Full of Cats",
     "price": 420,
@@ -7381,6 +6405,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3384190,
+    "title": "TrickShot Simulator",
+    "price": 420,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3384190/b9984cbeffc630e17df103b9f67f617cb2c07f89/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 3401490,
     "title": "Replicube",
     "price": 420,
@@ -7389,36 +6421,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3598690,
-    "title": "Pachinko Farm",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3598690/b00b350a384d0001eeea1af9058f34b9947bc43f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3670740,
-    "title": "Burgle Supply Company",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3670740/38fbf8a4d4bf01c5de9d492a2669a19a4f789a57/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4971300,
-    "title": "Touhou Smash",
-    "price": 420,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4971300/b811f118320e0e704a19d2b282d28cf6b9f76ad9/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5132020,
     "title": "インターネット4",
     "price": 420,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5132020/9d44b3eecad2f3563c5d7b0ba62c533b10de895c/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 5487150,
+    "title": "弾薬山盛り AMMO DUMP",
+    "price": 420,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5487150/6873624658dbd88cd83b336e72b2a11909fe6544/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 3948120,
@@ -7429,18 +6445,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3095550,
-    "title": "フォルスモール",
+    "id": 3742700,
+    "title": "TheDowsing / ダウジング",
     "price": 423,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3095550/7c284aed2e77fba50f70d9b5888504c310963077/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4507500,
-    "title": "Socks Pair Up",
-    "price": 423,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4507500/cc87388c98736bedc83c46965031d01a1cfd2940/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3742700/858d4787d43022e5166bdea757f0d820bbc5a9ab/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -7450,14 +6458,6 @@ const STEAM_GAMES = [
     "price": 424,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3584920/fe49d0fff45f9bce4d37ebe76508ef019d5fed43/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 5163750,
-    "title": "デスゲームシミュレーター",
-    "price": 424,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5163750/5623c7dc592a496b938e599dafd0530f726b6bce/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -7509,20 +6509,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 742250,
-    "title": "OPUS 魂の架け橋",
-    "price": 425,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742250/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 871930,
     "title": "GLADIABOTS: AI Combat Arena",
     "price": 425,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/871930/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1237730,
@@ -7546,7 +6538,7 @@ const STEAM_GAMES = [
     "price": 425,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1445790/ce67a56e968fc26fb8de1647458a025904d0e51b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1529640,
@@ -7557,12 +6549,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4774170,
-    "title": "Aerolicious",
+    "id": 2237970,
+    "title": "Outpath",
     "price": 425,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4774170/405cf1edce9c7db3665bcb8f82b795de4edba325/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237970/be1328d0d27373aa5b5dcdc2a8dfe8eaf6f74124/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2826180,
@@ -7571,22 +6563,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2826180/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 3502910,
-    "title": "古城サンピネルの66の懺悔",
-    "price": 429,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3502910/98158f16b030ae43e68c91b6319b976eab830863/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 640820,
-    "title": "Pathfinder: Kingmaker — Enhanced Plus Edition",
-    "price": 430,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/640820/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 1222730,
@@ -7605,22 +6581,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1321230,
-    "title": "殺戮の天使 Episode.Eddie",
-    "price": 432,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1321230/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 5636340,
-    "title": "Life Ruckus",
-    "price": 432,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5636340/3c3c8ee519e39ee611f322237d1b52fd07fdb201/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 965820,
     "title": "沉睡的法则 Things as They Are",
     "price": 434,
@@ -7637,20 +6597,28 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2738990,
-    "title": "Node Farm",
-    "price": 434,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738990/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 262060,
     "title": "Darkest Dungeon®",
     "price": 435,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/262060/ab08721cad650a1a7aa2e57f9bdf318b71c43c38/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
+  },
+  {
+    "id": 1130620,
+    "title": "[Chilla's Art] Aka Manto | 赤マント",
+    "price": 435,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1130620/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 1225560,
+    "title": "Unravel",
+    "price": 435,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225560/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 1225570,
@@ -7693,6 +6661,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3029570,
+    "title": "戦車兄弟",
+    "price": 435,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3029570/43d22bedfb4ecda5b9a032f35ed7a9f2d6da4761/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 3070380,
     "title": "スペースウィル",
     "price": 435,
@@ -7714,7 +6690,7 @@ const STEAM_GAMES = [
     "price": 437,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394510/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1882500,
@@ -7733,20 +6709,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 208200,
-    "title": "DOOM 3",
-    "price": 440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208200/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 239820,
     "title": "Game Dev Tycoon",
     "price": 440,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
+  },
+  {
+    "id": 638650,
+    "title": "Sword Art Online Re: Hollow Fragment",
+    "price": 440,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638650/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 948740,
@@ -7797,36 +6773,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4553880,
-    "title": "ミリオンキューブ",
-    "price": 440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4553880/5a33c29c0bac764ed8b1615c572d7e82b553b874/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4729160,
     "title": "Ren：久遠島ワラベウタ連続殺人備忘録",
     "price": 440,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4729160/17d9c73e2b49f435c4235f9d1f7bc01c88e37e4a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 5292500,
-    "title": "ゆめみるサクラの卒業式",
-    "price": 440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5292500/8ea905b94be0e15302035af2008c9bd00f149d41/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 238090,
-    "title": "Sniper Elite 3",
-    "price": 442,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238090/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 204360,
@@ -7861,20 +6813,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 547360,
-    "title": "BREAK ARTS II",
+    "id": 752470,
+    "title": "CINERIS SOMNIA",
     "price": 444,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/547360/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752470/e6ae3a62a947738174826231cb0c2f37ff82deac/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 1088790,
-    "title": "Rebel Inc: Escalation レーベル・インク：エスカレーション",
-    "price": 444,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088790/7b83fd04b55c0e59fedb7e35f7a5b3c2508125bc/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 283640,
@@ -7921,14 +6865,6 @@ const STEAM_GAMES = [
     "title": "アリスのデスクトップアドベンチャー",
     "price": 448,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4828800/edf66f4b7968f1cc4d6367922e040dae7b2eb146/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5667730,
-    "title": "Debtbound: Pay the Chest",
-    "price": 448,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5667730/cf333a13f8bf6df13c14db367775e3692d9e02e9/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -7997,14 +6933,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1033950,
-    "title": "Lamentum",
-    "price": 450,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1033950/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1149460,
     "title": "ICARUS サバイブイカルス",
     "price": 450,
@@ -8018,7 +6946,7 @@ const STEAM_GAMES = [
     "price": 450,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1179080/ea8c28edfcace31b14ebd786fecbad7eca686fe7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1195070,
@@ -8058,7 +6986,7 @@ const STEAM_GAMES = [
     "price": 450,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1883260,
@@ -8067,30 +6995,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1883260/cf2141bb820678b36e301b769050cf74899be8e6/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 2346570,
-    "title": "浮生の歌",
-    "price": 450,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2346570/af0cdfb26476b04aed146815a94d6e62d9616c1b/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3363270,
-    "title": "ねこねこ釣り日記",
-    "price": 450,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3363270/2b595790045eac6980e2233c600c6d28efe1b1d7/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3444650,
-    "title": "Mosaic of the Strange",
-    "price": 450,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3444650/0f335751ec4b4d225d5fa6de25d4d00523e24c9d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 3774440,
@@ -8117,6 +7021,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5212790,
+    "title": "えびバトル",
+    "price": 450,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5212790/56324d910c1af993d766654c01e112040cc944cb/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1055540,
     "title": "A Short Hike",
     "price": 451,
@@ -8130,6 +7042,14 @@ const STEAM_GAMES = [
     "price": 452,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4211860/fb59fdaff8d86aa0042e5e518f34cc244a8bae83/capsule_231x87.jpg",
     "overwhelming": true,
+    "ja": true
+  },
+  {
+    "id": 774861,
+    "title": "Project Winter",
+    "price": 454,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774861/c635cf54c2a54561d61fca578115b2295f0478bc/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": true
   },
   {
@@ -8165,20 +7085,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3270920,
-    "title": "のりきれ！雛ちゃんスタンプ",
+    "id": 2683150,
+    "title": "Ale & Tale Tavern",
     "price": 455,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3270920/979f50fd5843321d80809cb8ea4ab9ad3609616b/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2683150/1ae28c376e828bfbce1a5f7ba44cbe5664c11b45/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 762930,
-    "title": "Supipara - Chapter 2 Spring Has Come!",
+    "id": 427680,
+    "title": "ツヴァイ！！",
     "price": 456,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/762930/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427680/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 965580,
@@ -8186,7 +7106,7 @@ const STEAM_GAMES = [
     "price": 456,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/965580/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1059990,
@@ -8210,7 +7130,15 @@ const STEAM_GAMES = [
     "price": 458,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225540/11024d449f8ada784d47a22a81e4a57c871cc663/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 751500,
+    "title": "TINY METAL",
+    "price": 458,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/751500/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 1720850,
@@ -8218,14 +7146,6 @@ const STEAM_GAMES = [
     "price": 458,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1720850/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 4216670,
-    "title": "指先農園",
-    "price": 458,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4216670/24287b89a940da465181b5df1243c5c27bd12cd7/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -8245,10 +7165,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4930980,
-    "title": "Garage: Tidy Up!",
+    "id": 4935510,
+    "title": "Cellar Keeper",
     "price": 458,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4930980/323702f5b70732c926801e43f5529aced131dcbb/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4935510/1b827fca2892d01f49432e8cd7c18855362bdc68/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8266,7 +7186,7 @@ const STEAM_GAMES = [
     "price": 459,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2140020/1b5d5d05582caa0d83e996efc5eed0885f7f50cc/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 57300,
@@ -8282,7 +7202,7 @@ const STEAM_GAMES = [
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228280/1de91fbf7df828dbc58208973fd2810920d1bcff/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 257350,
@@ -8301,12 +7221,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 359510,
-    "title": "Tangle Tower",
+    "id": 408410,
+    "title": "X-Morph: Defense",
     "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359510/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/408410/9dc47c9fa99c2f0a95f6fd9a28c5b92965672c4b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 466300,
@@ -8341,14 +7261,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 574720,
-    "title": "Little Big Workshop",
-    "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/574720/96be68f62a4fcf87dee30f6e41744648352910ec/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 632470,
     "title": "Disco Elysium - The Final Cut",
     "price": 460,
@@ -8381,12 +7293,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 711540,
+    "title": "Lonely Mountains: Downhill",
+    "price": 460,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/711540/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 894020,
     "title": "Death's Door",
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/894020/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 953490,
@@ -8394,13 +7314,21 @@ const STEAM_GAMES = [
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/953490/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1015920,
     "title": "Ynglet",
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1015920/477c4e6d2495cf70984354baac8b72614c760154/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 1193340,
+    "title": "Zelter",
+    "price": 460,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1193340/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8413,26 +7341,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1449500,
-    "title": "Bassmaster® Fishing",
+    "id": 1371720,
+    "title": "Card Shark",
     "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449500/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1815230,
-    "title": "Summum Aeterna",
-    "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815230/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1823710,
-    "title": "ゆけむり温泉郷",
-    "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1823710/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1371720/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8442,13 +7354,13 @@ const STEAM_GAMES = [
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1847240/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 1912750,
-    "title": "テラ メモリア",
+    "id": 1889740,
+    "title": "ペーパートレイル Paper Trail",
     "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912750/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1889740/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8493,14 +7405,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2705480,
-    "title": "Nonogram 3D : Mega Puzzle",
-    "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2705480/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2943280,
     "title": "Dustland Delivery",
     "price": 460,
@@ -8513,14 +7417,6 @@ const STEAM_GAMES = [
     "title": "スロット＆ダガー | Slots & Daggers",
     "price": 460,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3631290/8930a3333520bff75be49d946f9a5c47fc10ba2d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3783210,
-    "title": "60 Minutes to Extinction: Escape Room",
-    "price": 460,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3783210/2a4236503b98fd2ffba0e0dd73d9d39ade99b7e1/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8541,10 +7437,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 438640,
-    "title": "LEGO® STAR WARS™: The Force Awakens",
+    "id": 710920,
+    "title": "Darksiders Genesis",
     "price": 463,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438640/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/710920/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -8589,30 +7485,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3255860,
-    "title": "ハイマー2000",
-    "price": 464,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3255860/8fb23568a236cb86b09012bb45769723b3aaa9d1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3416270,
-    "title": "Cross The Boundaries",
-    "price": 464,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3416270/aa29b1916b2b4020ba295b1a75166587f605e7f3/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3732580,
-    "title": "つぐのひ -昭和からの呼び声-",
-    "price": 464,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3732580/636d487d08bc5180710102f9d1aa33184f3d07ea/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3757210,
     "title": "利用規約に同意したい",
     "price": 464,
@@ -8625,14 +7497,6 @@ const STEAM_GAMES = [
     "title": "NowLoadingが終わらない",
     "price": 464,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4731230/7d0a09bd44251c01965e8fb17a3c92a6b3b98536/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5503640,
-    "title": "Apartment 3502 | 3502号室",
-    "price": 464,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5503640/48be6f6ead28ee2a65847de97f19f9df4e264158/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8658,7 +7522,7 @@ const STEAM_GAMES = [
     "price": 465,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328660/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1708110,
@@ -8690,14 +7554,6 @@ const STEAM_GAMES = [
     "price": 468,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2821610/e0906141c579cee0ec28d8769838a860377787a4/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3675060,
-    "title": "ゴブリン・ノーム・ホーン",
-    "price": 470,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3675060/1df3bda9f25b7d3891ec3a0458337ce23b0938fb/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -8714,7 +7570,7 @@ const STEAM_GAMES = [
     "price": 471,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5182360,
@@ -8765,22 +7621,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1963370,
-    "title": "No One Survived",
-    "price": 475,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1963370/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4474400,
-    "title": "ケンナゲェル -SWORD FLINGER-",
-    "price": 476,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4474400/6dc5a78f3b4d7538f7d2e8ff769710386a1fe2ee/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3559510,
     "title": "カプセル恋人",
     "price": 477,
@@ -8810,7 +7650,7 @@ const STEAM_GAMES = [
     "price": 479,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466640/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1584090,
@@ -8827,6 +7667,14 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4753760/5c548ab6299f9928b316c15d04ac6555e5213591/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
+  },
+  {
+    "id": 32360,
+    "title": "The Secret of Monkey Island: Special Edition",
+    "price": 480,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32360/capsule_231x87.jpg",
+    "overwhelming": true,
+    "ja": false
   },
   {
     "id": 333600,
@@ -8890,22 +7738,6 @@ const STEAM_GAMES = [
     "price": 480,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2330960/d57a5718c27d8776d7d77b190ac294bb58f90dce/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2453360,
-    "title": "メカニマル・オアシス",
-    "price": 480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2453360/51a8d10fe0a82fc87253c36ce6ad04fe699947bb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2826800,
-    "title": "Amanda the Adventurer 2",
-    "price": 480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2826800/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -8921,14 +7753,6 @@ const STEAM_GAMES = [
     "title": "ムーンレスムーン",
     "price": 480,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2951340/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3107590,
-    "title": "スペルトナエル",
-    "price": 480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107590/74b90f1ec2e9d1fccf6002ab1bd94be52782ae01/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -8957,22 +7781,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4416130,
-    "title": "ジャリネスハートPro",
-    "price": 480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4416130/5fe0a832378c5875ab4eb23b16adc678e2c78497/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5366030,
-    "title": "ミスカトニック大学美術部",
-    "price": 480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5366030/2e54c9e7c6f68e394e070d5a94922a0fd48cb05e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 5375170,
     "title": "My Dirty Little Lake",
     "price": 480,
@@ -8994,7 +7802,7 @@ const STEAM_GAMES = [
     "price": 483,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251060/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3345950,
@@ -9025,14 +7833,6 @@ const STEAM_GAMES = [
     "title": "ソニックマニア",
     "price": 486,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/584400/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4637870,
-    "title": "Smashing Bottles",
-    "price": 486,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4637870/a0bc6cd346b8fa6c8773dfca920465c11829fab5/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9117,14 +7917,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 466810,
-    "title": "Soulslayer～灭魂·误佳期～",
-    "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/466810/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 483980,
     "title": "Mad Father (マッドファーザー)",
     "price": 490,
@@ -9141,27 +7933,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1851280,
-    "title": "サムライブリンガー",
-    "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1851280/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2365810,
     "title": "Pseudoregalia",
     "price": 490,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2365810/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 2658690,
-    "title": "Supurr Cat Cafe: Sandwich Rush",
-    "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2658690/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -9181,20 +7957,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3096420,
-    "title": "ランダマックス",
-    "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3096420/91bad9410026fcb88248cd954768097288077295/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3391830,
     "title": "召しませ！レミリアお嬢様！",
     "price": 490,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3391830/d0512aa5d2105a23e116c7263070606827be9b60/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
+  },
+  {
+    "id": 3404470,
+    "title": "マルチーズとふわふわ温泉",
+    "price": 490,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3404470/fa5308fc554648a1eefbe91d8dbb3879449a7e6d/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 3490680,
@@ -9221,18 +7997,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3619760,
-    "title": "ヨイヤミビスケット",
+    "id": 4612480,
+    "title": "亡霊の大地",
     "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3619760/0209eb0860c7b9628e3526e6a1f0250294cba5a8/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4892800,
-    "title": "球ひろいSimulator",
-    "price": 490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4892800/a7167f71e516ff353ed36873289d59461edb7c18/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4612480/01b8ee3b91bc5b888b4b1275168c984182bcd965/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9249,14 +8017,6 @@ const STEAM_GAMES = [
     "title": "ロックマン クラシックス コレクション",
     "price": 491,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363440/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3894600,
-    "title": "天音揺波伝",
-    "price": 491,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3894600/756e6befeaa52b758d1da70846fd2e354d18f9ca/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9293,20 +8053,28 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 5345490,
+    "title": "Quarantine Lab Sort",
+    "price": 491,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5345490/290b7da29551ea210a133f2949ebd4b36c93dee7/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 2878600,
     "title": "ハリー・ポッター：クィディッチ・チャンピオンズ",
     "price": 492,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2878600/1c00b145aaaab51c65299b824e8dee60262d895d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 1562690,
-    "title": "つぐのひ -彁名縛りの部屋-",
+    "id": 315210,
+    "title": "スーサイド・スクワッド キル・ザ・ジャスティス・リーグ",
     "price": 493,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562690/fd4c82997acbbaf51a3942fd02ea627934294ce5/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3901850,
@@ -9341,14 +8109,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 219890,
-    "title": "Antichamber",
-    "price": 495,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219890/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 257850,
     "title": "Hyper Light Drifter",
     "price": 495,
@@ -9365,14 +8125,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 287450,
-    "title": "Rise of Nations: Extended Edition",
-    "price": 495,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287450/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 350080,
     "title": "Wolfenstein: The Old Blood",
     "price": 495,
@@ -9386,7 +8138,7 @@ const STEAM_GAMES = [
     "price": 495,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/475150/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 476650,
@@ -9401,14 +8153,6 @@ const STEAM_GAMES = [
     "title": "Sword Art Online: Fatal Bullet",
     "price": 495,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626690/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1043260,
-    "title": "Gladiator Guild Manager",
-    "price": 495,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1043260/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9429,10 +8173,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 411370,
-    "title": "Melty Blood Actress Again Current Code",
-    "price": 496,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/411370/capsule_231x87.jpg",
+    "id": 2881800,
+    "title": "超増税都市",
+    "price": 495,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2881800/2a8bed1319d5ab9e458a875a2641c715a93174d0/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 2934190,
+    "title": "青鬼",
+    "price": 495,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2934190/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9445,26 +8197,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3648370,
-    "title": "Node Math",
-    "price": 496,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3648370/be73eef56a679a58d259f96620beebe5624068c2/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3816550,
     "title": "BAKU -バク-",
     "price": 496,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3816550/b02cbc2eed4e88feab4810e5e8b68a0c22c48231/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3874890,
-    "title": "【重大告知】橘リルリ転生いたします！",
-    "price": 496,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3874890/51384158a5f4d3c8ce74a95dc4983d92a77cffa0/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9474,6 +8210,14 @@ const STEAM_GAMES = [
     "price": 497,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4700/capsule_231x87.jpg",
     "overwhelming": true,
+    "ja": false
+  },
+  {
+    "id": 10500,
+    "title": "Total War: EMPIRE – Definitive Edition",
+    "price": 497,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10500/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": false
   },
   {
@@ -9557,14 +8301,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4216180,
-    "title": "禁断転生",
-    "price": 497,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4216180/ae87cb39b4863552cb2f148384a6e9ac9319f51a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3590,
     "title": "Plants vs. Zombies GOTY Edition",
     "price": 498,
@@ -9579,14 +8315,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/298030/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 644830,
-    "title": "The Surge 2",
-    "price": 498,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/644830/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 960170,
@@ -9650,21 +8378,13 @@ const STEAM_GAMES = [
     "price": 500,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261640/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 557600,
     "title": "Gorogoa",
     "price": 500,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/557600/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1558630,
-    "title": "リミットレスビット",
-    "price": 500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1558630/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9701,18 +8421,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3125550,
-    "title": "学校の怪談 ～あなたの後ろに誰かいる～",
+    "id": 3476280,
+    "title": "レンガリウム",
     "price": 500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3125550/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3642370,
-    "title": "桃香（を）ワッショイ",
-    "price": 500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3642370/12b0470c2c63f9671f6ad5422d51cde869ee98f0/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3476280/f2631a4140f0e79e8739e2551fdf674bf12dac88/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9746,29 +8458,13 @@ const STEAM_GAMES = [
     "price": 500,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/6e9d118cbb8736c4f6e70dcd9731e2e83e71a762/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4249140,
-    "title": "DINO CRISIS 2",
-    "price": 500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249140/fc58eac3ced36f0c9e9b63eeb50f7b07404edc18/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4249150,
     "title": "ブレス オブ ファイアIV うつろわざるもの",
     "price": 500,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249150/63a388bf38045212945bccaac8ea686f4dc0888b/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4456110,
-    "title": "アストロ採掘社",
-    "price": 500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4456110/d0c83a7fc1926ecb3a017f38ce64ff35d7732e84/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -9813,6 +8509,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2026000,
+    "title": "Our Adventurer Guild",
+    "price": 510,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026000/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 3979330,
     "title": "nophenia",
     "price": 510,
@@ -9829,6 +8533,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 641320,
+    "title": "Cooking Simulator",
+    "price": 512,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641320/e74f24d93d2fc98cdc111d3dec17c0579cf8d3b9/capsule_231x87_alt_assets_16.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1092790,
     "title": "Inscryption",
     "price": 512,
@@ -9840,7 +8552,7 @@ const STEAM_GAMES = [
     "id": 1424330,
     "title": "Wobbledogs",
     "price": 512,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1424330/1b7932f6c42670c6c82d7f5a09640ae0e373f122/capsule_231x87_alt_assets_0.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1424330/57e23aa53682bd5a48eb4f006169b2948062889e/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
   },
@@ -9853,20 +8565,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 793460,
-    "title": "112 Operator",
+    "id": 585420,
+    "title": "Trailmakers",
     "price": 514,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/793460/5107a96362db550e0ac8650a4bf3ac900ce4bf2a/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/585420/14bb7ef405602704b243b528114ce6090dcc6a87/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1065970,
-    "title": "狼と香辛料VR/Spice&WolfVR",
-    "price": 514,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1065970/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1348700,
@@ -9883,14 +8587,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1029690/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 3314340,
-    "title": "Burgie's Cozy Kitchen",
-    "price": 517,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314340/485f68e445e43a12887307a869cdcd9cedaa5837/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 411960,
@@ -9917,68 +8613,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2699690,
-    "title": "Harmonia Full HD Edition",
-    "price": 518,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2699690/c455ef3fc8bca908fe6f6efe4063bc76a01af140/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1349060,
     "title": "It Steals",
     "price": 520,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1349060/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 1560060,
-    "title": "封神外传",
-    "price": 520,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1560060/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 1701190,
-    "title": "Chessformer",
-    "price": 520,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701190/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1801660,
-    "title": "未来战士",
-    "price": 520,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1801660/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2140850,
-    "title": "Looper Tactics",
-    "price": 520,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2140850/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3344320,
-    "title": "リーサルダンジョン",
-    "price": 522,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3344320/6043a5caf6eba2e25819328d63175593f1e0aab0/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5591340,
-    "title": "Capsule Hotel | カプセルホテル",
-    "price": 522,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5591340/db9fbd8258f971fe862cf2660bfa4cc770ae220b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 4169820,
@@ -10005,14 +8645,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4078110,
-    "title": "Suncraft",
-    "price": 528,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078110/c0101a581b26b76c55acaf0435b936ef88b6f617/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5181520,
     "title": "Mycelarium",
     "price": 528,
@@ -10027,14 +8659,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946560/9763fa7078c6df3625ee35ef728ff30b0f646724/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 789660,
-    "title": "バゴス",
-    "price": 537,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/789660/bbabeacd3bab604d1b3e195e937589d10abd9a8d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 379430,
@@ -10069,14 +8693,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4423590,
-    "title": "うつらうつらとつつうらうらと",
-    "price": 540,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4423590/7facba9e800de695f437ccfb6acc098805e4641f/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4832970,
     "title": "What the Buck?!",
     "price": 543,
@@ -10090,22 +8706,6 @@ const STEAM_GAMES = [
     "price": 544,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1684410/39b6bb3e6f772182caec764c2e7dcd2914755397/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3906770,
-    "title": "恐怖耐性診断テスト",
-    "price": 544,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3906770/de3dc12d470ab7ab8fd2dcbb60ef27224d9868b6/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5472250,
-    "title": "Midnight Rest Stop | 深夜ドライブイン",
-    "price": 544,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472250/dedd04cb8333f2059f3c8c017602e67de5d2cd51/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -10130,14 +8730,6 @@ const STEAM_GAMES = [
     "price": 549,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5563270/e2b42073cf861bed011cc6289bed8e2dc6adf0f7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 201810,
-    "title": "Wolfenstein: The New Order",
-    "price": 550,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201810/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -10146,7 +8738,7 @@ const STEAM_GAMES = [
     "price": 550,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/305620/7fa23efb726ffea9f37217d4432fa87f5b9486b0/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 392160,
@@ -10189,12 +8781,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1424630,
-    "title": "コスモドリーマー",
+    "id": 3059070,
+    "title": "The Headliners",
     "price": 552,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1424630/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3059070/106e716fe56764023b61408fa4945f823def907d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3949040,
@@ -10213,28 +8805,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1859280,
-    "title": "7 Days to End with You",
-    "price": 553,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1859280/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4149700,
-    "title": "Dreamcore: Rabbit Hole",
-    "price": 553,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149700/407fa04f4f64dc21e933711650cb447c82d8204d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5064340,
     "title": "DinoBones: Tidy Up the Museum",
     "price": 553,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5064340/9e8b17413e880a026d1a3b7207625477c413a18c/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5335850,
@@ -10242,7 +8818,7 @@ const STEAM_GAMES = [
     "price": 553,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335850/b5db95ccc181efc1014210f1d475ce7f6624ae8e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 750920,
@@ -10251,6 +8827,14 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750920/2af42f886b327c6d175c4e87af0a6950f9466561/capsule_231x87_alt_assets_0.jpg",
     "overwhelming": false,
     "ja": false
+  },
+  {
+    "id": 4073860,
+    "title": "スイスイ株式会社",
+    "price": 558,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4073860/cd77cf98a2c170523386825714aca12bf2df94ff/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 1955830,
@@ -10325,14 +8909,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3030980,
-    "title": "イツカノヨル",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3030980/231f8109f82b7d8d6580196f08bdf6f199392957/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3259470,
     "title": "Papa's Pizzeria Deluxe",
     "price": 560,
@@ -10341,27 +8917,11 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3530160,
-    "title": "Heartreasure: Stellar Journey",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3530160/d132713bf3d481e4654f176a5bb83064a44dbd2f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3580580,
     "title": "Jacksmith: Weapons and Warriors",
     "price": 560,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3580580/56beff12a8056216e725481ef4e0b5525645b6de/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 3926160,
-    "title": "ひっぱるなよ、串焼きマスター！",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3926160/ac483dd9fca5757568052b80cc65bc6acf8e7b8a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -10381,58 +8941,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4182030,
-    "title": "樹海迷路",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4182030/4ce164522c7dc0337061bb675c9606cb9093a339/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4197610,
     "title": "司書のお仕事：魔導図書館を片付けろ！",
     "price": 560,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4197610/f0d3c0ed4a31473df3d912d95b63a1fcc7feef97/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4634560,
     "title": "絨毯を洗うゲーム",
     "price": 560,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4634560/d28b966ca10ceac95ef6095157a7c2c38c7f8977/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4805170,
-    "title": "妖怪ドックで体の不安を解消したい鍵山雛たち！！",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4805170/4fe1dd922c0b5e93a84acb6259d6422a275d5844/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4967630,
-    "title": "Starfall Samurai",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4967630/62ece0ff1932916aef5b8e48de52fd21c7616e3d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5113930,
-    "title": "履歴死ョ",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5113930/6e9f1af093abd36314be283feb0f94608bb6fadb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5239830,
-    "title": "Zombie Apocalypse Together",
-    "price": 560,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5239830/a9bb80b39a7730d386cb436899c4f9a8defb77f7/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -10461,20 +8981,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 636320,
-    "title": "Depth of Extinction",
-    "price": 561,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/636320/5533b7ee5ad17ec6310179745e9d49e8ca67758b/capsule_231x87.jpg",
+    "id": 4994890,
+    "title": "ブラックホールになろう",
+    "price": 564,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4994890/ebfa4aa6ad02785f8139a9a2ac87350595673609/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 2768130,
-    "title": "Six Legends",
-    "price": 561,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2768130/70eed983b7849623d8f1385b6f275d3370508907/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 5589670,
@@ -10482,15 +8994,7 @@ const STEAM_GAMES = [
     "price": 564,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1506980,
-    "title": "葬花·暗黑桃花源",
-    "price": 568,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1506980/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2881650,
@@ -10498,14 +9002,6 @@ const STEAM_GAMES = [
     "price": 570,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2881650/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3438850,
-    "title": "Sledding Game",
-    "price": 570,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3438850/9da85eb9a065f48c4410a4a1ba3f819cf54b14fe/capsule_231x87.jpg",
-    "overwhelming": true,
     "ja": true
   },
   {
@@ -10522,6 +9018,22 @@ const STEAM_GAMES = [
     "price": 571,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1451940/capsule_231x87_japanese.jpg",
     "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 4412320,
+    "title": "Dumb Ways to Build",
+    "price": 571,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4412320/d0ca58fce7e7bc5a0a87784f18e537adba07d99a/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 359320,
+    "title": "Elite Dangerous",
+    "price": 575,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359320/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": false
   },
   {
@@ -10529,30 +9041,6 @@ const STEAM_GAMES = [
     "title": "Celeste",
     "price": 575,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 599140,
-    "title": "Graveyard Keeper",
-    "price": 575,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/599140/cd8cb8097f236a6cfcaa2a08381f31775693fac1/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 860890,
-    "title": "Factory Town",
-    "price": 575,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860890/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1163060,
-    "title": "メイキング・オブ・カラテカ",
-    "price": 575,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163060/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -10570,7 +9058,7 @@ const STEAM_GAMES = [
     "price": 576,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5418200/8e6a7398d296246834309c88687655d4ae6611cc/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3636770,
@@ -10579,22 +9067,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3636770/c7258556e7065e6031ac6bb9bd8c255bdfd64f56/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 1382320,
-    "title": "Antonball Deluxe",
-    "price": 580,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382320/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 1664200,
-    "title": "Duelists of Eden",
-    "price": 580,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1664200/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 2443360,
@@ -10613,26 +9085,18 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3816700,
-    "title": "Logic Bombs",
-    "price": 580,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3816700/3d4480ba45378159326994143fd134a801bad3d1/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "id": 2423300,
+    "title": "迷宮校舎",
+    "price": 585,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2423300/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 934700,
     "title": "Dead Island 2",
     "price": 588,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/934700/a247bbfb249b71dfed4d6e582e5bea2b1dbd4358/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4283650,
-    "title": "Cozy Mining",
-    "price": 588,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4283650/fe3388f55d10b1b36717cd4335348699885ac98f/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -10682,7 +9146,7 @@ const STEAM_GAMES = [
     "price": 592,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5027520/ff888190498a6463aae34c01821d053fb6c026fe/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1245480,
@@ -10698,14 +9162,6 @@ const STEAM_GAMES = [
     "price": 594,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3445580/6db738c0cd17ded70f0706f4c3b8e24e23158f0e/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3821860,
-    "title": "STRANGER SAGA -流れ者バッチとイスキエルドの野望-",
-    "price": 594,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3821860/8be365e304e7269998b1c2a1434f4ce163c4ecaf/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -10757,14 +9213,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1266610,
-    "title": "ZOE Begone!",
-    "price": 600,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1266610/d8d528a07d342d406b0470673e8488e9cee1acad/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1274570,
     "title": "DEVOUR",
     "price": 600,
@@ -10789,27 +9237,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1410440,
-    "title": "Sophstar",
-    "price": 600,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1410440/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1686940,
     "title": "Bopl Battle",
     "price": 600,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1686940/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1890120,
-    "title": "9-nine-:NewEpisode",
-    "price": 600,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1890120/43005f6fb970f1f8ecc7322925735d24f0f827f1/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -10827,22 +9259,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2128270/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 2163620,
-    "title": "Azazel's Christmas Fable",
-    "price": 600,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2163620/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2382250,
-    "title": "Seven Nights Ghost",
-    "price": 600,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2382250/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 3337210,
@@ -10949,35 +9365,11 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4021770,
-    "title": "ネタバレが激しすぎるRPG2―親友の真の姿は大魔王―",
-    "price": 616,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4021770/50f438614c3f2c3bdde71afc21090bf39b185648/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4395870,
     "title": "こちら魔法少女救命外科",
     "price": 616,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4395870/5c423a7910fd1e86716aa6acd3b5d8b87260118e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4021870,
-    "title": "聊斎：水底の乙女",
-    "price": 619,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4021870/6dd1376863696ceca7e543781ce5208b10d6f4ab/capsule_231x87_japanese.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 1506510,
-    "title": "The Ramp",
-    "price": 620,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1506510/capsule_231x87.jpg",
-    "overwhelming": true,
     "ja": false
   },
   {
@@ -11005,10 +9397,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4157430,
-    "title": "地球の中心まで掘れ！",
+    "id": 4021290,
+    "title": "Shake",
     "price": 630,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4157430/541688a1c575fe07318a7cf7d134c30905f03e76/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4021290/fa17078fc58de0555961a8c3e9f34070c7bf51fa/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -11034,15 +9426,7 @@ const STEAM_GAMES = [
     "price": 630,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5593450/3e52c5ebd028a36d02b611e8a4bf96ea009fc135/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3396010,
-    "title": "Black Friday Janitor: Clean the Whole Mall",
-    "price": 632,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3396010/3c7d1ec269f80a683065d40c875a32ef1d09b9ea/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3832490,
@@ -11065,14 +9449,6 @@ const STEAM_GAMES = [
     "title": "Bills Must Be Paid",
     "price": 633,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4421010/f05b830114ae149d5c1cbdb4b80ed60a6c74dc74/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4527930,
-    "title": "Idle Deepcore",
-    "price": 633,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4527930/451ee4a800b1277d9dc840f07832029e3242a1b7/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -11101,50 +9477,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2879980,
-    "title": "ざこのあひる",
-    "price": 637,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2879980/5b3a7a452a0f5d878b7e5dfaad9277662cddc392/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3585800,
-    "title": "Keep Digging / キープディギング",
-    "price": 637,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585800/b983c72b34293d9ca390066178ed481110769812/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 477740,
-    "title": "Zero Escape: The Nonary Games",
-    "price": 638,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/477740/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4901540,
-    "title": "Brick Buddies",
-    "price": 639,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4901540/61432dc4545be387dac5929eab83f9a2ec7e0ec9/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 312530,
     "title": "Duck Game",
     "price": 640,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312530/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 457210,
-    "title": "SEUM: Speedrunners from Hell",
-    "price": 640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/457210/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
   },
@@ -11157,27 +9493,11 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1952170,
-    "title": "大盛グルメ食堂",
-    "price": 640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1952170/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2986260,
     "title": "Dreamlike Love with Seira",
     "price": 640,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2986260/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 3894950,
-    "title": "逗比危机3",
-    "price": 640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3894950/b4b856f27f41cc88ba827a47ce4dbceb40cc746b/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -11187,22 +9507,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4259360/323dab793597ec6d840011a4272aa37f4048a9f1/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 4736830,
-    "title": "S.O.L School Of Labyrinth",
-    "price": 640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4736830/f83e0d2954cd9afa08d4f62bfca3cb9faddf4c7a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5433450,
-    "title": "Christmasing Around: Christmas Delivery Chaos",
-    "price": 640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5433450/3cf7a779032d673295940d2a70e6192771b9f145/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 728880,
@@ -11219,22 +9523,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1321120/277c18f9a297d693df8be3ffa4f07c981e2a2f59/capsule_231x87_japanese.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 3155570,
-    "title": "でこれいと・でこれいしょん",
-    "price": 643,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155570/3a20977551371c44a99d98bbc2f1cb978eafc2d3/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2477090,
-    "title": "モザ・リナ【Mosa Lina】",
-    "price": 644,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2477090/6620be449593144a74e58f06db0339126081dbd6/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 4193270,
@@ -11261,14 +9549,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4429950,
-    "title": "くぬぎちゃんの人生メチャクチャ!!",
-    "price": 650,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4429950/c7a2370f22a32c084d01ad6d359adb9972d3b745/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1035990,
     "title": "Dialtown: Phone Dating Sim",
     "price": 651,
@@ -11293,12 +9573,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4231020,
-    "title": "Gum Squad",
-    "price": 655,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4231020/188657cc0110bc7beaabe9e53f8ccd066a7f3942/capsule_231x87.jpg",
+    "id": 460790,
+    "title": "Bayonetta",
+    "price": 654,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460790/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 12210,
@@ -11309,20 +9589,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 389730,
-    "title": "TEKKEN 7",
-    "price": 660,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389730/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1449200,
     "title": "AI：ソムニウムファイル ニルヴァーナ イニシアチブ",
     "price": 660,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449200/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2262610,
@@ -11345,22 +9617,6 @@ const STEAM_GAMES = [
     "title": "Megabonk",
     "price": 660,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/d6e1b8b1fff6b5b6da2aadedac6626a658ed0ec4/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3622760,
-    "title": "AI創作呪文",
-    "price": 660,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3622760/63819b3a73f4c7106531a0ae3937f87699b82fd9/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4244510,
-    "title": "Pratfall",
-    "price": 660,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4244510/e50e78b2fa42aae2370ac4162668387a1e434013/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -11394,15 +9650,15 @@ const STEAM_GAMES = [
     "price": 671,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5650730/42d281cf88e10983e0ef104322ce5f64136f8e1b/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 516600,
-    "title": "Bai Qu: Hundreds of Melodies",
+    "id": 1012880,
+    "title": "60 Seconds! Reatomized",
     "price": 675,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/516600/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1012880/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 3687090,
@@ -11410,22 +9666,6 @@ const STEAM_GAMES = [
     "price": 676,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3687090/964d9d9079d2ff53e6dd42560878f71b076db69b/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 5009390,
-    "title": "BOB LOGISTICS",
-    "price": 676,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5009390/92722a0b3b84f4331827edea8cddad0bdbc9dc9e/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 230190,
-    "title": "War for the Overworld",
-    "price": 680,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230190/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -11445,10 +9685,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2531940,
-    "title": "ロスト・パス",
+    "id": 2525310,
+    "title": "Drop Duchy",
     "price": 680,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531940/482f2ce16b1d19077d2bb5ec7e6e0f1586238198/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2525310/0ad912f50d8c485ef74ee3a7c4a12a385975cbcb/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -11477,20 +9717,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2487390,
-    "title": "For the GHOSTs",
-    "price": 686,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2487390/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2644470,
     "title": "PICO PARK 2",
     "price": 686,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2644470/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3360380,
@@ -11499,14 +9731,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3360380/2b4be2319d86c247c15aa8ae8acc6aaec436465e/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 5580470,
-    "title": "東方千早戦祭",
-    "price": 686,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5580470/31230f8b752fcacb4eab2ea1b7bc85ff88634ffc/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 612880,
@@ -11533,30 +9757,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1687000,
-    "title": "Fading Afternoon",
-    "price": 690,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687000/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1850160,
-    "title": "Poly Bridge 3",
-    "price": 690,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850160/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 4011300,
-    "title": "Super Shout Showdown",
-    "price": 690,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4011300/c782ecec9fc8eb9be2bf2f5c037e4a4afea02eb1/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4234260,
     "title": "主角",
     "price": 690,
@@ -11565,20 +9765,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 8870,
-    "title": "バイオショック インフィニット",
-    "price": 693,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/a4871866a57ec453dc25c0ccfa3dd6f7000a3333/capsule_231x87_alt_assets_0_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1235140,
     "title": "龍が如く７　光と闇の行方　インターナショナル",
     "price": 693,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1235140/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2510770,
@@ -11589,19 +9781,27 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3160640,
+    "title": "Don't Drop The Cake",
+    "price": 694,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3160640/7c282fb0cc46fecc7ac776c8f1783aa5103014b9/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 5608670,
+    "title": "Bow Before the Horde",
+    "price": 694,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5608670/3cee62d9cfa8a02b76493c334b097ae111641636/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 825630,
     "title": "STEINS;GATE 0",
     "price": 696,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/825630/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1038810,
-    "title": "GOD WARS The Complete Legend",
-    "price": 698,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1038810/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -11669,20 +9869,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3288460,
-    "title": "ローリングスター",
+    "id": 4018610,
+    "title": "A Game About Digging A Hole™ Together",
     "price": 700,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3288460/09a7b76e4bef0f33b70b166bdc728d946836dbdd/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4018610/68ed90157986648495c02616be630f18642b89f5/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 3784760,
-    "title": "Elfie: A Sand Plan",
-    "price": 700,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784760/790ab42d05241300c32521771122cb26fe006f6f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 5062970,
@@ -11706,14 +9898,6 @@ const STEAM_GAMES = [
     "price": 705,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5117550/39d9e8bd13c73e088d6df01700a52e3b2e0aa177/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5547610,
-    "title": "Survivor Town",
-    "price": 705,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5547610/17c6488134c99d4c9c70a25f3bc8d1564790b562/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -11725,26 +9909,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 393190,
-    "title": "TSIOQUE",
-    "price": 710,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/393190/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 4108000,
     "title": "Machine Party",
     "price": 712,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4108000/5986ba4057fa210d0f96bd470e41a0dd439ed6fb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 981750,
-    "title": "CRYSTAR -クライスタ-",
-    "price": 713,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/981750/0d87896cdf98c2db5b49dad84213e5f1e1b64c69/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -11773,12 +9941,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 746400,
-    "title": "Speed Dating for Ghosts",
+    "id": 1102100,
+    "title": "TINY METAL: FULL METAL RUMBLE",
     "price": 720,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/746400/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1102100/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
   },
   {
     "id": 2827200,
@@ -11789,28 +9957,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3012170,
-    "title": "コメンテーター",
-    "price": 720,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3012170/eb6f1594baf5b15efc1cdecfb373fbb9dbd43813/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3213800,
-    "title": "MultiEnding Heroes",
-    "price": 720,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3213800/a83ca555d0d38bc72c679725af635c4cdf06e2f1/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3314790,
     "title": "CloverPit",
     "price": 720,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314790/708aa35adb8f17727284204955531d3ca237b6a4/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3373660,
@@ -11837,22 +9989,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4189880,
-    "title": "O2Jam : The Beginning",
-    "price": 720,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4189880/ce3873350b6f410bfefd0976956b345edcde278c/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4225940,
-    "title": "不好啦！师父被女妖精抓走了！",
-    "price": 720,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4225940/3d1d3751816447eab860c0c76a4a6e84d0392ab9/capsule_231x87_japanese.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 5037510,
     "title": "Playrooms",
     "price": 724,
@@ -11867,14 +10003,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292120/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 2501650,
-    "title": "エレクトロジカル",
-    "price": 735,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501650/fd84cb20d8a8f8f6c1ba152cbb21e326fe66158d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 2933200,
@@ -11901,14 +10029,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4330590,
-    "title": "ノロイジマ(呪イ嶌マ)",
-    "price": 736,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4330590/faa7ddee559c450d48907122abc423fd1103dbab/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 439490,
     "title": "BLUE REVOLVER",
     "price": 740,
@@ -11931,14 +10051,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/454650/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 2089450,
-    "title": "ゆけむり温泉郷2",
-    "price": 742,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2089450/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 457140,
@@ -11981,14 +10093,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3359910,
-    "title": "風雲スーパータッグバトル",
-    "price": 745,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3359910/0c767e62118d6231523f8032573be4aa369947c1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 601150,
     "title": "Devil May Cry 5",
     "price": 747,
@@ -12026,15 +10130,7 @@ const STEAM_GAMES = [
     "price": 748,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1042550/2dcb8fbfd4b3a0c99af0083e9aa0e619e459704f/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1094820,
-    "title": "徒花異譚",
-    "price": 748,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1094820/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1372280,
@@ -12069,27 +10165,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2239150,
-    "title": "Thronefall",
-    "price": 750,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2239150/c4936cd6f9d3e4c4742ca5b9b83f958a4158ce5d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2390230,
     "title": "The Chef's Shift",
     "price": 750,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2390230/71009c24c1829dd92b19bb7d673b0363567fbec7/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2398660,
-    "title": "ユメノメイキュウ",
-    "price": 750,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2398660/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -12099,14 +10179,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3709430/a320dcba1141ad9a5d982c01d3d692847da8f3a0/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 4195460,
-    "title": "ホロタイプ お宝ゾンビの島",
-    "price": 754,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4195460/94937e9ba0aba93e7c6f972bf57cc432c38e68e4/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 519860,
@@ -12122,22 +10194,6 @@ const STEAM_GAMES = [
     "price": 760,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555950/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1130410,
-    "title": "Cyber Hook",
-    "price": 760,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1130410/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 1217390,
-    "title": "Some Some Convenience Store",
-    "price": 760,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1217390/capsule_231x87.jpg",
-    "overwhelming": true,
     "ja": false
   },
   {
@@ -12157,26 +10213,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2274110,
-    "title": "The Elephant Collection",
-    "price": 765,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2274110/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 2431880,
-    "title": "大海賊クエスト島DX",
-    "price": 768,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2431880/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3406810,
-    "title": "Dyping Escape",
+    "id": 971620,
+    "title": "ぷよぷよ eスポーツ",
     "price": 770,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3406810/bbafcaba0f25e8eed42658c69f4180614522709f/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971620/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12186,7 +10226,7 @@ const STEAM_GAMES = [
     "price": 772,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/784080/8bfd5c5cd676f5d7ee063801e7f6a4d72b1b312e/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 582010,
@@ -12250,7 +10290,7 @@ const STEAM_GAMES = [
     "price": 780,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3808690/9bd6c9c12a0b5053331b8a3c3998fe06e7ca08e6/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1057090,
@@ -12258,14 +10298,6 @@ const STEAM_GAMES = [
     "price": 783,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1057090/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2152740,
-    "title": "亜電",
-    "price": 784,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2152740/capsule_231x87_japanese.jpg",
-    "overwhelming": true,
     "ja": true
   },
   {
@@ -12285,6 +10317,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4178790,
+    "title": "Clicky Islands / クリッキーアイランド",
+    "price": 784,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4178790/6e4f250bfe59e5dc44c360ca3206e72d80972d18/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 4304060,
     "title": "SONIC PICO PARK",
     "price": 784,
@@ -12293,20 +10333,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5553030,
-    "title": "ローグライト麻雀RPG極",
-    "price": 784,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5553030/0b81b6dc41a01be916234ea684b03be403de0190/capsule_231x87.jpg",
+    "id": 5088440,
+    "title": "Rip It! Card Collector",
+    "price": 788,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5088440/ae1118ee517375af0a768b39e279684f391762b1/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 5462360,
-    "title": "牛丼店シミュレーター",
-    "price": 788,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5462360/4e9eedfdde1a42bdb1a56f81775a19572ce34aa0/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 3764940,
@@ -12321,14 +10353,6 @@ const STEAM_GAMES = [
     "title": "Final Fantasy III (3D Remake)",
     "price": 792,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239120/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 312750,
-    "title": "Final Fantasy IV (3D Remake)",
-    "price": 792,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312750/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12373,6 +10397,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 4953670,
+    "title": "WAZATO — そのミス、ワザと？",
+    "price": 792,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4953670/761c802edf54ace1705057d6546c691e98cea30d/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 2190220,
     "title": "東方ダンマクカグラ ファンタジア・ロスト",
     "price": 795,
@@ -12393,14 +10425,6 @@ const STEAM_GAMES = [
     "title": "BIOHAZARD 7 resident evil グロテスクVer.",
     "price": 796,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/530940/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1924810,
-    "title": "神業 盗来 -KAMIWAZA TOURAI-",
-    "price": 796,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1924810/b2227a3216dcc1826b8389a5eccefd08f0c6d900/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12469,27 +10493,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2842590,
-    "title": "Only Up !",
-    "price": 800,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842590/d2e7612312d1d0d72201936e1370adf73163631b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3212530,
     "title": "Anthology Of The Killer",
     "price": 800,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3212530/366e4af039e1938f6dfc85c3cb5584ebb572c0ed/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 4113470,
-    "title": "魔王跳 《More Jump》",
-    "price": 800,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113470/068d8222f1eb6a73261ef2f706b2430a62ef4b95/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -12509,20 +10517,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3846480,
-    "title": "プラトニカ・スペース",
-    "price": 804,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3846480/200cd340ff14bc74eceeb6f27790d623334e8436/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 787850,
-    "title": "Heroine Anthem Zero 2 : Scalescars Oath",
+    "id": 846770,
+    "title": "DYSMANTLE",
     "price": 805,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787850/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/846770/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1488200,
@@ -12530,15 +10530,7 @@ const STEAM_GAMES = [
     "price": 805,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1488200/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2670430,
-    "title": "Dashoot: ABYA's Adventure",
-    "price": 805,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2670430/308a1fa93720c128028a6db3c70a48334d620b11/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 5037200,
@@ -12561,14 +10553,6 @@ const STEAM_GAMES = [
     "title": "Dying Light 2 Stay Human: Reloaded Edition",
     "price": 809,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2195780,
-    "title": "剣と魔法と学園モノ。Anniversary Edition",
-    "price": 818,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2195780/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12605,14 +10589,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 912450,
-    "title": "この世の果てで恋を唄う少女YU-NO",
-    "price": 822,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/912450/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 368260,
     "title": "マーベル ミッドナイト・サンズ",
     "price": 825,
@@ -12621,26 +10597,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2559270,
-    "title": "Gym Simulator 24",
-    "price": 825,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2559270/4cdcc4e2ca7690c35b6309840f74ec0f64d02a12/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1097410,
-    "title": "Kittens Game",
-    "price": 828,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1097410/12fa71026cf8987e9d55fdaeea656b08469aa090/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1677770,
     "title": "The Case of the Golden Idol",
     "price": 828,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677770/2dcd55f8da5c86769acbf39a25ddc50423046df9/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 2956820,
+    "title": "近畿霊務局 - Kinki Spiritual Affairs Bureau",
+    "price": 828,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2956820/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12661,20 +10629,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1322300,
-    "title": "つぐのひ",
-    "price": 832,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1322300/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 525480,
     "title": ".hack//G.U. Last Recode",
     "price": 836,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/525480/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 544750,
@@ -12717,6 +10677,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1273400,
+    "title": "コンストラクションシミュレーター",
+    "price": 840,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1273400/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1684930,
     "title": "CULTIC",
     "price": 840,
@@ -12738,14 +10706,6 @@ const STEAM_GAMES = [
     "price": 840,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/a6223c9329f4279a296a7b9cab5783bb442cfd86/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2101130,
-    "title": "狂気より愛をこめて",
-    "price": 840,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101130/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -12794,7 +10754,7 @@ const STEAM_GAMES = [
     "price": 840,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314580/dcc96a6f2eee6a1f001ef6d00ca5d533d24338e8/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3380950,
@@ -12813,14 +10773,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3684500,
-    "title": "三國志：十三州奪宝録",
-    "price": 840,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3684500/68a90ea78f15870beb94bda1c448c6c4baceb2bc/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3755350,
     "title": "アリスと彼岸",
     "price": 840,
@@ -12834,7 +10786,7 @@ const STEAM_GAMES = [
     "price": 840,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3834090/572e23522fedc8be0b352d3556f0119e1ca077ea/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3947480,
@@ -12845,10 +10797,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4689420,
-    "title": "Hachishakusama | 八尺様がいた夏休み",
+    "id": 5183520,
+    "title": "ウィッシュ・インポッシブル",
     "price": 840,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4689420/31c4593466473d36e5409cd9386ccac73b03c1ab/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5183520/4c69a9d0c1ce9b00c76620f8382a8ab13aa7a3f9/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -12857,14 +10809,6 @@ const STEAM_GAMES = [
     "title": "Cinderwake",
     "price": 840,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5404010/4710b3073c1cd0e0a86bf0d63f285338f07bd72a/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1970030,
-    "title": "東方華心伝 - Touhou Blooming Soul",
-    "price": 844,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1970030/0967182f9bd0a30fc7e574830c004e352a737c81/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
   },
@@ -12898,7 +10842,7 @@ const STEAM_GAMES = [
     "price": 849,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2737070/da84cc573e42640129e2f72073c9e75454d41c0a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4594150,
@@ -12917,12 +10861,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 502520,
-    "title": "Ultimate General: Civil War",
+    "id": 669330,
+    "title": "Mechabellum",
     "price": 850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502520/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/a17bf81d1cc258204e50d686c2d286d883ea04dd/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 673750,
@@ -12946,7 +10890,7 @@ const STEAM_GAMES = [
     "price": 850,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/805550/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1286710,
@@ -12955,14 +10899,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286710/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 1585220,
-    "title": "Melatonin",
-    "price": 850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1585220/820798ca3351d3654cd3128c487b9967121ea1ec/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1634860,
@@ -13005,6 +10941,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2321470,
+    "title": "Deep Rock Galactic: Survivor",
+    "price": 850,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2321470/82a1a92836c83b32f83ceb8bff5f9133efb98442/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 2434600,
     "title": "ShantyTown",
     "price": 850,
@@ -13016,7 +10960,7 @@ const STEAM_GAMES = [
     "id": 2753900,
     "title": "The King is Watching",
     "price": 850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2753900/7bb1a795e7c0230776ceacb664c6f51281727755/capsule_231x87_alt_assets_5_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2753900/83715deb8f5f1a6f87fafaec7506fe30711ede64/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13066,7 +11010,7 @@ const STEAM_GAMES = [
     "price": 858,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/924970/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1426210,
@@ -13083,14 +11027,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3534790/cd0489b3911e2751a24bff612dd81f3e67662506/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 4450620,
-    "title": "GRAIN ROT",
-    "price": 862,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4450620/b869ba636b21c0075dd437838927023db25ada80/capsule_231x87_alt_assets_3.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 4738100,
@@ -13114,31 +11050,7 @@ const STEAM_GAMES = [
     "price": 862,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/c3d30026604eeb5a327b285d46ceab01157aa8a7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 783120,
-    "title": "ハロー・レディ！",
-    "price": 865,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/783120/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 2195790,
-    "title": "剣と魔法と学園モノ。2G Remaster Edition",
-    "price": 868,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2195790/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 880950,
-    "title": "まいてつ -Pure Station-",
-    "price": 869,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/880950/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 1328670,
@@ -13197,14 +11109,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2114740,
-    "title": "ブラスフェマス 2",
-    "price": 874,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/9e83532e77321232f3a045f44ec77d6d1b05555a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3035120,
     "title": "Is This Seat Taken?",
     "price": 875,
@@ -13253,18 +11157,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5207980,
-    "title": "OUTLIER",
+    "id": 1789030,
+    "title": "電気街の喫茶店",
     "price": 880,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5207980/8b5ac0c9b2fc075aab81cea0a3a69d525708d966/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1789030/4801181218287401ffc96cfa8636d756f6ffdc44/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
   {
-    "id": 2427100,
-    "title": "喫茶ブレンド物語",
-    "price": 885,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427100/capsule_231x87_japanese.jpg",
+    "id": 5207980,
+    "title": "OUTLIER",
+    "price": 880,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5207980/8b5ac0c9b2fc075aab81cea0a3a69d525708d966/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13293,26 +11197,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2457580,
-    "title": "カニノケンカ・ニ Fight Crab 2",
-    "price": 888,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2457580/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5321510,
     "title": "肝試しオンライン",
     "price": 888,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5321510/10f9e72bdf14a27201a8c0506b5ad8f89feee600/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 790820,
-    "title": "戦場のヴァルキュリア４ コンプリートエディション",
-    "price": 891,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/790820/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13349,6 +11237,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 1602010,
+    "title": "ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド",
+    "price": 894,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1602010/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 292140,
     "title": "ファイナルファンタジーXIII-2",
     "price": 896,
@@ -13362,31 +11258,7 @@ const STEAM_GAMES = [
     "price": 896,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345350/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3491230,
-    "title": "魔物娘と不思議な冒険～力の宝珠と帰還の塔～ Remastered Edition",
-    "price": 896,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3491230/97e31403a281bbbe315d23f2dc0382bc3b78df35/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 1703340,
-    "title": "The Stanley Parable: Ultra Deluxe",
-    "price": 899,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1703340/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3293010,
-    "title": "Easy Delivery Co.",
-    "price": 899,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3293010/1f49ba1681f0171320e55599d9bcdc224561372f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 774801,
@@ -13394,14 +11266,6 @@ const STEAM_GAMES = [
     "price": 900,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774801/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 1062040,
-    "title": "竜星のヴァルニール",
-    "price": 900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062040/8c9eb80aede7169289d05033ae85875a70a71055/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -13413,12 +11277,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2516990,
-    "title": "ガンナーちゃん!",
+    "id": 1289670,
+    "title": "EA Play",
     "price": 900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2516990/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1289670/a942121d6596c400553f7e875f2d1d61f0e264ae/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2629230,
@@ -13429,27 +11293,11 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3514630,
-    "title": "Roach Post",
-    "price": 900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3514630/32618613352522d7c2b7d7b7739a97391eb31a95/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3602570,
     "title": "おウマさんゲーム",
     "price": 900,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3602570/6753505d0be0584d5c4b9eaa0cb4708921d55378/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3712080,
-    "title": "Funnel Runners",
-    "price": 900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3712080/1139ba53e6cf02c06b5c41054f1cf3e350bc64ae/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -13466,15 +11314,7 @@ const STEAM_GAMES = [
     "price": 900,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/10d95a5e21d91e4ce1bd029a4fa6f7c40b4a56c0/capsule_231x87_alt_assets_3_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4616580,
-    "title": "Eden's Eclipse",
-    "price": 900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4616580/fd0e3da73da23b2a4d70e6904618c22d4f42b1ef/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1895350,
@@ -13498,14 +11338,6 @@ const STEAM_GAMES = [
     "price": 902,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/899440/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 5190040,
-    "title": "ハチャメチャ玉落とし",
-    "price": 905,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5190040/216224a78503d0eac20701176a7735b8b024e75a/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -13525,36 +11357,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3334660,
-    "title": "Winion Virus",
-    "price": 910,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3334660/47fb0fde154ac69ba815db553bac6b9634e87a76/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3784030,
     "title": "RACCOIN: Coin Pusher Roguelike",
     "price": 910,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784030/dfb53b10d59e7cd25002754a7ebb8fafd0eed902/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 747200,
-    "title": "Keplerth",
-    "price": 912,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/747200/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2119650,
-    "title": "開店コンビニ日記",
-    "price": 915,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2119650/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1326470,
@@ -13597,28 +11405,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1150950,
-    "title": "Timelie",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150950/capsule_231x87_japanese.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
     "id": 1210320,
     "title": "Potion Craft: Alchemist Simulator",
     "price": 920,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1210320/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 1229900,
-    "title": "ARIA CHRONICLE",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229900/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1740300,
@@ -13629,18 +11421,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1830970,
-    "title": "The Last Flame",
+    "id": 3021100,
+    "title": "まさか！下宿生が 美女ですって？",
     "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1830970/e8034609605accac7fad9a9f10625db13682117b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4170200,
-    "title": "Data Center",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4170200/779069c88710a918da0b1748af77bdc8e5009751/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3021100/76339a0142bc5b5ad432056bd06a1abec62975d7/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13653,34 +11437,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5050110,
-    "title": "Money Wars : Modern Ages",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5050110/f1055a9239583d3668448da3efbbbecd90d27ebb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5274670,
-    "title": "ノロイズミ(呪イ棲ミ)",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5274670/0ee7fad6d9315f2deb8cee6e506abae860ff5828/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5335510,
     "title": "Moon Sweepers",
     "price": 920,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/471119ea2d95fb96ad91983a5afb8681b022b433/capsule_231x87_alt_assets_0.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5530830,
-    "title": "Thousands Will Fall",
-    "price": 920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5530830/dff08bdc47a770e7ce89b468aac246137a189395/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13701,14 +11461,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 609150,
-    "title": "STAR OCEAN™ - THE LAST HOPE -™ 4K & Full HD Remaster",
-    "price": 924,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609150/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2208920,
     "title": "Assassin's Creed Valhalla",
     "price": 924,
@@ -13717,34 +11469,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3047510,
-    "title": "Myths are 100% True",
-    "price": 924,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3047510/92ccef95608c935171b7ddd9b0e0aba94cbe8082/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 502800,
-    "title": "閃乱カグラ ESTIVAL VERSUS -少女達の選択-",
-    "price": 927,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502800/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 696170,
-    "title": "閃乱カグラ PEACH BEACH SPLASH",
-    "price": 927,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/696170/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 889510,
     "title": "閃乱カグラ Burst Re:Newal",
     "price": 927,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/889510/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 1074080,
+    "title": "PEACH BALL 閃乱カグラ",
+    "price": 927,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1074080/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13765,26 +11501,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1562910,
-    "title": "和階堂真の事件簿 TRILOGY DELUXE",
-    "price": 938,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562910/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3218120,
-    "title": "風雨来記",
-    "price": 939,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3218120/fb35ea01f6867d9520289701b0c29b3a3cfdc63b/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 976590,
-    "title": "バスシミュレーター21",
-    "price": 945,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976590/capsule_231x87.jpg",
+    "id": 1385380,
+    "title": "Across the Obelisk",
+    "price": 941,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1385380/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13805,26 +11525,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3975750,
-    "title": "城門を守れ",
-    "price": 945,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3975750/6e2920cb5524bcfb9dec234a409db7557a4f32e4/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5086560,
     "title": "Tank Battle Classic",
     "price": 945,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5086560/8026645da6e2835b864c88649eff065a5ce1fd89/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 107410,
-    "title": "Arma 3",
-    "price": 950,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107410/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13861,26 +11565,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2742730,
-    "title": "ロボット少女は夢を見る-RobotBattleChampionship-",
-    "price": 950,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2742730/71ba84ed6b7ef71ce28804917bab89c5ed422721/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4066520,
     "title": "直感を信じろ",
     "price": 950,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4066520/19f8a878a1f358e7bb51c48621481e8e390b67f4/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1039890,
-    "title": "EARTH DEFENSE FORCE: IRON RAIN",
-    "price": 956,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1039890/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13901,28 +11589,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1867740,
-    "title": "ライクドリーマー",
-    "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1867740/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2060160,
     "title": "農家は Replace() されました",
     "price": 960,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060160/71581173f1c6539225b8ed9865852d9282e1762f/capsule_231x87_alt_assets_2_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 3066570,
-    "title": "青天井：無限役",
+    "id": 2144220,
+    "title": "ダンジョンアーティファクト",
     "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3066570/b5d528f00f3ad4479610cd017e88684b1aa32cc1/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144220/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3151270,
@@ -13937,14 +11617,6 @@ const STEAM_GAMES = [
     "title": "Theta and Paralldox on Worldlines",
     "price": 960,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3219580/053e6889b769c86a26646a24df964e4a8db6a094/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3256790,
-    "title": "Satelital",
-    "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3256790/d35906aafc1637d237ca8e3cc47c4cbbb20da766/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -13965,22 +11637,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3558600,
-    "title": "Leafy Corner",
-    "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3558600/83145cf378369529039c3c4045f2bc5d258886bd/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3761580,
-    "title": "ユグドラ リフレイン",
-    "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3761580/6b9f078b08ccec69444825387e9d453e0da54708/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4096830,
     "title": "S.O.N.A.R. - 潜水艦クルー、準備不足！",
     "price": 960,
@@ -13989,10 +11645,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5099420,
-    "title": "THE FIRST ZOMBIE",
+    "id": 4183770,
+    "title": "CELESTAY Craft & Slowlife",
     "price": 960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5099420/953ea3bc0afaaf82dcc41d438db1fdb020b47f91/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4183770/9b6fbe1b25762a058c948b4bad8c7d5c8460b5e3/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14013,6 +11669,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1846380,
+    "title": "Need for Speed™ Unbound",
+    "price": 970,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1846380/47534db1bb0532e01853242282f85ddfd37dee1a/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1938010,
     "title": "WILD HEARTS™",
     "price": 970,
@@ -14029,14 +11693,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 400750,
-    "title": "Call to Arms - Gates of Hell: Ostfront",
-    "price": 975,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400750/518ba193aa22508abb7271d972098bbbc4f9a8d4/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2356780,
     "title": "ダンジョンクロウラー幸運ウサギと魔法の爪",
     "price": 975,
@@ -14045,18 +11701,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2450820,
-    "title": "Radiant Silvergun",
+    "id": 2617700,
+    "title": "Tinkerlands",
     "price": 975,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2450820/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2455610,
-    "title": "ボクセル築城ずんだもんキャッスル",
-    "price": 975,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2455610/49c5fed3347b7bb42a279761f6971ec3f5a05667/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2617700/7a3e7a960905758f83b8cb1dbeee232349e1fa02/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14074,7 +11722,7 @@ const STEAM_GAMES = [
     "price": 975,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2904000/936917ad04e05fde4579182caef30bbac1f5f45a/capsule_231x87_alt_assets_5_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3509160,
@@ -14101,14 +11749,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4322230,
-    "title": "Trick × Trick",
-    "price": 975,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4322230/675aa9e307c661931cb278c18b237bdc0e010ac5/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 790060,
     "title": "The Void Rains Upon Her Heart",
     "price": 980,
@@ -14122,14 +11762,6 @@ const STEAM_GAMES = [
     "price": 980,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293180/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1364760,
-    "title": "COTTOn Rock'n'Roll -SUPERLATIVE NIGHT DREAMS-",
-    "price": 980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364760/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -14149,14 +11781,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3301710,
-    "title": "エーテリアの迷宮",
-    "price": 980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3301710/404f2190a87a0516d3b5686307f2b04b96d90d95/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4618570,
     "title": "ブースターパックヒーロー",
     "price": 980,
@@ -14173,20 +11797,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 5481550,
-    "title": "Circuits: VLSI",
-    "price": 980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5481550/2c1203c4bb19f517f40c51382e4ddaad7e20ed65/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5643690,
     "title": "Quickdrive",
     "price": 980,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5643690/40e42ed40fecca2d096d3354cd6ba3757526f765/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 410320,
@@ -14197,18 +11813,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4350100,
-    "title": "Orbrix",
+    "id": 5138990,
+    "title": "Unharvest",
     "price": 985,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4350100/29a0b3920fc2448b5cc2e3dfff7216806e82c984/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5399320,
-    "title": "Bamboo Ronin: The Last Cut",
-    "price": 985,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5399320/8a4320844ffb44cefec359fd0382a825962538ce/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5138990/27189c47032e0930b0963cde1ddac2c945d56065/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14221,22 +11829,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5489700,
-    "title": "Tapal: デスクトップのAIパートナー",
-    "price": 985,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5489700/bd0cfa726e973f48017c85b63c259200eaa4cbee/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 631510,
-    "title": "Devil May Cry HD Collection",
-    "price": 986,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 999020,
     "title": "ロックマン ゼロ&ゼクス ダブルヒーローコレクション",
     "price": 986,
@@ -14245,18 +11837,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1375400,
-    "title": "帰ってきた 魔界村",
-    "price": 986,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1375400/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1462040,
     "title": "FINAL FANTASY VII REMAKE INTERGRADE",
     "price": 986,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 1685750,
+    "title": "カプコン ファイティング コレクション",
+    "price": 986,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1685750/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14274,7 +11866,7 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2356560/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2909400,
@@ -14290,15 +11882,7 @@ const STEAM_GAMES = [
     "price": 986,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3046600/be5c535bac298793ac60827dc1099f1406b207e8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3636060,
-    "title": "RogueDiceR",
-    "price": 986,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3636060/903068935ed3bdf7f06aa2245cbddbf007a46a55/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1562700,
@@ -14325,22 +11909,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 931560,
-    "title": "セヴンデイズ あなたとすごす七日間",
-    "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/931560/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1044210,
-    "title": "上海 Refresh",
-    "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1044210/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1113000,
     "title": "ペルソナ4 ザ・ゴールデン",
     "price": 990,
@@ -14353,14 +11921,6 @@ const STEAM_GAMES = [
     "title": "ロードス島戦記ーディードリット・イン・ワンダーラビリンスー",
     "price": 990,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203630/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1250630,
-    "title": "Recolit",
-    "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250630/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14381,14 +11941,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2055050,
-    "title": "鉄騎の少女 Cavalry Girls",
-    "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2055050/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2106840,
     "title": "パラノマサイト FILE23 本所七不思議",
     "price": 990,
@@ -14405,10 +11957,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2392310,
-    "title": "エルミナージュORIGINAL ～闇の巫女と神々の指輪～",
+    "id": 2289750,
+    "title": "Super Fantasy Kingdom スーパー・ファンタジー・キングダム",
     "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2392310/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2289750/e42d886a0b0586a3ee39a4c2565b0e4e25cc3c1d/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14421,6 +11973,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2470300,
+    "title": "Hookah Haze",
+    "price": 990,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2470300/f01043daf09dd1774f58d275179f3ada3c69d65c/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 2764460,
     "title": "Sandustry サンダストリー",
     "price": 990,
@@ -14429,26 +11989,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2988490,
-    "title": "神殺しの蒼銀",
-    "price": 990,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2988490/5e8a2b6d62f0edf49680d28477b7522d8714eced/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4234750,
     "title": "怪獣姫：集結！超・超・超サバイバル大戦略",
     "price": 990,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4234750/e12a934371ffced2687c4a548a4f31a2054c2ed5/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 789940,
-    "title": "UNYIELDER",
-    "price": 992,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/789940/0be60679b76e40459b656343b6bac7b1127e9f56/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14466,15 +12010,7 @@ const STEAM_GAMES = [
     "price": 995,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/784150/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 885150,
-    "title": "カプコン ベルトアクション コレクション",
-    "price": 995,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/885150/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2518960,
@@ -14501,18 +12037,18 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1196590,
-    "title": "BIOHAZARD VILLAGE",
+    "id": 493520,
+    "title": "GTFO",
     "price": 997,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493520/a90c1895f07c2ea0075f3295540701a17981a83a/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
   {
-    "id": 1277400,
-    "title": "モンスターハンターストーリーズ2　～破滅の翼～",
+    "id": 1196590,
+    "title": "BIOHAZARD VILLAGE",
     "price": 997,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1277400/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -14523,14 +12059,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798010/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 1798020,
-    "title": "ロックマンエグゼ アドバンスドコレクション Vol.2",
-    "price": 997,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798020/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 2050650,
@@ -14557,14 +12085,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3091010,
-    "title": "イカスミポーション",
-    "price": 999,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3091010/d86423706e3d9e0ec9a2d43dc5d3c3dec1ff88f2/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 558990,
     "title": "Opus Magnum",
     "price": 1000,
@@ -14578,14 +12098,6 @@ const STEAM_GAMES = [
     "price": 1000,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949480/8c8f7a4ee39048b5c80fe8eeac3cc1c67854763f/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2507560,
-    "title": "雑音系少年少女",
-    "price": 1000,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2507560/2b26de36029c4473edcad74c6aebe65b2a066270/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -14605,6 +12117,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 4992660,
+    "title": "こあいゲーム",
+    "price": 1000,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4992660/b43ca6774fafde0f810be0afe36bf920cd524468/capsule_231x87_japanese.jpg",
+    "overwhelming": true,
+    "ja": true
+  },
+  {
     "id": 447530,
     "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
     "price": 1005,
@@ -14616,17 +12136,9 @@ const STEAM_GAMES = [
     "id": 1527950,
     "title": "Wartales",
     "price": 1008,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1527950/41401be8fda4f53b398ed098a04ec13d7959a9cf/capsule_231x87_alt_assets_11_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1527950/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 5441620,
-    "title": "正午の影",
-    "price": 1008,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441620/065bafbbd3f194d5e2ce66f377428ff108a70d97/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1717770,
@@ -14645,12 +12157,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 407380,
-    "title": "Strania - The Stella Machina -",
-    "price": 1020,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/407380/capsule_231x87.jpg",
+    "id": 1026680,
+    "title": "FINAL FANTASY VIII - REMASTERED",
+    "price": 1018,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1026680/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 460950,
@@ -14674,14 +12186,6 @@ const STEAM_GAMES = [
     "price": 1020,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/42f74e08d243338024e7558d197ddab3b3bcb1e3/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1236780,
-    "title": "AKIBA'S TRIP ファーストメモリー",
-    "price": 1020,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1236780/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -14749,14 +12253,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1328530,
-    "title": "Quantum Protocol",
-    "price": 1050,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328530/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2849750,
     "title": "KILLDOZER SIMULATOR",
     "price": 1050,
@@ -14770,14 +12266,6 @@ const STEAM_GAMES = [
     "price": 1050,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3293260/9fea49a0dbba7ee313fc289472a88f23e0a73a58/capsule_231x87_alt_assets_3.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3419220,
-    "title": "Dungeon Warfare 3",
-    "price": 1050,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3419220/92a1c11d9cc23e157e2c6c32e250361060f023c7/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -14845,6 +12333,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 824270,
+    "title": "KovaaK's",
+    "price": 1080,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/824270/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 2073910,
     "title": "A Webbing Journey",
     "price": 1080,
@@ -14882,7 +12378,7 @@ const STEAM_GAMES = [
     "price": 1090,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1105500/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1105510,
@@ -14890,7 +12386,7 @@ const STEAM_GAMES = [
     "price": 1090,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1105510/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1388590,
@@ -14906,14 +12402,6 @@ const STEAM_GAMES = [
     "price": 1092,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2128480/10d0f70c9552e429d19f79d13934dbaf0f07598a/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2656490,
-    "title": "ANTHEM#9（アンセム・ナンバーナイン)",
-    "price": 1100,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2656490/258c356b746944988031d566bd29ec59f3c71cda/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -14941,38 +12429,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3325500,
-    "title": "Worldwide Rush",
-    "price": 1112,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3325500/bc6f84416f335c5f9df1f6ae9e53988a365eaeb5/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2710040,
-    "title": "Delverium",
-    "price": 1119,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710040/dbc96623bbd53a057f23a7b55ff29b71cd9a1a21/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1806330,
-    "title": "Lavender Quartz 境界秤動",
-    "price": 1120,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1806330/0fea8f7aaa8b7b0b87e8c36c99b94064bf2c32cb/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2221390,
-    "title": "Damned 2",
-    "price": 1120,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221390/815984c676c24fce78369459ce3c996ea3f85c6a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2614070,
     "title": "NUKITASHI 2",
     "price": 1120,
@@ -14986,14 +12442,6 @@ const STEAM_GAMES = [
     "price": 1120,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2983250/e1eeffcd8a09cbe64648569c43e692303115037f/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3092360,
-    "title": "超アロイクラッシュ",
-    "price": 1120,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3092360/135a238a3ad210d15033754e09e165e3126aa113/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15013,14 +12461,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 5185890,
-    "title": "Zombies Aren't Real",
-    "price": 1120,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/4dfc1ad826933c4d3a1d344533b377b1b4a0397c/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": true
-  },
-  {
     "id": 346110,
     "title": "ARK: Survival Evolved",
     "price": 1122,
@@ -15037,42 +12477,10 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3686580,
-    "title": "Repel The Rifts",
-    "price": 1125,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3686580/60e2a50a84a105146f7371adee6dd50e07f0f318/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4437370,
-    "title": "ポップ！ パチンコ",
-    "price": 1125,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4437370/ecab1ba282cd6728ac941ee80fff1d6ad0a5995a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4513660,
-    "title": "ユグドラ：パス・オブ・レリックス",
-    "price": 1125,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4513660/9724e965855bdbf60716464914fef4e8e9658a26/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1217060,
     "title": "Gunfire Reborn",
     "price": 1127,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1217060/0b6ae1e41c1723c125d3566f0e53eede888b420c/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3988570,
-    "title": "MUSYNX:RETURN",
-    "price": 1128,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3988570/573a71b1ccb7a7406aa947ab1f2552ddedcb76dc/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -15114,14 +12522,6 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1123450/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1142830,
-    "title": "9-nine-はるいろはるこいはるのかぜ",
-    "price": 1150,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142830/d4dc7bf6829749446d6ea2afcb17117a3d49aabd/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15181,14 +12581,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5139780,
-    "title": "迷宮下剋上",
-    "price": 1150,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5139780/234ec6ed0f7192a6610558fd5e773cc89ef5250a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5279840,
     "title": "SCRAPSCRAP",
     "price": 1150,
@@ -15202,7 +12594,7 @@ const STEAM_GAMES = [
     "price": 1150,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5427110/555822e00b185bc454f5404a39b51817ed295516/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5527800,
@@ -15213,35 +12605,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5568040,
-    "title": "Deep Clean",
-    "price": 1150,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5568040/53fbe14b8ece379056274f721b921972506cfce8/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3024130,
-    "title": "どうぶつの町の食堂物語",
-    "price": 1155,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3024130/51fb331dd6890751d110a73d9f39bf6e9f7c7472/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1533420,
     "title": "Neon White",
     "price": 1160,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 5230220,
-    "title": "言葉遠征 ~~日本語学習RPG~~",
-    "price": 1160,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5230220/f5e55bd4df4af75bbb72967592afe7c5567fe9bf/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15285,22 +12653,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2463690,
-    "title": "ストレンジシード Strange Seed",
-    "price": 1190,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2463690/f4bed0534c9a4f7b76092a47ede212083fa642a6/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2770160,
-    "title": "マクスウェルのパズルな悪魔",
-    "price": 1190,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2770160/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2869860,
     "title": "Monster Prom 4: Monster Con",
     "price": 1190,
@@ -15314,14 +12666,6 @@ const STEAM_GAMES = [
     "price": 1190,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3205380/bed39d4547c8b6382e67235005a7cf69dcc648a2/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3721890,
-    "title": "メイド・オブ・サルヴェイション",
-    "price": 1190,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3721890/2b50ac27904d7920f3afc677f192c06c8c097d93/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15357,51 +12701,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3722330,
-    "title": "Shift At Midnight",
-    "price": 1215,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3722330/78bb81e656e2dc8b6eab7b306e0ef326d13c9b18/capsule_231x87_alt_assets_2.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1569090,
-    "title": "ビビッドナイト",
-    "price": 1216,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569090/f62d2384fad5ea15667b2b6446ce52c4c2ce0dca/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1647190,
-    "title": "World End Diner",
-    "price": 1216,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647190/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 635940,
     "title": "Little Busters! English Edition",
     "price": 1218,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/635940/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2827810,
-    "title": "Ark of Charon",
-    "price": 1232,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2827810/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3639970,
-    "title": "神椿學園新聞部",
-    "price": 1232,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3639970/0399053e6f1e0fcb0f893ac35171c7baee742754/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15442,13 +12746,21 @@ const STEAM_GAMES = [
     "price": 1242,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2882080/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1850570,
     "title": "DEATH STRANDING DIRECTOR'S CUT",
     "price": 1245,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/f98586104479ed55cdb3de18c42b0dc6120691fe/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 1805480,
+    "title": "龍が如く 維新！ 極",
+    "price": 1247,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805480/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -15509,14 +12821,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4803270,
-    "title": "『スクジサマ』を巡る考察",
-    "price": 1260,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4803270/054644f7f718321d4090602947b3833d27c1f632/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 5266240,
     "title": "Potato Please",
     "price": 1260,
@@ -15539,14 +12843,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2238470/bb48e6f199cf0e7366d221d59fe16790e4d49e90/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 3172440,
-    "title": "One Move Away",
-    "price": 1275,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3172440/f6ba731a872225c6f916d4952027deab724f72e9/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 2142790,
@@ -15573,22 +12869,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1629530,
-    "title": "Spark the Electric Jester 3",
-    "price": 1285,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1629530/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 5070640,
-    "title": "悠久の魔剣鍛冶師",
-    "price": 1292,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5070640/872815b2f87201ce523e872569cf9917d0168a92/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1361210,
     "title": "Warhammer 40,000: Darktide",
     "price": 1300,
@@ -15605,14 +12885,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 521650,
-    "title": "蒼き狼と白き牝鹿・ジンギスカン",
-    "price": 1320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521650/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 531510,
     "title": "Just Shapes & Beats",
     "price": 1320,
@@ -15621,26 +12893,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1173790,
-    "title": "FINAL FANTASY III",
-    "price": 1320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173790/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1173810,
     "title": "FINAL FANTASY V",
     "price": 1320,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173810/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1173820,
-    "title": "FINAL FANTASY VI",
-    "price": 1320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173820/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -15653,27 +12909,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2408820,
-    "title": "ルマ島",
-    "price": 1320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2408820/f5b651d9a31486e818e2d1abf4f2649bce93f40a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3855540,
     "title": "BLACK SOULS II",
     "price": 1320,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3855540/b4b4d8fe33dce05bf0d22bf4c4db986cdbdac802/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2101110,
-    "title": "東方蒼神縁起V",
-    "price": 1341,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101110/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -15683,14 +12923,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3103780/432cd96534e19e7a703a016cf5b39011c1d91bf9/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 859580,
-    "title": "Imperator: Rome",
-    "price": 1347,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/859580/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 1172620,
@@ -15707,38 +12939,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/91a87d25d8f8a566ed05f8ddffb791480f070b8a/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 3167020,
-    "title": "エスケープ フロム ダッコフ",
-    "price": 1350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3167020/7c2aff88e9dec754268cebac09113f5a41bc792e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3470020,
-    "title": "ユートラント戦記",
-    "price": 1350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3470020/91748491f9ea1cda93107021eea568a97f6ca8c3/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4138930,
-    "title": "GameZone - Game Store Simulator",
-    "price": 1350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4138930/707e21fd62c3e7f8bbaab9a002bdbc176104100d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1338490,
-    "title": "AFTERBLAST",
-    "price": 1360,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1338490/1b8ed7876f1bb4592e2b4fdb96944a7b6d6bc61f/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 2379780,
@@ -15762,6 +12962,14 @@ const STEAM_GAMES = [
     "price": 1360,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3084280/capsule_231x87_japanese.jpg",
     "overwhelming": true,
+    "ja": true
+  },
+  {
+    "id": 3504050,
+    "title": "Hillthorn",
+    "price": 1360,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3504050/03884245441e000d6fdddb3b9c11cca5617818a9/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": true
   },
   {
@@ -15794,7 +13002,7 @@ const STEAM_GAMES = [
     "price": 1380,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1104280/1e0ee7d848005b47f880056b70dc3dc732ff5920/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1621690,
@@ -15861,22 +13069,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2334170,
-    "title": "メタルブリンガー",
-    "price": 1386,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2334170/bd384ad2a5353d522fb84f86a65cf4156bc27852/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2492390,
-    "title": "ロジアート グリモワール",
-    "price": 1386,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492390/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3061810,
     "title": "龍が如く８外伝 Pirates in Hawaii",
     "price": 1386,
@@ -15889,14 +13081,6 @@ const STEAM_GAMES = [
     "title": "レインボーシックス シージ",
     "price": 1390,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/aff26b7a8281122f587f718956fbb4121a408c24/capsule_231x87_alt_assets_30_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1931690,
-    "title": "Azure Striker GUNVOLT 3",
-    "price": 1393,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931690/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -15925,52 +13109,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2290770,
-    "title": "The Art of Reflection",
-    "price": 1400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290770/5dd33b6e8cf6f0e56234509de0b891b3d23c92b9/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2840190,
     "title": "Great God Grove",
     "price": 1400,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840190/6d0b83cde51031401099907fcce42378d7f5aa27/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 3441450,
-    "title": "叛逆の守護者",
-    "price": 1400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3441450/9840909e4ca56d386b48b549bfad391f36e79716/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5365460,
-    "title": "幸運のイナバ様",
-    "price": 1400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5365460/e363cabb7ccbc82ff732b91ff0a44d6696585b35/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5460240,
-    "title": "卓球マネージャー 27",
-    "price": 1400,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460240/2d9a5f1315b75fbce558ab57055eed41c67a6764/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4353630,
-    "title": "ぼくと夏のおねえちゃん達",
-    "price": 1408,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4353630/9b20ed1593a588596a73d09cb05e71a922a15f5c/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1259420,
@@ -15981,14 +13125,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2650350,
-    "title": "Super Puzzled Cat",
-    "price": 1425,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2650350/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3119540,
     "title": "Scriptorium: Master of Manuscripts",
     "price": 1425,
@@ -15997,26 +13133,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3430910,
-    "title": "日本史大戦",
-    "price": 1425,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3430910/89f0eb999e248f4d2f5a6dd47e34fc37c639ac99/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3444020,
     "title": "黄泉に落ちても麻雀",
     "price": 1425,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3444020/a8a9b95f51f9b8534878cc4f2e68e238c2d1f3eb/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4104120,
-    "title": "アンダーカバー",
-    "price": 1425,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4104120/f4e1989f081c38f17b314c3f3161f0e05ed99f1b/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -16037,44 +13157,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 854080,
-    "title": "Dread Trials",
+    "id": 4633680,
+    "title": "Mercenary Brotherhood",
     "price": 1440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/854080/fe255646d83e7130990aea6a19d0cd486aab61fd/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2336220,
-    "title": "Feed the Cups",
-    "price": 1440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2336220/cdb2f1429ffa38abe33d1b3be71da1e3e284c81a/capsule_231x87_alt_assets_0.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3155670,
-    "title": "ユメザメの仮説",
-    "price": 1440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155670/83171871d7f5565ab8292718fde92036d706650e/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4633680/426e2b32977f4f3cf7c3650fd0a9aa4d95474705/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 3652460,
-    "title": "G-MODEアーカイブス+ 真・女神転生-20XX",
-    "price": 1440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3652460/0b15bdd7a5269c7bbb863dc40bb2e22f79acbbdd/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4598080,
-    "title": "ウチのペット事情 Vol.2",
-    "price": 1440,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4598080/ae283ebb895733264e0a2fbe55d8911f2103f476/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 3208930,
@@ -16109,28 +13197,12 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 3401570,
-    "title": "Abyss Ring",
-    "price": 1462,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3401570/c04f1cabed440133caccb7d1ce6cee6a147ceda5/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 5417260,
-    "title": "Coven of Thorns",
-    "price": 1470,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5417260/71e335e1bafab2348f0fcd1dc473cfef36cef60d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4178540,
-    "title": "END US",
+    "id": 2138720,
+    "title": "REMATCH",
     "price": 1480,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4178540/6d5ca39c947034552c32cd965bc1cedb820d988e/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138720/99d71852c4c1133b8483eb26d0632aa574c5ca82/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2436940,
@@ -16157,22 +13229,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3991720,
-    "title": "イモコネ—届けたい恋心",
-    "price": 1485,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3991720/58ce0836a616c536ff6953b672a55b320bb77100/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2488300,
-    "title": "重装機兵レイノス2 サターントリビュート",
-    "price": 1490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2488300/9359c7e2138f87b370709263d714a7ea980d2171/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1876590,
     "title": "I Am Your Beast",
     "price": 1495,
@@ -16186,22 +13242,6 @@ const STEAM_GAMES = [
     "price": 1495,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2147950/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 2689930,
-    "title": "探偵の眼：さらば、最愛の人よ",
-    "price": 1495,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2689930/e17c33fc13ec89c634a8cf53e8139384c1c130ac/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2011180,
-    "title": "Terminus Historia | 境界戦役",
-    "price": 1496,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2011180/04777e33b8db62353239ac15287755e05f26d646/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -16261,14 +13301,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 630790,
-    "title": "PSYCHO-PASS サイコパス 選択なき幸福",
-    "price": 1512,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/630790/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 250320,
     "title": "The Wolf Among Us",
     "price": 1520,
@@ -16301,12 +13333,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3479420,
-    "title": "Okko The Exiled",
+    "id": 2427700,
+    "title": "バックパック・バトル",
     "price": 1520,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3479420/6a4297287445e094f510684e40262a12621e773c/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2427700/b086db34224db49b92af4cecb15a64fc4a4b34fb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3743260,
@@ -16325,20 +13357,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2156620,
-    "title": "未来ラジオと人工鳩",
-    "price": 1530,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2156620/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2515070,
     "title": "あくありうむ。",
     "price": 1532,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2515070/capsule_231x87_japanese.jpg",
     "overwhelming": true,
     "ja": true
+  },
+  {
+    "id": 1372110,
+    "title": "ジョジョの奇妙な冒険 オールスターバトル R",
+    "price": 1535,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1372110/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 4019220,
@@ -16389,38 +13421,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2353340,
-    "title": "神椿市建設中。REGENERATE",
-    "price": 1540,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2353340/a4786fe8de7c7564f0f15fa222dc76dd8f29ff0a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2372240,
-    "title": "Re:Night ― 終わらぬ夜",
-    "price": 1540,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2372240/a26cb629b404e6a82cff4bf4fdb94b587359385e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2456350,
-    "title": "霊の災The Scourge",
-    "price": 1540,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2456350/caf7145c71a3e995357ea93c5dd6510951fcb01d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3000960,
-    "title": "吸血鬼の花嫁 ヴァンプドールのはなよめ The Novel Game",
-    "price": 1540,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3000960/ee21be46e01e46ccec7e2fbefcb65bb6ed470a24/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 653530,
     "title": "Return of the Obra Dinn",
     "price": 1541,
@@ -16433,14 +13433,6 @@ const STEAM_GAMES = [
     "title": "ルルアのアトリエ ～アーランドの錬金術士４～",
     "price": 1544,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1045620/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1155980,
-    "title": "プリンセスメーカー ゆめみる妖精",
-    "price": 1545,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1155980/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -16461,28 +13453,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1810820,
-    "title": "世界樹の迷宮Ⅲ 星海の来訪者 HD REMASTER",
-    "price": 1563,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1810820/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2684630,
     "title": "Endacopia",
     "price": 1566,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2684630/5621eac53b3a30ea19bf9294d34ea1c7a4e95feb/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 1761290,
-    "title": "鉄道にっぽん！路線たび 叡山電車編",
-    "price": 1572,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761290/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 2572040,
@@ -16493,20 +13469,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3364970,
-    "title": "アリサグリモア",
-    "price": 1584,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3364970/6dd88a4688813f88158022275cd17b5a06348f9d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1308700,
     "title": "Wizardry外伝 五つの試練",
     "price": 1592,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1308700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 236850,
+    "title": "Europa Universalis IV",
+    "price": 1598,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236850/f4e714d0f5a6be6b76e4b7cfddd692ccc689884a/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 3669570,
@@ -16523,14 +13499,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3699590/e151059aaf5e06b9c4ffca30f4f9fa101fadd5e5/capsule_231x87_japanese.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 4575330,
-    "title": "飛龍の拳 コレクション",
-    "price": 1602,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4575330/4ca26a5d57dfbca29deb3649f504d6aed83eb59e/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 739630,
@@ -16562,22 +13530,6 @@ const STEAM_GAMES = [
     "price": 1612,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2701440/90eed3734436b8bfc3d133ddbb66a65dca1ae357/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1637230,
-    "title": "メタルマックスゼノ リボーン",
-    "price": 1620,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637230/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3192560,
-    "title": "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
-    "price": 1620,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3192560/73291c27de1dbaed3390a2a9179253df63cd7b7a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -16613,6 +13565,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1356670,
+    "title": "天穂のサクナヒメ",
+    "price": 1639,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1356670/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 1366540,
     "title": "Dyson Sphere Program",
     "price": 1640,
@@ -16629,22 +13589,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2939490,
-    "title": "アパシー 鳴神学園七不思議",
-    "price": 1643,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2939490/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 201270,
-    "title": "Total War: SHOGUN 2",
-    "price": 1644,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201270/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1211020,
     "title": "Wobbly Life",
     "price": 1644,
@@ -16653,20 +13597,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1451090,
-    "title": "タクティクスオウガ リボーン",
-    "price": 1644,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1451090/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1358700,
     "title": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
     "price": 1650,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1358700/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 2688950,
+    "title": "プラネットコースター 2",
+    "price": 1650,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2688950/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 2725250,
@@ -16677,10 +13621,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4465120,
-    "title": "Dice Ark",
+    "id": 2903950,
+    "title": "超探偵事件簿 レインコード プラス",
     "price": 1650,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4465120/dfee1b6c6a568bf0827003886767464043f34700/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2903950/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -16712,7 +13656,7 @@ const STEAM_GAMES = [
     "id": 1260320,
     "title": "Party Animals",
     "price": 1680,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/4194fefd4b9cb147e4bf3d4b55bbe625fd18e018/capsule_231x87_alt_assets_11.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -16723,14 +13667,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1408230/6e559036ba440ffa50cd5942fad2d57b0a3c841e/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 3499520,
-    "title": "Piano Glow",
-    "price": 1680,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3499520/42c72437328d52a24a25d44e3da15952fcf64ea2/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
   },
   {
     "id": 5160800,
@@ -16745,14 +13681,6 @@ const STEAM_GAMES = [
     "title": "ARK: Survival Ascended",
     "price": 1690,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3804290,
-    "title": "R-TYPE DX: Music Encore",
-    "price": 1694,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3804290/6baca81f6ea9baa595638c2a560983ab529799c0/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -16778,7 +13706,7 @@ const STEAM_GAMES = [
     "price": 1700,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 324160,
@@ -16802,7 +13730,7 @@ const STEAM_GAMES = [
     "price": 1716,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761390/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3195790,
@@ -16861,14 +13789,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4466620,
-    "title": "SiNiSistar 2",
-    "price": 1736,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4466620/eba9adccccb566c72b998cfe15ae3008eaa00ff7/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2102040,
     "title": "マイリトルパピー",
     "price": 1740,
@@ -16885,28 +13805,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 765810,
-    "title": "Mars Horizon",
-    "price": 1742,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/765810/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1817230,
     "title": "Hi-Fi RUSH",
     "price": 1742,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 3818900,
-    "title": "プトリカ 2nd.cut:For the Exquisite Attire",
-    "price": 1744,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3818900/ddd2131afe1a2b22f74584d9f89175a0b9c9c094/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 1272080,
@@ -16946,7 +13850,7 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2495450,
@@ -16954,14 +13858,6 @@ const STEAM_GAMES = [
     "price": 1760,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2495450/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 4719140,
-    "title": "綾子さんの奔走",
-    "price": 1760,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4719140/a249f4ee6df824810769ec15d7dc6a1835ecd684/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -16981,20 +13877,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3078590,
-    "title": "幻世酔虎伝+",
-    "price": 1788,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3078590/c64cd4a2bafa6aed2b52b2c463505f75c315cf9f/capsule_231x87.jpg",
+    "id": 1129580,
+    "title": "Medieval Dynasty",
+    "price": 1789,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1129580/68d72c9933d96010176cec800b4b2ae4697f6b2d/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3301820,
-    "title": "剣と魔法と学園モノ。3 Remaster",
-    "price": 1788,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3301820/af139f1cc5aa6293a88b148b7f19921a2270b0d6/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1158160,
@@ -17002,7 +13890,7 @@ const STEAM_GAMES = [
     "price": 1794,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158160/153ddc8eb755eaa1b94b592b5316a972acb715e5/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 4348910,
@@ -17013,20 +13901,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4087550,
-    "title": "ミステリーアドベンチャー　犯人はメイド",
-    "price": 1800,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4087550/3f9ded1930ceaa270f9360d403bffa4b7e502cc5/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2725260,
     "title": "ENDER MAGNOLIA: Bloom in the Mist",
     "price": 1802,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2725260/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1657630,
@@ -17053,12 +13933,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2184350,
-    "title": "Guild Saga: Vanished Worlds",
-    "price": 1840,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2184350/01118f3d54386911739de5130a545ccfbfa745c6/capsule_231x87.jpg",
+    "id": 3560110,
+    "title": "Fracture Point",
+    "price": 1820,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3560110/1043a52b01c9d87ef4a9a7cdc106343660eaf728/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3020510,
@@ -17069,6 +13949,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 3373500,
+    "title": "Scavland",
+    "price": 1840,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3373500/7328951ac84058b6dabb94fa17f4bc20617dde1a/capsule_231x87_alt_assets_0_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 3845070,
     "title": "虚言審判",
     "price": 1840,
@@ -17077,67 +13965,11 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 812140,
-    "title": "Assassin's Creed® Odyssey",
-    "price": 1848,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2090390,
-    "title": "シュレディンガーズ・コール",
-    "price": 1860,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2090390/cedbd7b3dd9f5837ef2cc335b17bb9a31fd5461e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1013220,
-    "title": "くにおくんの三国志だよ 全員集合！",
-    "price": 1870,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1013220/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2244130,
-    "title": "ラットピア",
-    "price": 1875,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244130/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3728180,
-    "title": "Dancing Wings - The Aerobatic Simulator",
-    "price": 1880,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3728180/39d2a28ce3c7ccbf647808d0563ed03ddc24f5e1/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 928690,
-    "title": "覇県を握れ ～47都道府県大戦～",
-    "price": 1890,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/928690/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2097570,
     "title": "StarVaders",
     "price": 1890,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2097570/92aa5cc8b6a89d33c3270aacabcc8ea48c756ee5/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3673180,
-    "title": "花咲きの森: 英語学習ゲーム",
-    "price": 1900,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673180/d8bad3a701d01b297bba08d05eb271b9551a9286/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -17173,20 +14005,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3821830,
-    "title": "3Dマーダーミステリー 黒焦げのあなた",
-    "price": 1920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3821830/5c6b613e7346835fa62032fed5ebf81fac0502fb/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1608290,
     "title": "グノーシア",
     "price": 1925,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608290/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2072450,
@@ -17202,14 +14026,6 @@ const STEAM_GAMES = [
     "price": 1937,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/667970/d42ac6861288565220376e3dc4474c11fa18f091/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3326660,
-    "title": "ソフィアは嘘と引き換えに",
-    "price": 1937,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3326660/30757fcd4f2a211ec5ea430d8af653000619f5ad/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -17253,6 +14069,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2842040,
+    "title": "Star Wars Outlaws",
+    "price": 1958,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/9e887b6e39c690a305e509e598a125cbc6b2bd1c/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 1466060,
     "title": "Tainted Grail: The Fall of Avalon",
     "price": 1960,
@@ -17285,10 +14109,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 979400,
-    "title": "Last Labyrinth",
-    "price": 1966,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979400/capsule_231x87.jpg",
+    "id": 2116120,
+    "title": "Incursion Red River",
+    "price": 1971,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2116120/40ab632f9a5307a420455be7ac07bc0917ff27cf/capsule_231x87_alt_assets_3.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -17298,15 +14122,7 @@ const STEAM_GAMES = [
     "price": 1973,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/924980/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1060210,
-    "title": "絶体絶命都市4Plus -Summer Memories-",
-    "price": 1973,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1060210/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 450540,
@@ -17325,12 +14141,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1910090,
-    "title": "トワと神樹の祈り子たち",
+    "id": 2383200,
+    "title": "パタポン1+2 リプレイ",
     "price": 1980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1910090/a85ad238e029db8b9fceec73b5fe395c7ecb7f38/capsule_231x87_japanese.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2383200/c4a90511b44530519c96de991fd203a96f86506f/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1864950,
@@ -17349,44 +14165,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2502200,
-    "title": "Project:;COLD case.mirage（プロジェクトコールド ケースミラージュ）",
-    "price": 1989,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2502200/a52457465b339e5c0ab75ac9e89e55b2164b5cf3/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1465360,
     "title": "SnowRunner",
     "price": 1992,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 1384160,
-    "title": "GUILTY GEAR -STRIVE-",
-    "price": 1995,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384160/078c6f623ab033c4671a61c1f5391a1a915c7576/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1493640,
-    "title": "Banishers: Ghosts of New Eden",
-    "price": 1995,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1493640/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2286600,
-    "title": "HOTEL BARCELONA",
-    "price": 1995,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2286600/331a567445011a15c4c10b7a6b6c73d6b89b80d9/capsule_231x87_alt_assets_0.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1158850,
@@ -17397,14 +14181,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4520900,
-    "title": "The City of Endless",
-    "price": 1997,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4520900/d438ae4592bff25796edf079a4c8256e14c2db57/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 2333000,
     "title": "Silver Pines",
     "price": 2000,
@@ -17413,27 +14189,11 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2660230,
-    "title": "キル・ザ・シャドウ",
-    "price": 2000,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2660230/e18f13987e821170978e7b821c8ce4f0801bef8b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3867170,
     "title": "戦国ランス",
     "price": 2024,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3867170/f61901d3be412dc43db532c56120c2d3cce6f9ce/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3856280,
-    "title": "ぷちホロの村 - 剣とお店と田舎暮らし",
-    "price": 2030,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3856280/c996ce7f80783f06e70b700d4ec9d7fab12773ef/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -17453,22 +14213,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2685590,
-    "title": "トリガーハート　エグゼリカ（TriggerHeart EXELICA）",
-    "price": 2040,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2685590/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2076220,
-    "title": "赤い刀 真",
-    "price": 2046,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2076220/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 986800,
     "title": "AVICII Invector",
     "price": 2050,
@@ -17483,14 +14227,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488860/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": false
-  },
-  {
-    "id": 980830,
-    "title": "Spirit Hunter: Death Mark",
-    "price": 2060,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/980830/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1859910,
@@ -17517,14 +14253,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2315050,
-    "title": "We Were Here Tomorrow",
-    "price": 2080,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2315050/29b3686e4899db1ade7338c3cd2665a489647715/capsule_231x87_alt_assets_4.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3641000,
     "title": "ギャリー邸事件",
     "price": 2080,
@@ -17546,7 +14274,7 @@ const STEAM_GAMES = [
     "price": 2090,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1689620/85d75afeb2c483a64d9503e9bd9ab13f1e68270b/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1007040,
@@ -17581,6 +14309,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 440900,
+    "title": "Conan Exiles Enhanced",
+    "price": 2100,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440900/374a2283e9154beb85ba88850578e1cbf1d1c169/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 2396980,
     "title": "Fate/stay night REMASTERED",
     "price": 2100,
@@ -17594,14 +14330,6 @@ const STEAM_GAMES = [
     "price": 2100,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2396990/ce8a2a133e431caa63965206214bb589a5b6c7b2/capsule_231x87_japanese.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 3850870,
-    "title": "Knights College 2 -ナイツカレッジ2-",
-    "price": 2100,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3850870/fb91e29603cb6267e4ea61f575617a91e8c6c44c/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -17629,6 +14357,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1659420,
+    "title": "アンチャーテッド トレジャーハンターコレクション™",
+    "price": 2141,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 1174180,
     "title": "Red Dead Redemption 2",
     "price": 2154,
@@ -17645,10 +14381,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 628110,
-    "title": "信長の野望・烈風伝 with パワーアップキット",
-    "price": 2178,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/628110/capsule_231x87.jpg",
+    "id": 5274480,
+    "title": "プロやきゅう好きやねん！プロ野球チーム経営シミュレーション－ボールパーク・チャンピオンズ－",
+    "price": 2160,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5274480/11ff77bf803d9dceab18bb28e5a8d90b033a2997/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -17677,6 +14413,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 2350790,
+    "title": "Moonlighter 2: The Endless Vault",
+    "price": 2210,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350790/cec652d6a85f26a1db23bd26c5f5e8b2c69c4f6a/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 3070070,
     "title": "TCG Card Shop Simulator",
     "price": 2210,
@@ -17693,10 +14437,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2157560,
-    "title": "Granblue Fantasy Versus: Rising",
+    "id": 851850,
+    "title": "ドラゴンボールZ KAKAROT",
     "price": 2227,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2157560/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/851850/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -17762,7 +14506,15 @@ const STEAM_GAMES = [
     "price": 2240,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4358690/c74bedb07502eb35eedcb3990e44c9593875a1ef/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
+  },
+  {
+    "id": 4493130,
+    "title": "ゲレンデ社長！伝説のスキーリゾート経営",
+    "price": 2240,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4493130/0024122dc00d79f01f8f0083a331768b43273901/capsule_231x87_japanese.jpg",
+    "overwhelming": true,
+    "ja": false
   },
   {
     "id": 1588550,
@@ -17781,36 +14533,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3155730,
-    "title": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -",
-    "price": 2244,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155730/18db0f9eeef8c5cdfdecd6726027d9cb98aa077a/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3797790,
-    "title": "アビスの宝石職人",
-    "price": 2244,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/69bee58f08475dbc59172fde51850c1eb5662a23/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 311210,
     "title": "Call of Duty®: Black Ops III",
     "price": 2247,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 2000950,
-    "title": "Call of Duty®: Modern Warfare®",
-    "price": 2247,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000950/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 1353230,
@@ -17861,14 +14589,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 730,
-    "title": "Counter-Strike 2",
-    "price": 2320,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/942c04efaa5bc87afb6f2a97dbf17ac614c8a84d/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 620980,
     "title": "Beat Saber",
     "price": 2325,
@@ -17877,10 +14597,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1601580,
-    "title": "フロストパンク2",
-    "price": 2340,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601580/2c5b053c630a9cb57fa71e6eb018c2a0b008c05b/capsule_231x87.jpg",
+    "id": 1793030,
+    "title": "ロマンシング サガ -ミンストレルソング- リマスター",
+    "price": 2332,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1793030/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
   },
@@ -17889,14 +14609,6 @@ const STEAM_GAMES = [
     "title": "Pronoun Palace",
     "price": 2340,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3618850/2d39346926587661409d6d6ba6c2b984a4f9a843/capsule_231x87.jpg",
-    "overwhelming": true,
-    "ja": false
-  },
-  {
-    "id": 4893850,
-    "title": "男子禁制！ハウスセレナ",
-    "price": 2340,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4893850/361a2df8908551f1800540789ecae3317ea4fda5/capsule_231x87_alt_assets_0_japanese.jpg",
     "overwhelming": true,
     "ja": false
   },
@@ -17914,7 +14626,7 @@ const STEAM_GAMES = [
     "price": 2365,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898750/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 2988580,
@@ -17949,14 +14661,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4282480,
-    "title": "鉄道運行管理シミュレーション",
-    "price": 2384,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4282480/b1aef1c6bde04e26368999161616b0c96c9266c1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4576490,
     "title": "Casualties: Unknown",
     "price": 2384,
@@ -17965,18 +14669,26 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 2928330,
-    "title": "MASH VP! Re:VISION",
-    "price": 2388,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2928330/793f61382eaa3c95b8cc70620baf41b13448e6ac/capsule_231x87.jpg",
+    "id": 1382330,
+    "title": "ペルソナ5 スクランブル ザ ファントム ストライカーズ",
+    "price": 2394,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 645730,
     "title": "RESONANCE OF FATE™/END OF ETERNITY™ 4K/HD EDITION",
     "price": 2397,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/645730/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 730,
+    "title": "Counter-Strike 2",
+    "price": 2400,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/942c04efaa5bc87afb6f2a97dbf17ac614c8a84d/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -18009,6 +14721,14 @@ const STEAM_GAMES = [
     "title": "GRANBLUE FANTASY: Relink",
     "price": 2420,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
+    "id": 3204020,
+    "title": "儒烏風亭らでんがご案内！ピクセルミュージアム",
+    "price": 2420,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3204020/a34365d416ddd26a4818471d3d8ce3ee33e9d6c8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -18053,36 +14773,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 1392860,
-    "title": "リトルナイトメア3",
-    "price": 2475,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1392860/fc5d474078fd3005281e62badcfad1830bdfcf6a/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1857740,
     "title": "機動戦士ガンダムSEED BATTLE DESTINY REMASTERED",
     "price": 2475,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1857740/55b529e2636dc572356484d9fc8e40f69e24d827/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3548040,
-    "title": "Machine Child",
-    "price": 2475,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3548040/6208929a45e6415b6f6fe7913a70c2dfa77dc012/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
-    "id": 2023920,
-    "title": "ディスクロニア: クロノスオルタネイト - デュアルエディション",
+    "id": 3407390,
+    "title": "ENDLESS Legend™ 2 エンドレス・レジェンド 2",
     "price": 2490,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023920/capsule_231x87.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3407390/33e716c90fd2c7704c4752b4bac9b02de205d0b7/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1172710,
@@ -18106,7 +14810,7 @@ const STEAM_GAMES = [
     "price": 2495,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/cd9a2f379c18e2bd1cf0f8e1194daa7a43af83f9/capsule_231x87_alt_assets_21_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1259790,
@@ -18122,7 +14826,7 @@ const STEAM_GAMES = [
     "price": 2504,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1895880/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1488490,
@@ -18178,14 +14882,6 @@ const STEAM_GAMES = [
     "price": 2541,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1547000/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1735700,
-    "title": "Back to the Dawn ~ブレイク･ザ･アニマル･プリズン~",
-    "price": 2550,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1735700/7b4fbad9d6df87415477aa746e0c44bedfe6983f/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": false
   },
   {
@@ -18205,6 +14901,14 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 3797790,
+    "title": "アビスの宝石職人",
+    "price": 2550,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/69bee58f08475dbc59172fde51850c1eb5662a23/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1325200,
     "title": "仁王２ Complete Edition",
     "price": 2552,
@@ -18218,21 +14922,13 @@ const STEAM_GAMES = [
     "price": 2574,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/278080/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 637650,
     "title": "FINAL FANTASY XV WINDOWS EDITION",
     "price": 2574,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/637650/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2914490,
-    "title": "Death end re;Quest: Code Z",
-    "price": 2574,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2914490/5139683758e4d4b5adfdd4ab3ceae0f3a4cb52f6/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -18266,7 +14962,7 @@ const STEAM_GAMES = [
     "price": 2596,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 261550,
@@ -18283,6 +14979,14 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/b580ec1af3eba9d81a6e0ad6af9622d6698cef34/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
+  },
+  {
+    "id": 1250410,
+    "title": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+    "price": 2608,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 4570720,
@@ -18322,23 +15026,7 @@ const STEAM_GAMES = [
     "price": 2640,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502970/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1502980,
-    "title": "フィリスのアトリエ ～不思議な旅の錬金術士～ DX",
-    "price": 2640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502980/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1502990,
-    "title": "リディー＆スールのアトリエ ～不思議な絵画の錬金術士～ DX",
-    "price": 2640,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502990/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 5246700,
@@ -18378,7 +15066,7 @@ const STEAM_GAMES = [
     "price": 2706,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1046480/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 499170,
@@ -18445,12 +15133,20 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
+    "id": 2238900,
+    "title": "STAR OCEAN THE SECOND STORY R",
+    "price": 2739,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2238900/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 1932640,
     "title": "幻想水滸伝 I&II HDリマスター 門の紋章戦争 / デュナン統一戦争",
     "price": 2750,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1932640/a4b0fa4c166abb94ddca788ed99d213bfea71d83/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2131680,
@@ -18458,39 +15154,7 @@ const STEAM_GAMES = [
     "price": 2750,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131680/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4118810,
-    "title": "Virtual Ties 〜ヰ世界情緒夢想曲〜",
-    "price": 2772,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4118810/2453d9883216b8e4b6c7e713691b1d49092d4bb7/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4476270,
-    "title": "Crown & Coin: The Hundred Years（百年戦争）",
-    "price": 2784,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4476270/7987184e2c6b27cc8deb43f28a449ff6b9abb044/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 221100,
-    "title": "DayZ",
-    "price": 2790,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221100/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3696410,
-    "title": "ゼンシンマシンガール",
-    "price": 2792,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3696410/663f2b752f47c1dda1c55508b6cfd86f58cf1329/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 1669000,
@@ -18498,15 +15162,7 @@ const STEAM_GAMES = [
     "price": 2796,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1669000/6a0ead8a0addec6bd4b7f5984b3e767e8a1ffde7/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1140150,
-    "title": "東方光耀夜 〜 Lost Branch of Legend",
-    "price": 2800,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1140150/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1609230,
@@ -18533,20 +15189,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 5489350,
-    "title": "Galaxy Unwritten",
-    "price": 2800,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5489350/b4a7b4ac9c34a0227e56313dd0a918363a239427/capsule_231x87.jpg",
+    "id": 3595230,
+    "title": "Call of Duty®: Modern Warfare® II",
+    "price": 2814,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595230/054c163a183d9958c4d9eb9a08517ee2b4992ff3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2021880,
-    "title": "Ara History Untold: Anniversary Edition",
-    "price": 2816,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2021880/af2b8a9b7b9f59faf5fc235ab7e844e0b8793c72/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 4027450,
@@ -18565,20 +15213,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4090420,
-    "title": "カラス",
-    "price": 2850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4090420/efe8bd5b850beb8c3f9a331d89e988e46746651c/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1144200,
     "title": "Ready or Not",
     "price": 2860,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
+  },
+  {
+    "id": 3105440,
+    "title": "Heroes of Might and Magic: Olden Era ヒーローズ・オブ・マイト・アンド・マジック：オルデン・エラ",
+    "price": 2905,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3105440/2405fb9fbea453216085d38562013d046f5d6940/capsule_231x87_japanese.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 2406770,
@@ -18594,7 +15242,7 @@ const STEAM_GAMES = [
     "price": 2926,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031500/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1875830,
@@ -18634,31 +15282,7 @@ const STEAM_GAMES = [
     "price": 2980,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2135150/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2214620,
-    "title": "ワイズマンズワールド リトライ",
-    "price": 2985,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2214620/4c4ac5536b33a618754267c8108c4d28c1b8d81f/capsule_231x87.jpg",
-    "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 5395260,
-    "title": "JAPAN BUS SIMULATOR",
-    "price": 2985,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5395260/ee71d0e0d93dbf6776f17079063a09e12349f10d/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2014380,
-    "title": "ライブアライブ",
-    "price": 2992,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2014380/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 2401970,
@@ -18685,14 +15309,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1792600,
-    "title": "Dusk Diver 2",
-    "price": 3000,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1792600/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 3446770,
     "title": "桜降る代に決闘を ~絢爛競演~",
     "price": 3000,
@@ -18707,6 +15323,14 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
+  },
+  {
+    "id": 3017860,
+    "title": "DOOM: The Dark Ages",
+    "price": 3025,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/4b39d554fb3b3a48ff02e2f05bba7186a58052ce/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 1551360,
@@ -18725,34 +15349,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1198090,
-    "title": "英雄伝説 閃の軌跡IV -THE END OF SAGA-",
-    "price": 3071,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1198090/491725aa0b83d75f2a126617485b31253b277798/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2258500,
-    "title": "クライマキナ／CRYMACHINA",
-    "price": 3076,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2258500/73d7d9f4042fefe6d8a7af4e4ef12923cbda05bd/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 628050,
-    "title": "三國志IX with パワーアップキット",
-    "price": 3080,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/628050/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 628130,
-    "title": "信長の野望・蒼天録 with パワーアップキット",
-    "price": 3080,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/628130/capsule_231x87.jpg",
+    "id": 3041230,
+    "title": "Windrose / ウィンドローズ",
+    "price": 3060,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3041230/6e112d27d66e13071f329e5ff68758dc18bd9a84/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -18762,14 +15362,6 @@ const STEAM_GAMES = [
     "price": 3080,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629730/c94b41c75173280e007a94be0201158d862c7c22/capsule_231x87.jpg",
     "overwhelming": true,
-    "ja": true
-  },
-  {
-    "id": 1847150,
-    "title": "不思議の幻想郷 -FORESIGHT-",
-    "price": 3080,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1847150/d52820925f1bf5512daafd0dc69b6a2c68a48624/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
     "ja": true
   },
   {
@@ -18789,14 +15381,6 @@ const STEAM_GAMES = [
     "ja": false
   },
   {
-    "id": 4890660,
-    "title": "FEDA : The Emblem of Justice",
-    "price": 3080,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4890660/dd20fd6909bb40121af69bc13a08045cf84d8926/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 294100,
     "title": "RimWorld",
     "price": 3120,
@@ -18810,7 +15394,7 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124120/829adaaf608e5961c60a8e6dbb21368db35bffba/capsule_231x87_alt_assets_10_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2536520,
@@ -18818,7 +15402,7 @@ const STEAM_GAMES = [
     "price": 3120,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2536520/9787caa79ad6ce3c9d882553fc0656f6af0f55c4/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1285190,
@@ -18869,14 +15453,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 4217740,
-    "title": "ドカポン3・2・1 スーパーコレクション!",
-    "price": 3168,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4217740/12752aa9b3cd82e9c48786565a9c8bbfb92d57a4/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1912410,
     "title": "Minecraft Dungeons II",
     "price": 3169,
@@ -18893,36 +15469,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3588960,
-    "title": "恋愛０キロメートル",
-    "price": 3184,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3588960/baf06bfca633918e881f7fd2e9bae18eaed4b797/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 1072420,
-    "title": "ドラゴンクエストビルダーズ２　破壊神シドーとからっぽの島",
-    "price": 3190,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1072420/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 1442820,
-    "title": "R-Type Final 2",
-    "price": 3190,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1442820/5d2dd260587ddf57e3f0f4d2b3cefaeabc8a5b3b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2661300,
     "title": "Grounded 2",
     "price": 3192,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2661300/75319f2fdb61134e51d37337a1beb610f05225a3/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2679460,
@@ -18957,34 +15509,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1053510,
-    "title": "テクノス ザ・ワールド くにおくん & アーケードコレクション",
-    "price": 3234,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1053510/42e82b52f92a7fd186c486889b52dc480fe2711c/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1371980,
     "title": "ノー レスト フォー ザ ウィケッド",
     "price": 3234,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1371980/9d2efe7754b0843dddbf7c495fe55ccc69e99b6c/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2399420,
-    "title": "Le Mans Ultimate",
-    "price": 3245,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399420/2da0772b63dcb1b58d3dea234fb578de1880f9c3/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 857450,
-    "title": "ISLAND",
-    "price": 3289,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/857450/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -19042,15 +15570,15 @@ const STEAM_GAMES = [
     "price": 3432,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1113560/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 2668430,
-    "title": "英雄伝説 黎の軌跡Ⅱ -CRIMSON SiN-",
-    "price": 3432,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668430/e53dff9bdec85db92271a774ffc0b848cc12f149/capsule_231x87_japanese.jpg",
+    "id": 2730810,
+    "title": "みんなのGOLF WORLD",
+    "price": 3465,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730810/dc14446b0ea133dfe5cfb1de4aadfb1a64dfb5e8/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 3575980,
@@ -19082,14 +15610,14 @@ const STEAM_GAMES = [
     "price": 3500,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/f852e5fa03f4f3b260d80f9abd449f024a2726ee/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
-    "id": 4276630,
-    "title": "VR Live 結月ゆかりMμ - あなたと一緒に",
+    "id": 5275590,
+    "title": "Dirt Town",
     "price": 3500,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4276630/73e075187cae8a39cda54a4fa40448817ff1a590/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
+    "overwhelming": true,
     "ja": true
   },
   {
@@ -19097,6 +15625,14 @@ const STEAM_GAMES = [
     "title": "ドラゴンボール Sparking! ZERO",
     "price": 3564,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
+    "id": 2456740,
+    "title": "inZOI (インゾイ)",
+    "price": 3584,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2456740/db7e09bed342057b3ae057d5a2fcfb94a37f0762/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -19114,7 +15650,7 @@ const STEAM_GAMES = [
     "price": 3640,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/05b270c6a7ea4f3afc5adf92bfb35501e46e7b6a/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 1340140,
@@ -19123,14 +15659,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1340140/75ddfe886d2350986e5dfb16b075687e8f2548a5/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
-  },
-  {
-    "id": 2138610,
-    "title": "英雄伝説 黎の軌跡",
-    "price": 3660,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138610/5f38a453f9b17b14c3e43f1c6323494963ab012f/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 2531310,
@@ -19197,20 +15725,20 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2420110,
-    "title": "Horizon Forbidden West™ Complete Edition",
-    "price": 3795,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 314650,
     "title": "SpaceEngine",
     "price": 3800,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/314650/capsule_231x87.jpg",
     "overwhelming": true,
     "ja": true
+  },
+  {
+    "id": 1401590,
+    "title": "ディズニー ドリームライトバレー",
+    "price": 3828,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1401590/01e324902da58cc2959b7a7a72049cc034d09f27/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
   },
   {
     "id": 3365030,
@@ -19245,6 +15773,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1340990,
+    "title": "Rise of the Ronin",
+    "price": 3839,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1340990/989dd7c46504dcf51e15e86e29c385c94be3d757/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": true
+  },
+  {
     "id": 2701660,
     "title": "ドラゴンクエストIII　そして伝説へ…",
     "price": 3839,
@@ -19269,22 +15805,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 2838360,
-    "title": "シンスメモリーズ 星天の下で",
-    "price": 3850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2838360/82171ca785d02e90ca4f2be2c2e1aff8c5ff215e/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 4231820,
-    "title": "Castlevania: Belmont's Curse",
-    "price": 3850,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4231820/2ce9921d044de1c749da39763f8c03edd5c91d78/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 1203620,
     "title": "Enshrouded~霧の王国~",
     "price": 3872,
@@ -19306,7 +15826,7 @@ const STEAM_GAMES = [
     "price": 3894,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297900/65bac0ffa9e365a6591c984c1dd6273ccf502665/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
+    "ja": false
   },
   {
     "id": 3159330,
@@ -19315,14 +15835,6 @@ const STEAM_GAMES = [
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3159330/0b4a1b3873b2ff84c9bfe808f84d0266a3d8893a/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
-  },
-  {
-    "id": 3595270,
-    "title": "Call of Duty®: Modern Warfare® III",
-    "price": 3920,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/05b8f73493348dfa9b6662dc13a6740929ea195b/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
   },
   {
     "id": 4080220,
@@ -19357,28 +15869,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3049990,
-    "title": "ファントム・ブレイブ 幽霊船団と消えた英雄",
-    "price": 3960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3049990/2101379d485a7513c97d83791f006e1428b3d3ae/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 3058630,
     "title": "Assetto Corsa EVO",
     "price": 3960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3058630/d0101397e0b5139be9b2a43be5ce28981ee674c1/capsule_231x87_alt_assets_8.jpg",
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3058630/capsule_231x87.jpg",
     "overwhelming": false,
     "ja": false
-  },
-  {
-    "id": 3275400,
-    "title": "機動警察パトレイバー the Case Files",
-    "price": 3960,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3275400/ba82ac4fb7b8d2a868a5a81af47b18a55a1b6db1/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
   },
   {
     "id": 3681010,
@@ -19386,14 +15882,6 @@ const STEAM_GAMES = [
     "price": 3968,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681010/19b0758706fefb5c06a6183365fd62dafe2bf914/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2849960,
-    "title": "少女☆歌劇 レヴュースタァライト 舞台奏像劇 遙かなるエルドラド",
-    "price": 3980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849960/capsule_231x87_japanese.jpg",
-    "overwhelming": true,
     "ja": true
   },
   {
@@ -19418,6 +15906,14 @@ const STEAM_GAMES = [
     "price": 3987,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2458530/capsule_231x87_japanese.jpg",
     "overwhelming": true,
+    "ja": true
+  },
+  {
+    "id": 1384160,
+    "title": "GUILTY GEAR -STRIVE-",
+    "price": 3990,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384160/078c6f623ab033c4671a61c1f5391a1a915c7576/capsule_231x87.jpg",
+    "overwhelming": false,
     "ja": true
   },
   {
@@ -19466,7 +15962,7 @@ const STEAM_GAMES = [
     "price": 4140,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3059520/343899f5928081baf1189ace48f13853e65738bb/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2623190,
@@ -19493,6 +15989,14 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
+    "id": 1913370,
+    "title": "OPERATOR",
+    "price": 4200,
+    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1913370/61fc48fbfa2054f77b7684e0d5dc790c2f3bd66b/capsule_231x87.jpg",
+    "overwhelming": false,
+    "ja": false
+  },
+  {
     "id": 3365040,
     "title": "ライザのアトリエ２ ～失われた伝承と秘密の妖精～ DX",
     "price": 4274,
@@ -19501,26 +16005,10 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 1621310,
-    "title": "ソフィーのアトリエ２ ～不思議な夢の錬金術士～",
-    "price": 4290,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621310/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 1888160,
     "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
     "price": 4345,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2622260,
-    "title": "誰ソ彼ホテル Re:newal",
-    "price": 4350,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2622260/751602a0a448d5a5daa26cb29b3f621a4f652e28/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
@@ -19581,30 +16069,6 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3453070,
-    "title": "COTTOn RockWithYou -ORIENTAL NIGHT DREAMS-",
-    "price": 4466,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3453070/88f2e36cb7f1012d685561772d0a6254dc5f6bbe/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 4144680,
-    "title": "DEAD OR ALIVE 6 Last Round",
-    "price": 4466,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4144680/9dab69ed3f72712975e8e5b00884ec476abd7af0/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 2272590,
-    "title": "Rizline",
-    "price": 4485,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272590/12494963d561815bf11c1cf64495a63532942f41/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
-  },
-  {
     "id": 2584270,
     "title": "Mortal Shell II",
     "price": 4536,
@@ -19618,7 +16082,7 @@ const STEAM_GAMES = [
     "price": 4554,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2680010,
@@ -19626,7 +16090,7 @@ const STEAM_GAMES = [
     "price": 4554,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2680010/capsule_231x87.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 2993780,
@@ -19642,15 +16106,7 @@ const STEAM_GAMES = [
     "price": 4620,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508780/6dbfd9c8bd0dd86889b9310a96198b993d592fd7/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
-  },
-  {
-    "id": 3226040,
-    "title": "Duckiost",
-    "price": 4620,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3226040/42c8b601dece367e058671640097a8c4b71e6bd1/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1776970,
@@ -19661,20 +16117,12 @@ const STEAM_GAMES = [
     "ja": true
   },
   {
-    "id": 3051240,
-    "title": "はらぺこミーム",
-    "price": 4708,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3051240/19772cb6d34a6c7918b489907e33e2a4c9db66c8/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
     "id": 4128400,
     "title": "eBaseball™: PRO SPIRIT",
     "price": 4740,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4128400/57ab688792b68f12926e23ff9c85aaf46cb0fbdd/capsule_231x87_japanese.jpg",
     "overwhelming": false,
-    "ja": false
+    "ja": true
   },
   {
     "id": 1643320,
@@ -19753,22 +16201,6 @@ const STEAM_GAMES = [
     "title": "プラネット ズー 2",
     "price": 4960,
     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3219030/ae52f1c72eca36a8a72eaef5fdd9b9f49625125c/capsule_231x87_japanese.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 3446150,
-    "title": "月に寄りそう乙女の作法2",
-    "price": 4976,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3446150/5622bb8b0a2d264952edefea499b12b4549b62bf/capsule_231x87.jpg",
-    "overwhelming": false,
-    "ja": true
-  },
-  {
-    "id": 2175540,
-    "title": "ドラゴンクエストモンスターズ３　魔族の王子とエルフの旅",
-    "price": 4980,
-    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2175540/capsule_231x87_japanese.jpg",
     "overwhelming": false,
     "ja": true
   },
